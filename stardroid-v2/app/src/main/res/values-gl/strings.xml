@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Launch splash banner. -->
+
+    <!-- Sky-map labels drawn by the computed layers (LayerStrings). -->
+
+    <!-- Solar-system body names, drawn as labels next to each body. -->
+
+    <!-- Search (map-screen search dialog and overlay). -->
+
+    <!-- Layer names in the layer-visibility sheet. -->
+    <string name="channel_passes_name" translation_description="Name of the notification channel for alerts shortly before a satellite passes overhead.">Pasos de satélites</string>
+    <string name="channel_passes_description" translation_description="Description of the satellite-pass notification channel.">Unha única alerta pouco antes do mellor paso visible da noite</string>
+    <string name="channel_eclipses_name" translation_description="Name of the notification channel for alerts before a lunar eclipse starts.">Eclipses lunares</string>
+    <string name="channel_eclipses_description" translation_description="Description of the lunar-eclipse notification channel.">Unha única alerta antes de que comece un eclipse lunar</string>
+
+    <!-- Map screen controls. -->
+
+    <!-- The map HUD (map-hud.md, D65): the top-right pointing readout shown with the chrome. -->
+
+
+    <!-- Through-camera (AR) mode (camera-ar-mode.md, D64). -->
+    <string name="share_chooser_title" translation_description="Title of the system share sheet when sharing a captured sky image.">Compartir este ceo</string>
+    <string name="share_invitation" translation_description="Short invitation stamped on the footer of shared sky images, above the store link.">Mira o que estás vendo — consegue Sky Map de balde</string>
+    <string name="share_text" translation_description="Text accompanying a shared sky image in apps that accept both an image and text. %1$s is the app-store link.">Mira o que estás vendo — consegue Sky Map de balde: %1$s</string>
+    <!--
+      Untranslatable: the link in the share text and stamped on shared images. The same for every
+      flavor, because it addresses the *recipient*, whose platform and store we do not know — a
+      store URL would dead-end anyone who is not on the sender's (D110). The landing page sorts
+      them out; upstream it must stay a 302 so links already shared remain retargetable.
+    -->
+    <string name="share_store_link" translatable="false">https://getskymap.app</string>
+    <string name="share_layout_overlay" translation_description="Caption of the share-layout choice that draws the star map over the camera photo, as seen on screen.">Superposición</string>
+    <string name="share_layout_side_by_side" translation_description="Caption of the share-layout choice that puts the camera photo and the star map next to each other.">Lado a lado</string>
+    <string name="share_failed_message" translation_description="Snackbar shown when capturing the sky image for sharing failed.">Non se puido capturar o ceo — téntao de novo</string>
+
+    <!-- Time travel: entry button, dialog, and the player bar shown while travelling. -->
+
+    <!-- Time travel playback-rate labels (v1 wording). -->
+
+    <!-- Popular events in the time travel dialog (timestamps live in TimeTravelEvents.kt). -->
+
+    <!-- Location management. -->
+
+    <!-- Object info card -->
+
+    <!-- Image gallery -->
+
+    <!-- Settings screen (v1 wording where a v1 string existed) -->
+
+    <!-- Diagnostics screen (slice 15) -->
+
+    <!-- Compass calibration screen (slice 15) -->
+
+    <!-- Startup routing: EULA, warm welcome, What's New (slice 16) -->
+
+    <string name="whats_new_version_heading" translation_description="Heading above the list of new features. %1$s is the app version name">Novidades na versión %1$s</string>
+
+    <!-- Warm welcome (onboarding pager, slice 16) -->
+
+    <!-- Help dialog (slice 16) -->
+
+    <!-- The deep-sky symbol key at the foot of the Help screen. -->
+
+    <!-- Moon-phase home-screen widget (D69). -->
+    <string name="moon_widget_label" translation_description="Name of the moon-phase home-screen widget, shown in the launcher\'s widget picker">Fase lunar</string>
+    <string name="moon_widget_description" translation_description="Description of the moon-phase widget, shown under its preview in the launcher\'s widget picker">A fase, iluminación e horas de saída e posta da Lúa, actualizadas diariamente.</string>
+    <string name="moon_widget_rise_time" translation_description="Widget fragment showing today\'s moonrise time; %1$s is a clock time like 17:42">sae %1$s</string>
+    <string name="moon_widget_promo_title" translation_description="Title of the row on the Moon\'s info card offering to add the moon-phase widget to the home screen">Mantén a Lúa na túa pantalla de inicio</string>
+    <string name="moon_widget_promo_subtitle" translation_description="Subtitle of the row offering the moon-phase widget, summarizing what the widget shows">Fase, iluminación e horas de saída, actualizadas diariamente</string>
+    <string name="moon_widget_promo_add" translation_description="Button that adds the moon-phase widget to the home screen via the system dialog">Engadir trebello</string>
+    <string name="moon_widget_pin_unsupported_title" translation_description="Title of the fallback dialog when the launcher cannot add widgets directly">Engade o trebello dende a túa pantalla de inicio</string>
+    <string name="moon_widget_pin_unsupported_body" translation_description="Body of the fallback dialog explaining how to add the widget manually">O teu lanzador non admite engadir trebellos dende unha aplicación. Mantén premida a pantalla de inicio, escolle trebellos e logo busca Sky Map.</string>
+    <string name="moon_widget_pin_unsupported_ok" translation_description="Confirmation button of the manual widget-adding instructions dialog">Entendido</string>
+    <string name="moon_widget_preview_illumination" translation_description="Representative illumination line shown in the widget picker\'s preview of the moon-phase widget">83% iluminada</string>
+
+    <!-- Tonight's-sky and countdown home-screen widgets (D69 phase 2). -->
+    <string name="tonight_widget_label" translation_description="Name of the tonight\'s-sky home-screen widget, shown in the launcher\'s widget picker">O ceo desta noite</string>
+    <string name="tonight_widget_description" translation_description="Description of the tonight\'s-sky widget, shown under its preview in the launcher\'s widget picker">Os mellores eventos desta noite: planetas ben situados, choivas de meteoros e eventos lunares, actualizados diariamente.</string>
+    <string name="countdown_widget_label" translation_description="Name of the countdown home-screen widget, shown in the launcher\'s widget picker">Conta atrás do ceo</string>
+    <string name="countdown_widget_description" translation_description="Description of the countdown widget, shown under its preview in the launcher\'s widget picker">Días ata o próximo pico de choiva de meteoros ou evento lunar.</string>
+    <string name="countdown_days" translation_description="Unit label inside the countdown ring, under the number of days">días</string>
+    <string name="countdown_tonight" translation_description="Shown inside the countdown ring when the event is tonight (zero days left)">agora</string>
+    <string name="countdown_new_moon_peak" translation_description="Countdown-widget note: the shower peaks near new moon, so skies will be dark">Pico de lúa nova</string>
+    <string name="tonight_widget_preview_row" translation_description="Representative highlight row shown in the widget picker\'s preview of the tonight widget">Xúpiter ben situado a partir das 21:30</string>
+    <string name="countdown_widget_preview_days" translation_description="Representative day count shown in the widget picker\'s preview of the countdown widget">14</string>
+    <string name="countdown_widget_preview_name" translation_description="Representative event name shown in the widget picker\'s preview of the countdown widget">Pico das Perseidas</string>
+
+    <!-- Sky-event notifications (D77). -->
+    <string name="channel_showers_name" translation_description="Name of the meteor-shower notification channel, shown in the system\'s notification settings">Pico de choiva de meteoros</string>
+    <string name="channel_showers_description" translation_description="Description of the meteor-shower notification channel in the system\'s notification settings">Ao redor dunha ducia ao ano, na noite do pico de actividade</string>
+    <string name="channel_digest_name" translation_description="Name of the tonight-digest notification channel, shown in the system\'s notification settings">Resumo do ceo desta noite</string>
+    <string name="channel_digest_description" translation_description="Description of the tonight-digest notification channel in the system\'s notification settings">Un resumo vesperal, omitido nas noites tranquilas.</string>
+    <string name="notif_action_mute_showers" translation_description="Notification action button that opens the system toggle for the meteor-shower channel">Acalar choivas</string>
+    <!-- Layers sheet: per-layer parameters (D87). -->
+</resources>

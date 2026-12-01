@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shipped Remote Config defaults, applied before the first fetch completes. Keys match
+     the Experiment enum; kept in sync with ExperimentConfig.Static's fdroid default. -->
+<defaultsMap>
+    <entry>
+        <key>notifications_enabled</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>camera_ar_enabled</key>
+        <value>false</value>
+    </entry>
+    <entry>
+        <key>share_sky_enabled</key>
+        <value>false</value>
+    </entry>
+    <entry>
+        <key>satellites_v2_enabled</key>
+        <value>false</value>
+    </entry>
+    <entry>
+        <key>gles3_renderer_enabled</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>announcements_enabled</key>
+        <value>false</value>
+    </entry>
+    <!-- The "announcements" JSON parameter deliberately has no default: it is not an
+         Experiment, and an absent key reads as the empty string, i.e. no messages. -->
+</defaultsMap>

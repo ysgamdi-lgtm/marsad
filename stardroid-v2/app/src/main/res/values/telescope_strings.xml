@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="telescope_title">Telescope</string>
+    <string name="telescope_back">Back</string>
+
+    <string name="telescope_connection">Connection</string>
+    <string name="telescope_connect_hint">In your phone\'s WiFi settings, join the telescope\'s own network (named CELESTRON-…), then tap Connect. The telescope must be switched on.</string>
+    <string name="telescope_host">Address</string>
+    <string name="telescope_port">Port</string>
+    <string name="telescope_connect">Connect</string>
+    <string name="telescope_connecting">Connecting…</string>
+    <string name="telescope_disconnect">Disconnect</string>
+    <string name="telescope_connected">Connected</string>
+    <string name="telescope_disconnected">Not connected</string>
+    <string name="telescope_firmware">Motor firmware %1$s</string>
+
+    <string name="telescope_location">Your location</string>
+    <string name="telescope_location_value">Latitude %1$.4f°, longitude %2$.4f°</string>
+    <string name="telescope_location_unknown">Set your location from the sky map\'s menu first: GoTo is only as good as your location and your phone\'s clock.</string>
+
+    <string name="telescope_alignment">Alignment</string>
+    <string name="telescope_alignment_intro">Point the telescope at two or three bright stars, one at a time, so it learns where it is. Choose stars far apart in the sky.</string>
+    <string name="telescope_not_aligned">Not aligned yet</string>
+    <string name="telescope_one_star">One star: point roughly at a second star far from the first</string>
+    <string name="telescope_aligned">Aligned</string>
+    <string name="telescope_aligned_rms">Aligned, accuracy about %1$.1f arcminutes</string>
+    <string name="telescope_aligned_stars">Stars: %1$s</string>
+    <string name="telescope_add_star">Add alignment star</string>
+    <string name="telescope_clear_alignment">Clear alignment</string>
+    <string name="telescope_restore_alignment">Restore last alignment</string>
+    <string name="telescope_restore_hint">Only restore if the telescope hasn\'t been switched off or moved by hand since.</string>
+    <string name="telescope_pick_star">Choose a star you can see</string>
+    <string name="telescope_pick_star_none">No alignment stars are well placed right now. Check your location and the time.</string>
+    <string name="telescope_star_direction">Altitude %1$d°, towards %2$s</string>
+    <string name="telescope_centre_star">Centre %1$s in the eyepiece with the arrows, then tap Centred.</string>
+    <string name="telescope_centre_star_first">Move the telescope with the arrows until %1$s is in the middle of the eyepiece, then tap Centred.</string>
+    <string name="telescope_centred">Centred</string>
+    <string name="telescope_cancel">Cancel</string>
+
+    <string name="telescope_hand_control">Hand control</string>
+    <string name="telescope_speed">Speed %1$d</string>
+    <string name="telescope_stop">Stop</string>
+    <string name="telescope_up">Up</string>
+    <string name="telescope_down">Down</string>
+    <string name="telescope_left">Left</string>
+    <string name="telescope_right">Right</string>
+    <string name="telescope_reverse_az">Reverse left/right</string>
+    <string name="telescope_reverse_alt">Reverse up/down</string>
+
+    <string name="telescope_status_idle">Stopped</string>
+    <string name="telescope_status_slewing">Slewing to %1$s…</string>
+    <string name="telescope_status_tracking">Tracking %1$s</string>
+    <string name="telescope_status_tracking_nothing">Tracking</string>
+    <string name="telescope_status_manual">Moving</string>
+    <string name="telescope_pointing">Pointing at</string>
+    <string name="telescope_ra_dec">RA %1$s, Dec %2$s</string>
+    <string name="telescope_alt_az">Altitude %1$.1f°, azimuth %2$.1f°</string>
+    <string name="telescope_goto_hint">To point the telescope at anything, tap it on the sky map (or search for it), then tap Point telescope here.</string>
+
+    <string name="telescope_msg_connect_failed">Couldn\'t reach the telescope. Check it is on and your phone is joined to its WiFi.</string>
+    <string name="telescope_msg_connection_lost">The connection to the telescope was lost.</string>
+    <string name="telescope_msg_below_horizon">That object is below your horizon.</string>
+    <string name="telescope_msg_near_zenith">That object is almost straight up; an alt-az mount can\'t follow it there.</string>
+    <string name="telescope_msg_not_aligned">Align the telescope on two stars first.</string>
+    <string name="telescope_msg_stars_too_close">Those stars are too close together. Choose one in a different part of the sky.</string>
+    <string name="telescope_msg_slew_failed">The telescope didn\'t respond in time.</string>
+    <string name="telescope_msg_star_added">Star added. Now add a second star in a different part of the sky.</string>
+    <string name="telescope_msg_alignment_complete">Alignment complete. A third star improves accuracy.</string>
+    <string name="telescope_msg_arrived">On target and tracking.</string>
+    <string name="telescope_msg_no_saved">There is no saved alignment.</string>
+    <string name="telescope_msg_restored">Alignment restored.</string>
+
+    <string name="telescope_dir_n">north</string>
+    <string name="telescope_dir_ne">north-east</string>
+    <string name="telescope_dir_e">east</string>
+    <string name="telescope_dir_se">south-east</string>
+    <string name="telescope_dir_s">south</string>
+    <string name="telescope_dir_sw">south-west</string>
+    <string name="telescope_dir_w">west</string>
+    <string name="telescope_dir_nw">north-west</string>
+</resources>
