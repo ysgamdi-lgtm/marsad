@@ -1,0 +1,134 @@
+/*
+ * Copyright (c) 2026 Penterakt LLC.
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ */
+
+package com.google.android.stardroid.settings
+
+import com.google.android.stardroid.startup.DataStoreStartupState
+import com.google.android.stardroid.testing.assertThat
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.IO
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancelAndJoin
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.test.runTest
+import kotlinx.datetime.Instant
+import okio.FileSystem
+import okio.Path.Companion.toPath
+import kotlin.random.Random
+import kotlin.test.AfterTest
+import kotlin.test.Test
+
+/**
+ * Settings and startup state round-trip through a real DataStore file, on every platform. On iOS,
+ * this is the store the app opens; Android opens the same store through its own factory.
+ */
+class DataStoreSettingsTest {
+    private val path =
+        FileSystem.SYSTEM_TEMPORARY_DIRECTORY
+            .resolve("settings-test-${Random.nextLong()}.preferences_pb")
+            .toString()
+
+    @AfterTest
+    fun deleteFile() {
+        FileSystem.SYSTEM.delete(path.toPath(), mustExist = false)
+    }
+
+    @Test
+    fun valuesWrittenAreReadBackAndOutliveTheStore() =
+        runTest {
+            val firstJob = SupervisorJob()
+            val settings =
+                DataStoreSettings(
+                    settingsDataStore(path, CoroutineScope(Dispatchers.IO + firstJob)),
+                )
+            assertThat(settings.nightMode.first()).isFalse()
+
+            settings.setNightMode(true)
+            settings.setFontSize(FontSize.LARGE)
+            assertThat(settings.nightMode.first()).isTrue()
+            assertThat(settings.fontSize.first()).isEqualTo(FontSize.LARGE)
+
+            // A fresh store on the same file, once the first is gone, sees what was written.
+            firstJob.cancelAndJoin()
+            val reopened =
+                DataStoreSettings(settingsDataStore(path, CoroutineScope(Dispatchers.IO)))
+            assertThat(reopened.nightMode.first()).isTrue()
+            assertThat(reopened.fontSize.first()).isEqualTo(FontSize.LARGE)
+        }
+
+    @Test
+    fun startupStateSharesTheFile() =
+        runTest {
+            val store = settingsDataStore(path, CoroutineScope(Dispatchers.IO))
+            val startup = DataStoreStartupState(store)
+            val settings = DataStoreSettings(store)
+
+            startup.setEulaAcceptedVersion(3)
+            settings.setNightMode(true)
+
+            assertThat(startup.eulaAcceptedVersion.first()).isEqualTo(3)
+            assertThat(settings.nightMode.first()).isTrue()
+        }
+
+    @Test
+    fun lastForegroundIsUnsetUntilRecorded() =
+        runTest {
+            val startup =
+                DataStoreStartupState(settingsDataStore(path, CoroutineScope(Dispatchers.IO)))
+            assertThat(startup.lastForegroundAt.first()).isNull()
+
+            val at = Instant.fromEpochMilliseconds(1_794_000_000_000)
+            startup.setLastForegroundAt(at)
+            assertThat(startup.lastForegroundAt.first()).isEqualTo(at)
+        }
+
+    @Test
+    fun rendererBackendDefaultsToTheInjectedDefaultUntilChosen() =
+        runTest {
+            val settings =
+                DataStoreSettings(
+                    settingsDataStore(path, CoroutineScope(Dispatchers.IO)),
+                    rendererBackendDefault = { RendererBackend.GLES3 },
+                )
+            assertThat(settings.rendererBackend.first()).isEqualTo(RendererBackend.GLES3)
+
+            settings.setRendererBackend(RendererBackend.GLES1)
+            assertThat(settings.rendererBackend.first()).isEqualTo(RendererBackend.GLES1)
+        }
+
+    @Test
+    fun storedRendererBackendIsReadBackWithoutAskingForTheDefault() =
+        runTest {
+            val firstJob = SupervisorJob()
+            DataStoreSettings(settingsDataStore(path, CoroutineScope(Dispatchers.IO + firstJob)))
+                .setRendererBackend(RendererBackend.GLES1)
+            firstJob.cancelAndJoin()
+
+            var defaultAsked = false
+            val reopened =
+                DataStoreSettings(
+                    settingsDataStore(path, CoroutineScope(Dispatchers.IO)),
+                    rendererBackendDefault = {
+                        defaultAsked = true
+                        RendererBackend.GLES3
+                    },
+                )
+            assertThat(reopened.rendererBackend.first()).isEqualTo(RendererBackend.GLES1)
+            assertThat(defaultAsked).isFalse()
+        }
+
+    @Test
+    fun rendererBackendIsClassicByDefault() =
+        runTest {
+            val settings =
+                DataStoreSettings(settingsDataStore(path, CoroutineScope(Dispatchers.IO)))
+            assertThat(settings.rendererBackend.first()).isEqualTo(RendererBackend.GLES1)
+        }
+}

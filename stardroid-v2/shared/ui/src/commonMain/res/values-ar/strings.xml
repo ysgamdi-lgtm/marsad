@@ -1,0 +1,718 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <!-- The terms screen (EulaScreen), shared with the iOS app. -->
+    <string name="eula_title">شروط الخدمة</string>
+    <string name="dialog_accept">موافق</string>
+    <string name="dialog_decline">لا شكرًا</string>
+    <string name="hud_ra_label" translation_description="Map-HUD row label: right ascension of the point at the centre of the screen. Standard astronomy abbreviation; keep short.">م.م.</string>
+    <string name="hud_dec_label" translation_description="Map-HUD row label: declination of the point at the centre of the screen. Standard astronomy abbreviation; keep short.">م.</string>
+    <string name="hud_alt_label" translation_description="Map-HUD row label: altitude (angle above the horizon) of the point at the centre of the screen. Keep short.">ا.</string>
+    <string name="hud_az_label" translation_description="Map-HUD row label: azimuth (compass bearing) of the point at the centre of the screen. Keep short.">س.</string>
+    <string name="hud_fov_label" translation_description="Map-HUD row label: the field of view (how many degrees of sky the screen spans). Keep short.">م.ر.</string>
+    <string name="hud_correction_label" translation_description="Map-HUD row label for the manual sensor-alignment correction the user set by dragging. Keep very short.">ت.</string>
+    <string name="hud_ra_value" translation_description="Right ascension in the conventional hours-and-minutes notation, e.g. \'18h 38m\'. %1$d is hours (0-23), %2$02d is minutes (00-59).">%1$dس %2$02dد</string>
+    <!-- tm:omitted name="hud_signed_degrees_value" reason="identical_to_source" -->
+    <!-- tm:omitted name="hud_azimuth_value" reason="identical_to_source" -->
+    <!-- tm:omitted name="hud_fov_value" reason="identical_to_source" -->
+    <!-- tm:omitted name="hud_fov_value_fine" reason="identical_to_source" -->
+    <!-- tm:omitted name="hud_fov_value_finest" reason="identical_to_source" -->
+    <!-- tm:omitted name="hud_correction_value" reason="identical_to_source" -->
+    <string name="hud_correction_reset" translation_description="Accessibility label for the small button that clears the manual sensor-alignment correction back to zero.">إعادة ضبط تصحيح المحاذاة</string>
+    <string name="hud_fov_locked" translation_description="Accessibility label for the small lock icon shown next to the field-of-view readout while the camera controls the zoom in through-camera mode.">التكبير مقفل بالكاميرا</string>
+    <string-array name="hud_cardinal_directions" translation_description="The sixteen compass-point abbreviations, clockwise from north, used as the azimuth suffix in the map HUD (e.g. N, NNE, NE...). Translate to the locale\'s conventional compass abbreviations.">
+        <item>ش</item>
+        <item>ش ش ش</item>
+        <item>ش ش</item>
+        <item>ش ق ش</item>
+        <item>ق</item>
+        <item>ق ج ق</item>
+        <item>ق ج</item>
+        <item>ج ج ش</item>
+        <item>ج</item>
+        <item>ج ج غ</item>
+        <item>ج غ</item>
+        <item>غ ج غ</item>
+        <item>غ</item>
+        <item>غ ش غ</item>
+        <item>ش غ</item>
+        <item>ش ش غ</item>
+    </string-array>
+    <string name="search_button">بحث</string>
+    <string name="layer_stars">النجوم</string>
+    <string name="layer_constellations">المجموعات النجمية</string>
+    <string name="layer_deep_sky" translation_description="Toggle label for the layer showing deep-sky objects such as galaxies and nebulae.">أجرام الفضاء السحيق</string>
+    <string name="layer_solar_system">الكواكب</string>
+    <string name="layer_meteor_showers">زخات الشهب</string>
+    <string name="layer_satellites" translation_description="Toggle label for the layer showing artificial satellites such as the International Space Station.">الأقمار الصناعية</string>
+    <string name="layer_param_shower_alerts" translation_description="Label for the setting that turns on a notification on the evening a meteor shower peaks.">تنبيهات الذروة</string>
+    <string name="layer_param_shower_alerts_description" translation_description="Explains what the meteor-shower alert setting does: a notification on the evening a shower reaches its annual peak.">إشعاري في مساء يوم ذروة شهب الشهب</string>
+    <string name="layer_param_pass_alerts" translation_description="Label for the setting that turns on a notification shortly before a satellite passes overhead.">تنبيهات المرور</string>
+    <string name="layer_param_pass_alerts_description" translation_description="Explains what the pass-alert setting does: a single notification before the best visible pass of the night.">أبلغني قبل أفضل مرور مرئي كل ليلة</string>
+    <string name="layer_param_eclipse_alerts" translation_description="Label for the setting that turns on a notification before a lunar eclipse begins.">تنبيهات الخسوف</string>
+    <string name="layer_param_eclipse_alerts_description" translation_description="Explains what the eclipse-alert setting does: a single notification before a lunar eclipse starts.">أبلغني قبل بدء خسوف القمر</string>
+    <string name="layer_param_altaz_grid_density" translation_description="Label for the alt/az grid's line-count setting.">عدد الخطوط</string>
+    <string name="layer_param_altaz_grid_density_coarse" translation_description="Option label for the alt/az grid's sparsest setting: 8 azimuth lines, 45 degrees apart.">خشن</string>
+    <string name="layer_param_altaz_grid_density_coarse_desc" translation_description="Explains the coarse alt/az grid density: 8 azimuth lines, matching the 8 compass points.">8 خطوط اتجاه، تطابق وردة البوصلة</string>
+    <string name="layer_param_altaz_grid_density_medium" translation_description="Option label for the alt/az grid's default setting: 12 azimuth lines, 30 degrees apart.">متوسط</string>
+    <string name="layer_param_altaz_grid_density_medium_desc" translation_description="Explains the medium alt/az grid density: 12 azimuth lines, 30 degrees apart.">12 خط اتجاه، بفارق 30°</string>
+    <string name="layer_param_altaz_grid_density_fine" translation_description="Option label for the alt/az grid's densest setting: 24 azimuth lines, 15 degrees apart.">دقيق</string>
+    <string name="layer_param_altaz_grid_density_fine_desc" translation_description="Explains the fine alt/az grid density: 24 azimuth lines, matching the celestial grid's meridian count.">24 خط اتجاه، تطابق الشبكة السماوية</string>
+    <string name="layer_param_grid_brightness" translation_description="Label for the grid layers' line-brightness setting.">سطوع الخطوط</string>
+    <string name="layer_param_grid_brightness_normal" translation_description="Option label for the grid's default line brightness.">عادي</string>
+    <string name="layer_param_grid_brightness_normal_desc" translation_description="Explains the normal grid line brightness: subtle, for a dark-adapted eye.">خطوط خافتة، مريحة للعين المتكيفة مع الظلام</string>
+    <string name="layer_param_grid_brightness_bright" translation_description="Option label for a brighter grid line setting.">ساطع</string>
+    <string name="layer_param_grid_brightness_bright_desc" translation_description="Explains the bright grid line setting.">خطوط أكثر وضوحاً لأوقات الغسق أو السماوات ذات التلوث الضوئي</string>
+    <string name="layer_param_grid_brightness_brightest" translation_description="Option label for the brightest grid line setting.">الأكثر سطوعاً</string>
+    <string name="layer_param_grid_brightness_brightest_desc" translation_description="Explains the brightest grid line setting.">أقوى الخطوط، لأضواء النهار أو سماوات المدن</string>
+    <string name="layer_param_radec_grid_density" translation_description="Label for the celestial (RA/Dec) grid's line-count setting.">عدد الخطوط</string>
+    <string name="layer_param_radec_grid_density_coarse_desc" translation_description="Explains the coarse celestial grid density: a meridian every 3 hours of right ascension and a circle every 30 degrees of declination.">خطوط طول كل 3 ساعات، دوائر كل 30°</string>
+    <string name="layer_param_radec_grid_density_medium_desc" translation_description="Explains the medium celestial grid density: a meridian every 2 hours of right ascension and a circle every 15 degrees of declination.">خطوط طول كل ساعتين، دوائر كل 15°</string>
+    <string name="layer_param_radec_grid_density_fine_desc" translation_description="Explains the fine celestial grid density: a meridian every hour of right ascension and a circle every 10 degrees of declination.">خطوط طول كل ساعة، دوائر كل 10°</string>
+    <string name="satellites_no_data" translation_description="Explanation shown when satellite orbital data has not been downloaded yet and so no satellites can be drawn.">
+    تحتاج مواقع الأقمار الصناعية إلى اتصال بالإنترنت للتحميل. في المرة الأولى، قد تستغرق بضع دقائق حتى تظهر.
+    </string>
+    <string name="layer_grid" translation_description="Toggle label for the layer showing the right ascension / declination grid.">الشبكة السماوية</string>
+    <string name="layer_horizon">الأفق</string>
+    <string name="layer_ecliptic">مسير الشمس</string>
+    <string name="layer_altaz_grid" translation_description="Toggle label for the layer showing the altitude/azimuth (horizontal) coordinate grid, for naked-eye or manual alt-az mount observers.">شبكة الارتفاع والسمت</string>
+    <string name="layer_sky_gradient" translation_description="Toggle label for the daytime sky-brightness gradient and the ground coloring.">تلوين السماء</string>
+    <string name="layer_help_stars" translation_description="Long-press explanation of the stars layer.">النجوم، مصنفة حسب السطوع وملونة حسب اللون. انقر على أي نجمة للحصول على التفاصيل.</string>
+    <string name="layer_help_constellations" translation_description="Long-press explanation of the constellations layer.">خطوط وأسماء الأبراج، لمساعدتك على الاهتداء بين أنماط النجوم.</string>
+    <string name="layer_help_deep_sky" translation_description="Long-press explanation of the deep-sky layer.">
+    المجرات والسدم والعناقيد النجمية: أجسام تقع بعيداً جداً عن نظامنا الشمسي. يحتاج الكثير منها إلى مناظير مقربة (دربيل) أو تلسكوب لرؤيتها حقاً.
+    </string>
+    <string name="layer_help_solar_system" translation_description="Long-press explanation of the solar system layer.">الشمس، والقمر (مع مرحلته الحالية) والكواكب.</string>
+    <string name="layer_help_meteor_showers" translation_description="Long-press explanation of the meteor showers layer.">نقطة إشعاع كل زخة شهب سنوية: النقطة في السماء التي تبدو شهب الشهب منطلقة منها.</string>
+    <string name="layer_help_satellites" translation_description="Long-press explanation of the satellites layer.">
+    الأقمار الصناعية مثل محطة الفضاء الدولية (ISS) ومحطة تيانغونغ (CSS)، تظهر في مواقعها الحالية. تتطلب بيانات مدارية مُحَمَّلة حديثاً.
+    </string>
+    <string name="layer_help_grid" translation_description="Long-press explanation of the celestial grid layer.">
+    شبكة الإحداثيات السماوية للمطلع المستقيم والميل: نظير خطوط الطول والعرض في السماء. وهي ثابتة بالنسبة للنجوم.
+    </string>
+    <string name="layer_help_horizon" translation_description="Long-press explanation of the horizon layer.">خط الأفق ونقاط البوصلة، لتتمكن من معرفة اتجاه الشمال ومكان الأرض.</string>
+    <string name="layer_help_ecliptic" translation_description="Long-press explanation of the ecliptic layer.">
+    المسار الذي تسلكه الشمس عبر السماء خلال العام. يظل القمر والكواكب قريبين منه دائماً.
+    </string>
+    <string name="layer_help_altaz_grid" translation_description="Long-press explanation of the alt/az grid layer.">
+    شبكة من الارتفاع (الارتفاع فوق الأفق) والسمت (اتجاه البوصلة). على عكس الشبكة السماوية، فهي ثابتة على أفقك وليست على النجوم.
+    </string>
+    <string name="layer_help_sky_gradient" translation_description="Long-press explanation of the sky coloring toggle.">يظلل السماء لتتوافق مع وقت اليوم، مضيئة نهاراً ومظلمة ليلاً، ويلون الأرض.</string>
+    <string name="layer_help_hud" translation_description="Long-press explanation of the pointing readout toggle.">عرض اتجاه توجيه هاتفك: اتجاه البوصلة والارتفاع.</string>
+    <string name="layer_help_camera" translation_description="Long-press explanation of the through-camera toggle.">
+    يعرض الكاميرا الحية خلف خريطة السماء بحيث تتراكب السماء المرسومة مع الحقيقية. يتطلب مستشعرات حركات.
+    </string>
+    <string name="layer_help_options_solar_system" translation_description="Long-press note listing what can be customized on the solar system layer.">
+    حجم القرص: حجم رسم الشمس والقمر والكواكب.
+تنبيهات الخسوف: إشعار قبل حدوث خسوف القمر.
+    </string>
+    <string name="layer_help_options_satellites" translation_description="Long-press note listing what can be customized on the satellites layer.">تنبيهات المرور: إشعار قبل أفضل مرور مرئي في كل ليلة.</string>
+    <string name="layer_help_options_meteor_showers" translation_description="Long-press note listing what can be customized on the meteor showers layer.">تنبيهات الذروة: إشعار في مساء يوم وصول زخة شهب إلى ذروتها السنوية.</string>
+    <string name="layer_help_options_grid" translation_description="Long-press note listing what can be customized on the celestial grid layer.">
+    عدد الخطوط: خط كل 3 أو 2 أو 1 ساعة وكل 30° أو 15° أو 10°.
+سطوع الخط: عادي، ساطع أو الأشد سطوعاً، لأوقات الشفق أو النهار أو الأجواء الملوثة ضوئياً.
+    </string>
+    <string name="layer_help_options_altaz_grid" translation_description="Long-press note listing what can be customized on the alt/az grid layer.">
+    عدد الخطوط: 8، 12 أو 24 خط اتجاه.
+سطوع الخطوط: عادي، ساطع أو الأشد سطوعاً، من أجل الشفق، ضوء النهار أو السماوات الملوثة بالضوء.
+    </string>
+    <string name="layer_help_customizable" translation_description="Heading in the layer help popup above the list of customizable options.">ما يمكنك تخصيصه</string>
+    <string name="layer_help_expand_hint" translation_description="Hint in the layer help popup for layers with options, pointing to the arrow button on the row.">انقر على السهم الموجود في السطر لتغيير هذه الإعدادات.</string>
+    <string name="layer_help_customize" translation_description="Button in the layer help popup that opens the Layers sheet on that layer's options.">تخصيص</string>
+    <string name="layer_help_close" translation_description="Button that dismisses the layer help popup.">فهمت</string>
+    <string name="layer_help_long_click_label" translation_description="Accessibility label for the long-press action on a layer row, which shows an explanation of the layer.">عرض وظيفة هذا العنصر</string>
+    <string name="layers_sheet_title" translation_description="Title of the bottom sheet listing sky map layers the user can show or hide.">الطبقات</string>
+    <string name="layers_group_objects" translation_description="Layers-sheet group header for layers that draw sky objects (stars, planets, deep-sky objects).">الأجرام</string>
+    <string name="layers_group_reference" translation_description="Layers-sheet group header for reference elements drawn over the sky (coordinate grid, horizon, ecliptic).">المراجع</string>
+    <string name="layers_group_display" translation_description="Layers-sheet group header for display settings that change how the sky is rendered rather than what is drawn.">العرض</string>
+    <string name="show_layers" translation_description="Accessibility description and label for the button opening the layer-visibility sheet, which holds the layers that do not fit on the rail plus display options.">المزيد من الطبقات والخيارات</string>
+    <string name="more_button" translation_description="Accessibility label and tooltip for the map-screen button (three vertical dots) opening the overflow menu of further destinations such as Gallery and Settings.">المزيد من الخيارات</string>
+    <string name="night_mode">وضع الليل</string>
+    <string name="switch_to_manual" translation_description="Tooltip and accessibility label for the button that switches the map from auto (sensor-driven) mode to manual (drag) mode.">التبديل إلى الوضع اليدوي</string>
+    <string name="switch_to_auto" translation_description="Tooltip and accessibility label for the button that switches the map from manual (drag) mode to auto (sensor-driven) mode.">التبديل إلى الوضع التلقائي</string>
+    <string name="layer_hud" translation_description="Layers-sheet Display toggle that shows the heads-up readout of where the phone is pointing (compass direction and altitude) over the star map.">قراءة التوجيه</string>
+    <string name="layer_camera" translation_description="Layers-sheet Display toggle that shows the live rear-camera image behind the star map, so the drawn sky overlays the real one.">وضع الكاميرا المباشرة</string>
+    <string name="layer_camera_needs_sensors" translation_description="Subtitle explaining why the through-camera toggle is disabled: the device has no usable motion sensors, and the mode needs the map to follow where the phone points.">يتطلب مستشعرات حركة لا يمتلكها هذا الجهاز</string>
+    <string name="ar_exposure_slider" translation_description="Accessibility label for the slider adjusting the camera\'s exposure compensation while through-camera mode is on.">تعريض الكاميرا</string>
+    <string name="ar_dimmer_slider" translation_description="Accessibility label for the slider dimming the camera image behind the star map while through-camera mode is on.">معتم الكاميرا</string>
+    <!-- tm:omitted name="ar_iso_slider_label" reason="identical_to_source" -->
+    <string name="ar_iso_slider" translation_description="Accessibility label for the temporary developer slider setting the camera\'s manual ISO sensitivity in through-camera mode.">ISO الكاميرا</string>
+    <string name="ar_shutter_slider_label" translation_description="Very short label for the temporary developer slider setting the camera\'s manual shutter (exposure) time in through-camera mode.">غ.</string>
+    <string name="ar_shutter_slider" translation_description="Accessibility label for the temporary developer slider setting the camera\'s manual shutter (exposure) time in through-camera mode.">زمن غالق الكاميرا</string>
+    <string name="ar_controls_title" translation_description="Heading of the collapsible through-camera panel holding the exposure and dimmer sliders.">الكاميرا</string>
+    <string name="ar_controls_expand" translation_description="Accessibility label for the header that opens the collapsed through-camera exposure and dimmer panel.">إظهار عناصر تحكم الكاميرا</string>
+    <string name="ar_controls_collapse" translation_description="Accessibility label for the header that collapses the through-camera exposure and dimmer panel.">إخفاء عناصر تحكم الكاميرا</string>
+    <string name="ar_group_auto" translation_description="Heading above the through-camera slider that adjusts the camera\'s automatic exposure.">التعرض التلقائي</string>
+    <string name="ar_group_manual" translation_description="Heading above the through-camera sliders that set the camera\'s ISO and shutter time by hand.">التعرض اليدوي</string>
+    <string name="ar_auto_off_note" translation_description="Note under the auto-exposure heading while manual exposure is in use: auto exposure is switched off. Touching the slider switches it back on.">متوقف أثناء تشغيل الوضع اليدوي</string>
+    <string name="ar_manual_off_note" translation_description="Note under the manual-exposure heading while auto exposure is in use: moving either slider switches auto exposure off.">انقل لإيقاف التشغيل التلقائي</string>
+    <string name="share_shutter_button" translation_description="Accessibility label for the round shutter button that captures and shares the current through-camera view.">شارك هذا المنظر</string>
+    <string name="ar_exposure_auto" translation_description="Readout shown when a manual camera exposure slider sits at its automatic position.">تلقائي</string>
+    <string name="time_travel_button">السفر عبر الزمن</string>
+    <string name="location_button" translation_description="Button on the map screen that opens the location management sheet">الموقع</string>
+    <string name="gallery_button" translation_description="Map-screen menu item that opens a gallery of photographs of celestial objects. Not the user\'s own photos - these are catalog images from sources such as NASA and ESA.">معرض السماء</string>
+    <string name="settings_button">الإعدادات</string>
+    <string name="calibration_button">معايرة</string>
+    <string name="help_button">مساعدة</string>
+    <string name="tutorial_button">البرنامج التعليمي</string>
+    <string name="whats_new_button" translation_description="Map-screen menu item that opens the What's New and Credits screen">ما الجديد</string>
+    <string name="widgets_button" translation_description="Map-screen menu item that opens the list of home-screen widgets the app offers">الأدوات</string>
+    <string name="support_button" translation_description="Map-screen menu item that opens the screen listing ways to support مرصد السماء">الدعم</string>
+    <string name="support_screen_title" translation_description="Title of the screen listing ways to support مرصد السماء">دعم مرصد السماء</string>
+    <string name="support_intro" translation_description="Opening paragraph of the Support screen. مرصد السماء is a free, open-source app.">
+    تطبيق مرصد السماء مجاني ومفتوح المصدر، وسيظل كذلك. إذا أعجبك، فإليك بعض الطرق للمساعدة.
+    </string>
+    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">أعجب بـ مرصد السماء على GitHub</string>
+    <string name="support_star_desc" translation_description="Support screen row description: starring helps other people find the app">هذا يساعد الآخرين في العثور على التطبيق.</string>
+    <string name="support_issues_title" translation_description="Support screen row: report a problem or suggest an idea on GitHub">الإبلاغ عن مشكلة أو اقتراح فكرة</string>
+    <string name="support_issues_desc" translation_description="Support screen row description: opens the issue tracker on GitHub">فتح مشكلة على GitHub.</string>
+    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">قيم مرصد السماء</string>
+    <string name="support_rate_desc" translation_description="Support screen row description: a store review helps other stargazers find the app">تساعد المراجعة في المتجر رصاد النجوم الآخرين في العثور علينا.</string>
+    <string name="support_share_title" translation_description="Support screen row: share the app with a friend">أخبر صديقاً</string>
+    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">شارك مرصد السماء مع شخص يحب سماء الليل.</string>
+    <string name="support_bmac_title" translation_description="Support screen row: make a small voluntary donation on the Buy Me a Coffee website">اشتري لنا قهوة</string>
+    <string name="support_bmac_desc" translation_description="Support screen row description: donations are optional">إغفاءة صغيرة اختيارية للمساهمة في تكاليف التطوير.</string>
+    <string name="support_tip_title" translation_description="iOS Support screen row title: leave a one-time voluntary tip for the developer, paid through the App Store">ترك إغراء</string>
+    <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">
+    إكرامية اختيارية لمرة واحدة لدعم تكلفة التطوير. يظل تطبيق مرصد السماء مجانياً في كلتا الحالتين.
+    </string>
+    <string name="tip_mercury" translation_description="Name of the smallest tip amount, a planet name used as a button label next to the price. Mercury, the smallest planet">عطارد</string>
+    <string name="tip_mars" translation_description="Name of the middle tip amount, a planet name used as a button label next to the price. Mars">المريخ</string>
+    <string name="tip_jupiter" translation_description="Name of the largest tip amount, a planet name used as a button label next to the price. Jupiter, the biggest planet">المشتري</string>
+    <string name="support_tip_thanks" translation_description="Shown after a tip purchase succeeds">شكراً لك، وسماء صافية!</string>
+    <string name="support_tip_pending" translation_description="Shown when a tip purchase is waiting for approval, for example from a family organizer">إكراميتك في انتظار الموافقة. شكراً لك!</string>
+    <string name="support_tip_failed" translation_description="Shown when a tip purchase did not go through">لم تتم عملية الشراء بنجاح. يُرجى المحاولة مرة أخرى لاحقاً.</string>
+    <string name="support_privacy_title" translation_description="Support screen row title: opens the privacy policy web page">سياسة الخصوصية</string>
+    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data مرصد السماء collects and how to opt out">البيانات التي يجمعها مرصد السماء، وكيفية إلغاء الاشتراك.</string>
+    <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">هل جربت مرصد السماء؟ إنه تطبيق قبلي مجاني ومفتوح المصدر لهاتفك: %1$s</string>
+    <string name="support_thanks_html" translation_description="HTML section at the bottom of the Support screen thanking donors and open-source contributors. %1$s is a list of donor names and %2$s a list of contributor names. Please do not change the &lt; and &gt; markup or the placeholders."><![CDATA[<h2>شكراً لك</h2> <h3>الداعمون</h3> <p>%1$s</p> <h3>مساهمو المصادر المفتوحة</h3> <p>%2$s</p> <p>تعرف على أحدث المساهمين على <a href="https://github.com/sky-map-team/stardroid/graphs/contributors">GitHub</a>.</p>]]></string>
+    <string name="layer_param_disc_size">حجم القرص</string>
+    <string name="layer_param_disc_size_true">المقياس الحقيقي</string>
+    <string name="layer_param_disc_size_true_desc">
+    الحجم الحقيقي في السماء عند كل تكبير. الكواكب تبدو كنقاط حتى تقوم بالتكبير عليها مباشرةً.
+    </string>
+    <string name="layer_param_disc_size_glyphs">الرموز</string>
+    <string name="layer_param_disc_size_glyphs_desc">
+    يتم تحديد حجمها بناءً على حجم كل جرم حقيقي، وليس كيف يبدو. سهلة الرؤية عند أي تكبير.
+    </string>
+    <string name="layer_param_disc_size_auto">ثابت</string>
+    <string name="layer_param_disc_size_auto_desc">يحافظ على حجم ثابت على الشاشة أثناء التكبير، ثم يتحول إلى الحجم الحقيقي.</string>
+    <string name="layer_param_expand">إظهار خيارات لـ %1$s</string>
+    <string name="search_label">ابحث في الفضاء</string>
+    <string name="search_hint" translation_description="Placeholder text in the search field showing example search targets.">مثال: المريخ أو M31</string>
+    <string name="search_coordinates_hint" translation_description="Helper text under the search field showing that celestial coordinates (right ascension and declination) can be typed directly, with two example formats.">أو أدخل الإحداثيات: 12h 30m, +45° أو 187.5 -45.2</string>
+    <string name="search_go" translation_description="Button that starts navigating the sky map toward the typed search target.">اذهب</string>
+    <string name="search_target_info" translation_description="Button on the search status bar that opens the info card of the object being looked for.">معلومات</string>
+    <string name="search_cancel">إلغاء</string>
+    <string name="search_no_results">لم يتم العثور على نتائج. ربما الجسم غير مرئي في هذا الوقت.</string>
+    <string name="search_standing_on_earth" translation_description="Friendly message shown when the user searches for Earth, which cannot be pointed at because they are standing on it.">أنت تقف عليه!</string>
+    <string name="search_target_looking_message" translation_description="Status shown while the user is being guided toward a search target. %1$s is the object name.">البحث عن: %1$s</string>
+    <string name="search_target_found_message" translation_description="Status shown when the search target has been found and is centered on screen. %1$s is the object name.">تم العثور على: %1$s</string>
+    <string name="search_overlay_prompt">وجّه هاتفك نحو السهم</string>
+    <string name="time_travel_title">السفر عبر الزمن</string>
+    <string name="time_travel_visiting" translation_description="Readout in the time travel dialog showing the currently chosen destination date and time. %1$s is the formatted date and time.">زيارة: %1$s</string>
+    <string name="time_travel_pick_date" translation_description="Button in the time travel dialog that opens a date picker.">تعيين التاريخ</string>
+    <string name="time_travel_pick_time" translation_description="Button in the time travel dialog that opens a time picker.">تعيين الوقت</string>
+    <string name="time_travel_select_event" translation_description="Placeholder hint for the dropdown list of popular astronomical events in the time travel dialog.">حدد حدثًا شائعًا…</string>
+    <string name="time_travel_go" translation_description="Button that starts time travel to the chosen date.">انطلق</string>
+    <string name="time_travel_from_now">ابدأ من الآن</string>
+    <string name="time_travel_ok">حسناً</string>
+    <string name="time_travel_cancel">إلغاء</string>
+    <!-- tm:omitted name="time_travel_slower" reason="identical_to_source" -->
+    <!-- tm:omitted name="time_travel_pause" reason="identical_to_source" -->
+    <!-- tm:omitted name="time_travel_faster" reason="identical_to_source" -->
+    <string name="time_travel_return" translation_description="Player button that ends time travel and returns the map to the present.">الآن</string>
+    <string name="time_travel_second_speed">السفر &gt; @ 1 ثانية/ثانية</string>
+    <string name="time_travel_minute_speed">السفر &gt; @ 1 دقيقة/ثانية</string>
+    <string name="time_travel_10minute_speed">السفر &gt; @ 10 دقائق/ثانية</string>
+    <string name="time_travel_hour_speed">السفر &gt; @ 1 ساعة/ثانية</string>
+    <string name="time_travel_day_speed">السفر &gt; @ 1 يوم/ثانية</string>
+    <string name="time_travel_week_speed">السفر &gt; @ 1 أسبوع/ثانية</string>
+    <string name="time_travel_second_speed_back">السفر &lt; @ 1 ثانية/ثانية</string>
+    <string name="time_travel_minute_speed_back">السفر &lt; @ 1 دقيقة/ثانية</string>
+    <string name="time_travel_10minute_speed_back">السفر &lt; @ 10 دقائق/ثانية</string>
+    <string name="time_travel_hour_speed_back">السفر &lt; @ 1 ساعة/ثانية</string>
+    <string name="time_travel_day_speed_back">السفر &lt; @ 1 يوم/ثانية</string>
+    <string name="time_travel_week_speed_back">السفر &lt; @ 1 أسبوع/ثانية</string>
+    <string name="time_travel_now" translation_description="Time travel picker entry that resets the destination to the present moment.">الآن</string>
+    <string name="time_travel_next_sunset">غروب الشمس التالي في المساء</string>
+    <string name="time_travel_next_sunrise">شروق الشمس التالي في الصباح</string>
+    <string name="time_travel_next_full_moon">القمر الكامل التالي</string>
+    <string name="time_travel_next_new_moon">القمر الجديد التالي</string>
+    <string name="time_travel_six_planet_parade_2026">عرض ستة كواكب، 28 فبراير 2026</string>
+    <string name="time_travel_lunar_eclipse_2026">كسوف قمري كلي، 3 مارس 2026</string>
+    <string name="time_travel_lyrids_2026">زخة شهب الليريات، 22 أبريل 2026</string>
+    <string name="time_travel_venus_jupiter_2026">اقتران الزهرة والمشتري، 9 يونيو 2026</string>
+    <string name="time_travel_mars_uranus_2026">اقتراب المريخ وأورانوس، 4 يوليو 2026</string>
+    <string name="time_travel_solar_eclipse_2026">كسوف شمسي كلي، 12 أغسطس 2026</string>
+    <string name="time_travel_perseids_2026">زخة بيرسيوس النيزكية، 12-13 أغسطس 2026</string>
+    <string name="time_travel_lunar_eclipse_aug_2026" translation_description="Name of an astronomical event in the time travel picker. Keep the date format suitable for your locale.">خسوف جزئي للقمر، 28 أغسطس 2026</string>
+    <string name="time_travel_jupiter_occultation_2026">حجب القمر لكوكب المشتري، 6 أكتوبر 2026</string>
+    <string name="time_travel_geminids_2026">زخة الجوزاء النيزكية، 13-14 ديسمبر 2026</string>
+    <string name="time_travel_supermoon_2026">قمر عملاق في عشية عيد الميلاد، 24 ديسمبر 2026</string>
+    <string name="time_travel_mercury_transit_2016">عبور عطارد في 9 مايو 2016</string>
+    <string name="time_travel_solar_eclipse_2024">كسوف الشمس الكلي لأمريكا الشمالية في 8 أبريل 2024</string>
+    <string name="time_travel_apollo_11">هبوط أبولو 11 على القمر</string>
+    <string name="time_travel_jupiter_saturn_2020">اقتران المشتري وزحل في 2020</string>
+    <string name="time_travel_stopped">إيقاف السفر عبر الزمن مؤقتًا</string>
+    <string name="sun_wont_set_message">الشمس لن تغيب خلال الـ 24 ساعة القادمة في موقعك الحالي.</string>
+    <string name="time_travel_start_message" translation_description="Toast message when time travel starts toward a chosen destination. %1$s is the formatted destination date and time.">السفر عبر الزمن إلى %1$s ...</string>
+    <string name="time_travel_close_message">العودة إلى الحاضر ...</string>
+    <string name="satellite_next_pass" translation_description="Heading above the table of upcoming good passes on a satellite\'s info card.">المرورات الجيدة القادمة</string>
+    <string name="satellite_pass_col_when" translation_description="Column heading in the satellite pass table: the date and time the pass starts.">الوقت</string>
+    <string name="satellite_pass_col_rises" translation_description="Column heading in the satellite pass table: the compass direction where the satellite rises. Keep it short.">الشروق</string>
+    <string name="satellite_pass_col_peak" translation_description="Column heading in the satellite pass table: the highest angle above the horizon the satellite reaches. Keep it short.">الذروة</string>
+    <string name="satellite_pass_col_magnitude" translation_description="Column heading in the satellite pass table: the satellite\'s brightness magnitude at its brightest. Keep it short.">القدر</string>
+    <string name="satellite_pass_shadow" translation_description="Tells the user the satellite will fade out mid-pass when it enters the Earth\'s shadow. %1$s is a time.">يتلاشى في ظل الأرض عند %1$s</string>
+    <string name="satellite_no_pass" translation_description="Shown on a satellite info card when no bright, high pass is coming up in the next few days.">لا توجد مرورات جيدة في الأيام القليلة القادمة</string>
+    <string name="satellite_pass_unknown" translation_description="Shown on a satellite info card when the downloaded orbit data is too old to predict pass times reliably.">بيانات المدار قديمة جداً للتنبؤ بالمرور</string>
+    <string name="upcoming_well_placed" translation_description="Row in an object\'s Upcoming list: the planet is high enough to observe tonight; %1$s is the time from which it is well placed">مرصود جيداً من %1$s</string>
+    <string name="upcoming_shower_peak" translation_description="Row in a meteor shower\'s Upcoming list: when the shower next peaks; %1$s is a date">ذروة %1$s</string>
+    <string name="object_info_upcoming" translation_description="Heading above the list of upcoming events (passes, eclipses, moon phases) on an object\'s info card.">القادمة</string>
+    <string name="object_info_eclipse_title" translation_description="Heading above the next lunar eclipse details on the Moon\'s info card.">خسوف القمر</string>
+    <string name="object_info_no_eclipse" translation_description="Shown on the Moon\'s info card when no lunar eclipse is coming up in the searched time range.">لا يتوقع خسوف قمري قريباً</string>
+    <string name="object_info_eclipse_greatest" translation_description="The next lunar eclipse\'s type and the date and time of maximum eclipse (when it peaks). %1$s is a localized eclipse type like \'Total lunar eclipse\', %2$s a date, %3$s a time.">%1$s — الذروة %2$s عند %3$s</string>
+    <string name="object_info_eclipse_totality" translation_description="The start and end time of totality during a total lunar eclipse. %1$s and %2$s are times.">الكسوف الكلي %1$s – %2$s</string>
+    <string name="object_info_image_credit" translation_description="Attribution line under the object\'s photo; %1$s is the credited source, e.g. NASA/ESA">الصورة: %1$s</string>
+    <string name="object_info_fun_fact" translation_description="An interesting trivia line on the object info card; %1$s is the fact text">حقيقة ممتعة: %1$s</string>
+    <string name="object_info_distance">المسافة:</string>
+    <string name="object_info_size">الحجم:</string>
+    <string name="object_info_mass">الكتلة:</string>
+    <string name="object_info_spectral_class" translation_description="Label for a star\'s spectral classification (e.g. G2V) on the info card">الفئة الطيفية:</string>
+    <string name="object_info_magnitude">القدر الظاهري:</string>
+    <string name="object_info_rises" translation_description="Label on the info card for the time the object next rises above the horizon at the user\'s location">يشرق:</string>
+    <string name="object_info_sets" translation_description="Label on the info card for the time the object next sets below the horizon at the user\'s location">يغرب:</string>
+    <string name="object_info_always_above_horizon" translation_description="Info-card line shown for a circumpolar object that never sets at the user\'s location">دائمًا فوق الأفق في موقعك</string>
+    <string name="object_info_always_below_horizon" translation_description="Info-card line shown for an object that never rises at the user\'s location">دائمًا تحت الأفق في موقعك</string>
+    <string name="object_info_also_known_as" translation_description="Label on the info card above the object\'s alternative names (aliases and catalog designations), e.g. M31 and NGC 224">يُعرف أيضًا باسم:</string>
+    <string name="object_info_see_also" translation_description="Heading above links to related celestial objects on the info card">انظر أيضًا</string>
+    <string name="object_info_find_in_sky">ابحث في السماء</string>
+    <string name="object_info_close" translation_description="Button that closes the object info card">إغلاق</string>
+    <string name="object_info_tap_to_close">اضغط للإغلاق</string>
+    <string name="tonight_lunar_eclipse_total" translation_description="Tonight-widget row: a total lunar eclipse is starting soon or under way">خسوف كلي للقمر</string>
+    <string name="tonight_lunar_eclipse_partial" translation_description="Tonight-widget row: a partial lunar eclipse is starting soon or under way">خسوف جزئي للقمر</string>
+    <string name="tonight_lunar_eclipse_penumbral" translation_description="Tonight-widget row: a penumbral lunar eclipse is starting soon or under way">خسوف شبه الظل للقمر</string>
+    <string name="location_management_title">موقعك</string>
+    <string name="location_source_auto">تلقائي</string>
+    <string name="location_source_manual">يدوي</string>
+    <string name="location_source_acquiring">جاري الحصول على الموقع…</string>
+    <string name="location_source_unset">لم يتم تعيين موقع</string>
+    <string name="location_source_hardware_unavailable">الموقع غير متاح على هذا الجهاز</string>
+    <string name="location_switch_to_auto">استخدم تحديد الموقع التلقائي</string>
+    <string name="location_switch_to_manual">أدخل الموقع يدويًا</string>
+    <string name="location_change">تغيير الموقع</string>
+    <string name="location_set_toast">تم تعيين الموقع إلى %1$s</string>
+    <string name="location_long_lat">خط الطول:%1$.2f، خط العرض:%2$.2f</string>
+    <string name="location_map_unavailable">الخريطة غير متاحة</string>
+    <string name="location_map_content_description" translation_description="Accessibility description of the static map image showing the current location of the user">خريطة موقعك الحالي</string>
+    <string name="location_permission_dialog_title" translation_description="Title of the dialog that requests location permission from the user. The permission is optional - the app works fully without it - and the title must not imply otherwise">الموقع (اختياري)</string>
+    <string name="location_permission_dialog_message" translation_description="Body text of the dialog requesting location permission, explaining why the app uses it, that it is optional, and what happens without it">
+    يستخدم مرصد السماء موقعك التقريبي لعرض سماء الليل الصحيحة. هذا الإذن اختياري — يمكنك رفضه وإدخال موقعك يدويًا بدلاً من ذلك، أو اتخاذ القرار لاحقًا. إذا قررت لاحقًا، فلن تكون الخريطة دقيقة حتى يتم تعيين موقعك.
+    </string>
+    <string name="location_permission_grant">منح الإذن</string>
+    <string name="location_permission_enter_manually">أدخل يدويّاً</string>
+    <string name="location_permission_later">لاحقاً</string>
+    <string name="location_permanently_denied_title">إذن مطلوب</string>
+    <string name="location_permanently_denied_message">تم رفض إذن الموقع بشكل دائم. افتح إعدادات التطبيق لتفعيله مجددًا.</string>
+    <string name="location_open_settings">فتح إعدادات التطبيق</string>
+    <string name="location_acquiring_title">جاري البحث عن موقعك…</string>
+    <string name="location_acquiring_message">لا يزال البحث جاريًا عن موقعك…</string>
+    <string name="location_keep_waiting">استمر في الانتظار</string>
+    <string name="location_manual_entry_title">أدخل موقعك</string>
+    <string name="location_place_name_hint">اسم المدينة أو المكان</string>
+    <string name="location_latitude_hint" translation_description="Floating label above the latitude input field. Kept short so it doesn't wrap next to the N/S hemisphere toggle.">خط العرض</string>
+    <!-- tm:omitted name="location_latitude_placeholder" reason="identical_to_source" -->
+    <string name="location_longitude_hint" translation_description="Floating label above the longitude input field. Kept short so it doesn't wrap next to the E/W hemisphere toggle.">خط الطول</string>
+    <!-- tm:omitted name="location_longitude_placeholder" reason="identical_to_source" -->
+    <string name="location_resolve_button">حل</string>
+    <string name="location_set_button">تعيين الموقع</string>
+    <string name="location_place_not_found">لم يتم العثور على المكان — جرب اسمًا أكثر تحديدًا</string>
+    <string name="location_geocoder_offline">لا توجد إنترنت — أدخل الإحداثيات مباشرة</string>
+    <string name="location_geocoder_unavailable">لا توجد خدمة تحديد الموقع الجغرافي على هذا الجهاز — أدخل الإحداثيات مباشرةً</string>
+    <string name="location_geocoder_failed" translation_description="Inline message shown when place name lookup fails for a reason other than being offline or the place not existing">فشل البحث عن المكان — أدخل الإحداثيات مباشرة</string>
+    <string name="location_invalid_latitude">يجب أن يكون خط العرض بين −90 و 90</string>
+    <string name="location_invalid_longitude">يجب أن يكون خط الطول بين −180 و 180</string>
+    <string name="location_hemisphere_north_description" translation_description="Accessibility label for the latitude hemisphere toggle button, selected for a positive value">النصف الشمالي من الكرة الأرضية (خط عرض موجب)</string>
+    <string name="location_hemisphere_south_description" translation_description="Accessibility label for the latitude hemisphere toggle button, selected for a negative value">النصف الجنوبي من الكرة الأرضية (خط عرض سالب)</string>
+    <string name="location_hemisphere_east_description" translation_description="Accessibility label for the longitude hemisphere toggle button, selected for a positive value">النصف الشرقي من الكرة الأرضية (خط طول موجب)</string>
+    <string name="location_hemisphere_west_description" translation_description="Accessibility label for the longitude hemisphere toggle button, selected for a negative value">النصف الغربي من الكرة الأرضية (خط طول سالب)</string>
+    <!-- tm:omitted name="location_coordinate_format" reason="identical_to_source" -->
+    <string name="settings_back" translation_description="Content description for the back arrow leaving the settings screen">رجوع</string>
+    <string name="dialog_ok_button">حسناً</string>
+    <string name="whats_new_dialog_title">ما الجديد</string>
+    <string name="help_dialog_title">مساعدة</string>
+    <string name="help_version" translation_description="Version line at the top of the Help screen. %1$s is the app version name">الإصدار %1$s</string>
+    <string name="whats_new_screen_title" translation_description="Title of the screen showing the release notes and the credits">ما الجديد والاعتمادات</string>
+    <string name="help_search_hint" translation_description="Placeholder in the Help screen\'s search box, which filters the help document to the sections matching what is typed">البحث في المساعدة</string>
+    <string name="help_search_clear" translation_description="Accessibility label for the button that clears the Help screen\'s search box">مسح البحث</string>
+    <string name="help_search_no_results" translation_description="Shown on the Help screen when nothing matches the search. %1$s is the text the user typed">لا توجد أقسام مساعدة تطابق “%1$s”.</string>
+    <string name="help_symbol_key_title" translation_description="Heading of the Help section explaining the map symbols used for deep-sky objects">رموز الخريطة</string>
+    <string name="help_symbol_key_intro" translation_description="Introductory sentence for the map-symbol key in Help">تُعلّم الأجرام السماوية العميقة وزخات الشهب برمز يوضح نوعها:</string>
+    <string name="symbol_key_galaxy" translation_description="Symbol-key label: the marker used for galaxies">مجرة</string>
+    <string name="symbol_key_open_cluster" translation_description="Symbol-key label: the marker used for open star clusters">عنقود مفتوح</string>
+    <string name="symbol_key_globular_cluster" translation_description="Symbol-key label: the marker used for globular star clusters">عنقود مغلق</string>
+    <string name="symbol_key_diffuse_nebula" translation_description="Symbol-key label: the marker used for diffuse nebulae">سديم منتشر</string>
+    <string name="symbol_key_planetary_nebula" translation_description="Symbol-key label: the marker used for planetary nebulae">سديم كوكبي</string>
+    <string name="symbol_key_supernova_remnant" translation_description="Symbol-key label: the marker used for supernova remnants">بقايا مستعر أعظم</string>
+    <string name="symbol_key_asterism" translation_description="Symbol-key label: the marker used for asterisms and star clouds">كوكبة نجمية أو سحابة نجمية</string>
+    <string name="symbol_key_other" translation_description="Symbol-key label: the marker used for deep-sky objects of any other type">جرم سماوي عميق آخر</string>
+    <string name="symbol_key_meteor_radiant" translation_description="Symbol-key label: the marker for the point in the sky meteors of a shower appear to come from">نقطة إشعاع زخة شهب</string>
+    <string name="symbol_key_meteor_radiant_peak" translation_description="Symbol-key label: the brighter marker used when a meteor shower is near its peak activity">زخة شهب قرب ذروتها</string>
+    <string name="diagnostics_accelerometer">مقياس التسارع</string>
+    <string name="diagnostics_compass">البوصلة</string>
+    <string name="diagnostics_gyroscope">جيروسكوب</string>
+    <string name="warm_welcome_slide1_title">استكشف الكون</string>
+    <string name="warm_welcome_slide1_desc" translation_description="Description for the first slide of the Warm Welcome onboarding, shown under a guided tour of the map controls">
+    استخدم الطبقات على اليسار لتصفية النجوم، الكوكبات، الكواكب، والمزيد. الأزرار في أسفل اليمين تبحث في السماء، تنتقل عبر الزمن، وتبدل أوضاع العرض. انقر على السماء في أي وقت لإخفاء أو إظهار عناصر التحكم.
+    </string>
+    <string name="warm_welcome_slide2_title">تنقل عبر السماء</string>
+    <string name="warm_welcome_slide2_desc" translation_description="Description for the second slide of the Warm Welcome onboarding. Please do not change the &lt; and &gt; markup"><![CDATA[وجه هاتفك لتنظر حولك في <b>الوضع التلقائي</b>، أو اضغط للتبديل إلى <b>الوضع اليدوي</b> واستكشف بالتمرير والقرص.]]></string>
+    <string name="warm_welcome_slide2_info_desc" translation_description="Description about info cards on the second slide of the Warm Welcome onboarding">
+    انقر على أي كائن مُعلّم لفتح بطاقة معلومات كهذه، تحتوي على صورة وحقائق ممتعة وتفاصيل فلكية.
+    </string>
+    <string name="warm_welcome_card_name">سديم السرطان</string>
+    <string name="warm_welcome_card_description" translation_description="Description of the Crab Nebula on the sample info card on the second Warm Welcome slide">
+    سديم السرطان هو بقايا مستعر أعظم في كوكبة الثور، وهو نتيجة انفجار نجمي سجله الفلكيون الصينيون في عام 1054 ميلادي.
+    </string>
+    <string name="warm_welcome_card_fun_fact" translation_description="Fun fact about the Crab Nebula on the sample info card on the second Warm Welcome slide">
+    يحتوي سديم السرطان على نجم نابض يدور 30 مرة في الثانية، وهو النواة المنهارة للنجم المنفجر!
+    </string>
+    <string name="warm_welcome_card_distance" translation_description="Distance to the Crab Nebula on the sample info card on the second Warm Welcome slide">6,500 سنة ضوئية</string>
+    <string name="warm_welcome_card_size" translation_description="Size of the Crab Nebula on the sample info card on the second Warm Welcome slide">11 سنة ضوئية عرضاً</string>
+    <string name="warm_welcome_slide3_title">المستشعرات والمعايرة</string>
+    <string name="warm_welcome_slide3_desc">يستخدم مرصد السماء مستشعرات هاتفك للمحاذاة مع النجوم.</string>
+    <string name="warm_welcome_slide3_no_sensors" translation_description="Fallback message on the third Warm Welcome slide when sensors are missing. Please do not change the &lt; and &gt; markup"><![CDATA[يبدو أن جهازك يفتقر إلى المستشعرات المطلوبة للتتبع التلقائي. لا تقلق—لا يزال بإمكانك استكشاف الكون بأكمله في <b>الوضع اليدوي</b>!]]></string>
+    <string name="warm_welcome_slide3_compass_calib" translation_description="Compass calibration advice on the third Warm Welcome slide. Please do not change the &lt; and &gt; markup"><![CDATA[للحفاظ على الدقة، قم بتحريك هاتفك بحركة سريعة على شكل <b>رقم 8</b> من حين لآخر.]]></string>
+    <string name="warm_welcome_skip">تخطي</string>
+    <string name="warm_welcome_next">التالي</string>
+    <string name="warm_welcome_finish">ابدأ!</string>
+    <string name="warm_welcome_sensor_ok">يعمل</string>
+    <string name="warm_welcome_sensor_missing">مفقود</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_cancel">إلغاء</string>
+    <string name="settings_section_controls">التحكم</string>
+    <string name="settings_section_appearance">المظهر</string>
+    <string name="settings_section_sensors" translation_description="Preferences category heading for sensor settings">المستشعرات</string>
+    <string name="settings_section_other">أخرى</string>
+    <string name="enable_analytics">أرسل احصائيات الإستخدام</string>
+    <string name="enable_analytics_desc">حسّن خريطة السماء بإرسال بيانات مجهولة الهوية إلى Google Analytics</string>
+    <string name="settings_diagnostics_summary" translation_description="Summary for the settings row that opens the diagnostics screen, which shows technical sensor, location and performance readouts useful when reporting a problem">تفاصيل المستشعر والموقع والأداء</string>
+    <string name="settings_section_advanced" translation_description="Preferences category heading for advanced or experimental settings that most people will not need to change">متقدم</string>
+    <string name="settings_renderer" translation_description="Preference title for choosing which graphics engine draws the sky map">محرك الرسوميات (تجريبي)</string>
+    <string name="settings_renderer_summary" translation_description="Summary explaining the graphics engine preference: the newer engine draws a more realistic sky and clearer labels, and the map restarts when the setting is changed">
+    يرسم المحرك الأحدث سماء نهارية وغسقاً أكثر واقعية وتسميات أوضح. ستتم إعادة تشغيل الخريطة عند تغيير هذا الإعداد.
+    </string>
+    <string name="settings_renderer_gles1" translation_description="Name of the original, long-standing graphics engine option, shown in a list of two choices">كلاسيكي</string>
+    <string name="settings_renderer_gles3" translation_description="Name of the newer graphics engine option, shown in a list of two choices">محسّن</string>
+    <string name="settings_tap_to_identify">عرض المعلومات عند النقر</string>
+    <string name="settings_tap_to_identify_summary">انقر على الأجرام السماوية لمعرفة المزيد عنها</string>
+    <string name="settings_tap_in_auto_mode">بطاقات المعلومات في الوضع التلقائي</string>
+    <string name="settings_tap_in_auto_mode_summary">
+    إظهار بطاقات المعلومات أيضًا عند النقر على الأجرام في الوضع التلقائي (المستشعرات)
+    </string>
+    <string name="settings_auto_level_horizon">أفق التسوية التلقائية</string>
+    <string name="settings_auto_level_horizon_summary">في الوضع اليدوي، يعود الأفق تدريجياً إلى الوضع الأفقي بعد رفع أصابعك</string>
+    <string name="settings_font_size" translation_description="Preference title: change the size of the text labels naming stars and other objects drawn on the sky">حجم تسمية السماء</string>
+    <string name="settings_font_size_summary" translation_description="Help to go along with the sky label size preference. Explains that this size is fixed and does not change as the user zooms the map in or out.">يبقى نص التسمية بهذا الحجم عند أي تكبير</string>
+    <string name="settings_font_size_small" translation_description="Smallest font size">صغير</string>
+    <string name="settings_font_size_medium" translation_description="Normal font size">متوسط</string>
+    <string name="settings_font_size_large" translation_description="Large font size">كبير</string>
+    <string name="settings_font_size_extra_large" translation_description="Largest font size">كبير جداً</string>
+    <string name="settings_auto_dimness">تعتيم الشاشة التلقائي</string>
+    <string name="settings_auto_dimness_summary" translation_description="Summary for the night-mode screen dimming preference">مقدار تعتيم وضع الليل للشاشة</string>
+    <string name="settings_auto_dimness_system" translation_description="Screen dimming option: leave brightness on the system setting">افتراضي النظام</string>
+    <string name="settings_auto_dimness_dim" translation_description="Screen dimming option: dimmest screen setting">خافت جداً</string>
+    <string name="settings_auto_dimness_classic" translation_description="Screen dimming option: the hand-tuned brightness مرصد السماء used for its first 15 years">كلاسيكي</string>
+    <string name="settings_disable_gyro" translation_description="Preference title for switching from the gyroscope to the legacy compass + accelerometer sensor pipeline">استخدام المستشعرات القديمة</string>
+    <string name="settings_disable_gyro_summary" translation_description="Explanation of the legacy sensors preference and when to use it">
+    وجّه الخريطة باستخدام البوصلة ومقياس التسارع بدلاً من الجيروسكوب. جرّب هذا إذا كانت الخريطة تنحرف أو كان جيروسكوب جهازك لا يعمل بشكل صحيح؛ الأجهزة التي لا تحتوي على جيروسكوب تستخدم هذه المستشعرات تلقائيًا.
+    </string>
+    <string name="settings_classic_sensors_only" translation_description="Summary noting a sensor preference only applies to the legacy non-gyroscope sensor path">ينطبق فقط عند استخدام المستشعرات القديمة</string>
+    <string name="settings_smoothing" translation_description="Preference title for the switch that turns sensor smoothing on or off">تنعيم حركة المستشعر</string>
+    <string name="settings_smoothing_summary" translation_description="Explanation of the sensor smoothing switch: it steadies the sky view, is on by default during a beta trial, invites feedback, and explains how to turn it off">
+    يثبت عرض السماء. هذه ميزة جديدة ومفعلة افتراضياً بينما نعمل على ضبطها — إذا لاحظت أي تأخير أو اهتزاز أو أي شيء غير معتاد، فنحن نحب أن نسمع منك. يمكنك إيقاف تشغيلها هنا في أي وقت إذا كنت تفضل استخدام المستشعر الخام.
+    </string>
+    <string name="settings_steadiness" translation_description="Preference title for how much the sky view is steadied while the phone is held still">الثبات</string>
+    <string name="settings_steadiness_summary" translation_description="Explanation of the steadiness preference and its trade-off">
+    مدى ثبات العرض أثناء إمساكك بالهاتف ساكناً. الإعدادات الأعلى تهتز بشكل أقل لكنها تستغرق وقتاً أطول قليلاً لتستقر.
+    </string>
+    <string name="settings_steadiness_low" translation_description="Least steadying of the view when the phone is held still">منخفض</string>
+    <string name="settings_steadiness_medium" translation_description="Moderate steadying of the view when the phone is held still">متوسط</string>
+    <string name="settings_steadiness_high" translation_description="Strong steadying of the view when the phone is held still">عالي</string>
+    <string name="settings_steadiness_very_high" translation_description="Very strong steadying of the view when the phone is held still">عالي جداً</string>
+    <string name="settings_steadiness_extreme" translation_description="Extremely strong steadying of the view when the phone is held still, for devices with noisy sensors">أقصى</string>
+    <string name="settings_ease_off" translation_description="Preference title for how much the steadying relaxes once the phone starts moving">تخفيف الثبات عند الحركة</string>
+    <string name="settings_ease_off_summary" translation_description="Explanation of the ease-off preference and its trade-off">
+    مدى استرخاء التثبيت بمجرد أن تبدأ في التحرك، بحيث يواكب العرض حركتك. اختر «بلا» لتثبيت العرض بنفس المقدار سواء كان ثابتاً أو متحركاً.
+    </string>
+    <string name="settings_ease_off_none" translation_description="Steadying does not relax at all when the phone moves">بلا</string>
+    <string name="settings_ease_off_low" translation_description="Steadying relaxes a little when the phone moves">قليلاً</string>
+    <string name="settings_ease_off_medium" translation_description="Steadying relaxes a moderate amount when the phone moves">متوسط</string>
+    <string name="settings_ease_off_high" translation_description="Steadying relaxes a lot when the phone moves">كثيراً</string>
+    <string name="settings_reverse_magnetic_z">عكس المحور المغناطيسي Z</string>
+    <string name="settings_magnetic_correction">استخدام التصحيح المغناطيسي</string>
+    <string name="settings_magnetic_correction_summary" translation_description="Summary for the magnetic correction preference">يصحح البوصلة للفرق بين الشمال المغناطيسي والشمال الحقيقي</string>
+    <string name="settings_view_direction">اتجاه العرض</string>
+    <string name="settings_view_direction_summary" translation_description="Explanation of the view direction preference, covering both landscape rotation and pointer modes">
+    تدوير الأفق 90 درجة (للأجهزة ذات الوضع الأفقي الإجباري) أو استخدام وضع المؤشر لتُظهر الشاشة ما يشير إليه الجزء العلوي من الهاتف
+    </string>
+    <string name="settings_view_direction_standard" translation_description="Normal viewing direction">عادي</string>
+    <string name="settings_view_direction_rotate90" translation_description="View direction option that rotates the screen by 90 degrees">أفق مدوّر</string>
+    <string name="settings_view_direction_telescope" translation_description="View direction option that shows the sky as pointed at by the long edge of the phone">وضع المؤشر</string>
+    <string name="diagnostics_button">التشخيص</string>
+    <string name="settings_section_notifications" translation_description="Settings section header for notification preferences">الإشعارات</string>
+    <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">
+    مرصد السماء لا يُعلم إلا عن الأحداث الفلكية النادرة، بحد أقصى مرة واحدة في اليوم. كل شيء متوقف حتى تقوم بتشغيله.
+    </string>
+    <string name="settings_shower_alerts" translation_description="Preference title: notify on the evening a meteor shower reaches its annual peak">ذروة زخات الشهب</string>
+    <string name="settings_shower_alerts_summary" translation_description="Explanation of the meteor-shower notification preference">حوالي اثني عشر في السنة، في مساء الذروة</string>
+    <string name="settings_eclipse_alerts" translation_description="Preference title: notify shortly before a lunar eclipse begins">خسوف القمر</string>
+    <string name="settings_eclipse_alerts_summary" translation_description="Explanation of the lunar-eclipse notification preference">تنبيه واحد قبل بدء خسوف القمر</string>
+    <string name="settings_pass_alerts" translation_description="Preference title: notify shortly before a satellite passes overhead">مرورات الأقمار الصناعية</string>
+    <string name="settings_pass_alerts_summary" translation_description="Explanation of the satellite-pass notification preference">تنبيه واحد قبل أفضل مرور مرئي في الليلة</string>
+    <string name="settings_announcements" translation_description="Preference title: occasional messages from the مرصد السماء team about rare sky events, shown as a notification, in the widget and when the app opens">رسائل من مرصد السماء</string>
+    <string name="settings_announcements_summary" translation_description="Explanation of the announcements preference">
+    التنبيهات النادرة مثل الشفق القُطبي القوي أو الكوكب الساطع. تُعرض كإشعار، أو في ودجت "السماء الليلة"، أو عند فتح التطبيق.
+    </string>
+    <string name="settings_tonight_digest" translation_description="Preference title: a single evening notification summarizing what\'s visible tonight">ملخص سماء الليلة</string>
+    <string name="settings_tonight_digest_summary" translation_description="Explanation of the tonight-digest notification preference">ملخص واحد بعد غروب الشمس، يتم تخطيه في الليالي الهادئة</string>
+    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">الإشعارات محظورة لتطبيق مرصد السماء</string>
+    <string name="settings_notifications_blocked_action" translation_description="Hint under the blocked-notifications warning; tapping opens the system settings page">انقر للسماح بها في إعدادات النظام</string>
+    <string name="diagnostics_title">التشخيص</string>
+    <string name="diagnostics_share" translation_description="Accessibility label for the diagnostics screen button that emails these details to the developers">إرسال إلى المطورين</string>
+    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">تقرير تشخيص مرصد السماء</string>
+    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- تشخيصات مرصد السماء. يرجى وصف المشكلة فوق هذا السطر. ---</string>
+    <string name="diagnostics_section_recent_log" translation_description="Section heading, in the emailed diagnostics report only (not shown on screen), for the app's own recent log lines">السجل الأخير</string>
+    <string name="diagnostics_section_general">عام</string>
+    <string name="diagnostics_device">الجهاز</string>
+    <!-- tm:omitted name="diagnostics_phone_format" reason="identical_to_source" -->
+    <string name="diagnostics_android_version">إصدار Android</string>
+    <string name="diagnostics_ios_version" translation_description="Row label in the diagnostics screen for the iOS version on an iPhone. iOS is Apple\'s operating system name and stays as is">إصدار iOS</string>
+    <string name="diagnostics_sky_map_version">إصدار مرصد السماء</string>
+    <!-- tm:omitted name="diagnostics_sky_map_version_format" reason="identical_to_source" -->
+    <string name="diagnostics_section_graphics" translation_description="Section heading in the diagnostics screen for graphics/GPU information">الرسومات</string>
+    <string name="diagnostics_gl_renderer" translation_description="Row label in the diagnostics screen for the name of the graphics processor (GPU) drawing the sky">المُصيّر</string>
+    <!-- tm:omitted name="diagnostics_gl_version" reason="identical_to_source" -->
+    <!-- tm:omitted name="diagnostics_gl_version_format" reason="identical_to_source" -->
+    <string name="diagnostics_gl_limits" translation_description="Row label in the diagnostics screen for graphics hardware limits (maximum texture size, supported line widths and point sizes)">حدود GL</string>
+    <string name="diagnostics_metal_limits" translation_description="Row label in the diagnostics screen on an iPhone for graphics hardware limits (maximum texture size, supported line widths and point sizes). Metal is Apple\'s graphics API name and stays as is">حدود Metal</string>
+    <string name="diagnostics_gl_limits_format" translation_description="Format for the GL limits row: maximum texture size in pixels, then the supported line width and point size ranges. \'tex\' abbreviates texture. %1$d is texture size, %2$s is the line width range, %3$s is the point size range.">نسيج %1$d، خط %2$s، نقطة %3$s</string>
+    <string name="diagnostics_gl_unavailable" translation_description="Value shown in the diagnostics Graphics rows before the sky map has drawn, when the graphics details are not known yet">غير متاح بعد</string>
+    <string name="diagnostics_section_sensors">المستشعرات</string>
+    <string name="diagnostics_rotation">متجه الدوران</string>
+    <string name="diagnostics_rotation_matrix">مصفوفة الدوران</string>
+    <string name="diagnostics_light_level">مستوى الإضاءة</string>
+    <string name="diagnostics_sensor_absent">غير موجود</string>
+    <string name="diagnostics_sensor_rate_format" translation_description="Suffix appended to a diagnostics sensor row showing how often it is delivering events and how long ago the last one arrived. %1$.1f is a rate in events per second (Hz), %2$.1f is a number of seconds. Note the leading parenthesis and \'Hz\' abbreviates Hertz.">(%1$.1f هرتز، منذ %2$.1fs)</string>
+    <string name="diagnostics_section_orientation_settings" translation_description="Section heading in the diagnostics screen for the user-adjustable settings that shape the sensor readings shown above it">إعدادات الاتجاه</string>
+    <string name="diagnostics_gyro_mode" translation_description="Row label in the diagnostics screen for which sensor path supplies device orientation">الجيروسكوب</string>
+    <string name="diagnostics_gyro_fused" translation_description="Value shown for the gyro row when the fused rotation-vector sensor is in use">متجه الدوران المدمج</string>
+    <string name="diagnostics_gyro_disabled" translation_description="Value shown for the gyro row when the rotation-vector sensor is skipped in favour of accelerometer plus compass">مقياس التسارع + البوصلة</string>
+    <string name="diagnostics_smoothing" translation_description="Row label in the diagnostics screen for whether orientation smoothing is on">التنعيم</string>
+    <string name="diagnostics_steadiness" translation_description="Row label in the diagnostics screen for the orientation smoothing filter's steadiness setting">الثبات</string>
+    <string name="diagnostics_ease_off" translation_description="Row label in the diagnostics screen for the orientation smoothing filter's ease-off setting">معدل التلاشي</string>
+    <string name="diagnostics_reverse_magnetic_z" translation_description="Row label in the diagnostics screen for whether the magnetometer's Z axis is reversed">عكس المحور المغناطيسي Z</string>
+    <string name="diagnostics_use_magnetic_correction_setting" translation_description="Row label in the diagnostics screen for whether magnetic declination correction is applied">التصحيح المغناطيسي</string>
+    <string name="diagnostics_view_direction_mode" translation_description="Row label in the diagnostics screen for which phone axis is treated as pointing at the sky">اتجاه العرض</string>
+    <string name="diagnostics_calibration_dialog" translation_description="Row label in the diagnostics screen for whether the compass-calibration screen may open automatically; value is On or Off">موجه المعايرة التلقائية</string>
+    <string name="diagnostics_jitter_raw" translation_description="Row label in the diagnostics screen for how much the sensor-derived pointing wobbles before smoothing is applied">الاهتزاز (خام)</string>
+    <string name="diagnostics_jitter_smoothed" translation_description="Row label in the diagnostics screen for how much the sensor-derived pointing wobbles after smoothing is applied">الاهتزاز (ممنّع)</string>
+    <string name="diagnostics_jitter_format" translation_description="Row value in the diagnostics screen showing the standard deviation of azimuth and altitude over a trailing window, in degrees. \'az\' abbreviates azimuth, \'alt\' abbreviates altitude, the sigma character denotes standard deviation. %1$.2f is the azimuth standard deviation in degrees, %2$.2f is the altitude standard deviation in degrees.">السمت σ%1$.2f°، الارتفاع σ%2$.2f°</string>
+    <string name="diagnostics_jitter_pending" translation_description="Value shown for the jitter rows before enough sensor samples have arrived to compute a standard deviation">جارٍ التجميع…</string>
+    <string name="diagnostics_section_location_time">الموقع والوقت</string>
+    <string name="diagnostics_location_permission">إذن الموقع</string>
+    <string name="diagnostics_permission_granted">تم منحه</string>
+    <string name="diagnostics_permission_denied">تم رفضه</string>
+    <string name="diagnostics_gps">نظام تحديد المواقع</string>
+    <string name="diagnostics_no_gps">لا توجد أقمار صناعية</string>
+    <string name="diagnostics_enabled">مفعّل</string>
+    <string name="diagnostics_disabled">معطّل</string>
+    <string name="diagnostics_permission_disabled">الإذن معطّل</string>
+    <string name="diagnostics_location">الموقع (خط العرض، خط الطول)</string>
+    <string name="diagnostics_location_format">%1$.4f°، %2$.4f° (%3$s)</string>
+    <string name="diagnostics_location_unset" translation_description="Location status shown in diagnostics when no location has been set yet">لم يتم التعيين</string>
+    <string name="diagnostics_location_acquiring">جاري الحصول على الموقع…</string>
+    <string name="diagnostics_location_hardware_unavailable" translation_description="Location status shown in diagnostics when the device has no usable location provider, whether because it lacks location hardware or none is enabled">لا يوجد مزود موقع قابل للاستخدام</string>
+    <string name="diagnostics_pointing">لقطة الاتجاه</string>
+    <!-- tm:omitted name="diagnostics_dec_format" reason="identical_to_source" -->
+    <string name="diagnostics_magnetic_correction">تصحيح الانحراف المغناطيسي</string>
+    <string name="diagnostics_alignment_adjustment" translation_description="Diagnostics row label for the manual sky-alignment correction the user set by dragging in through-camera mode.">تعديل المحاذاة</string>
+    <string name="diagnostics_alignment_format" translation_description="Value of the sky-alignment correction: azimuth then altitude offset in degrees, each signed with one decimal. \'az\' and \'alt\' abbreviate azimuth and altitude.">%1$+.1f° سم, %2$+.1f° ا</string>
+    <!-- tm:omitted name="diagnostics_magnetic_correction_format" reason="identical_to_source" -->
+    <string name="diagnostics_east" translation_description="Compass direction shown for an eastward magnetic correction">شرق</string>
+    <string name="diagnostics_west" translation_description="Compass direction shown for a westward magnetic correction">غرب</string>
+    <string name="diagnostics_local_datetime">التاريخ والوقت المحلي</string>
+    <string name="diagnostics_utc_datetime">التاريخ والوقت العالمي</string>
+    <string name="diagnostics_section_network">الشبكة</string>
+    <string name="diagnostics_connection">الاتصال</string>
+    <string name="diagnostics_section_experiments" translation_description="Section heading in the diagnostics screen listing the current feature-flag (experiment) values">علامات التجارب</string>
+    <string name="diagnostics_experiments_last_fetched" translation_description="Row label in the diagnostics experiment flags section: when the feature-flag config was last downloaded from the server">آخر جلب</string>
+    <string name="diagnostics_experiments_never_fetched" translation_description="Row value in the diagnostics experiment flags section when the feature-flag config has never been downloaded">أبداً</string>
+    <string name="diagnostics_experiments_fetch_now" translation_description="Label on a button in the diagnostics screen that downloads the feature-flag config from the server immediately">جلب أعلام التجربة الآن</string>
+    <string name="diagnostics_satellite_force_fetch" translation_description="Label on a debug-only button in the diagnostics screen that downloads satellite orbital data immediately">جلب بيانات الأقمار الصناعية الآن (تصحيح)</string>
+    <string name="diagnostics_connected">متصل</string>
+    <string name="diagnostics_disconnected">غير متصل</string>
+    <string name="diagnostics_wifi">(واي فاي)</string>
+    <string name="diagnostics_cell">(شبكة محمولة)</string>
+    <!-- tm:omitted name="support_email" reason="identical_to_source" -->
+    <string name="gallery_title" translation_description="Title of the screen showing a gallery of photographs of celestial objects. Not the user\'s own photos - these are catalog images from sources such as NASA and ESA.">معرض السماء</string>
+    <string name="gallery_back" translation_description="Content description for the back arrow leaving the gallery screen">رجوع</string>
+    <string name="app_name">مرصد السماء</string>
+    <!-- tm:omitted name="splash_version" reason="identical_to_source" -->
+    <string name="splash_dismiss" translation_description="Accessibility label for the action that dismisses the launch splash when it is tapped">تجاهل</string>
+    <string name="snackbar_action_open" translation_description="Snackbar action button that opens the screen the snackbar refers to, e.g. the compass calibration screen">فتح</string>
+    <string name="settings_ok">حسناً</string>
+    <string name="calibration_heading_user">بوصلة هاتفك</string>
+    <string name="calibration_heading_warning">بوصلة هاتفك تحتاج إلى اهتمام</string>
+    <string name="calibration_accuracy_unknown">المعايرة: غير معروفة</string>
+    <string name="calibration_accuracy_unreliable">المعايرة: غير معايَرة</string>
+    <string name="calibration_accuracy_low">المعايرة: سيئة</string>
+    <string name="calibration_accuracy_medium">المعايرة: مقبولة</string>
+    <string name="calibration_accuracy_high">المعايرة: جيدة</string>
+    <string name="calibration_accuracy_no_contact">المعايرة: لا يوجد اتصال</string>
+    <string name="calibration_do_not_show_again">عدم إظهار هذا مرة أخرى</string>
+    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[يُبلغ مستشعر البوصلة بهاتفك عن معايرة ضعيفة. تدفع حركة الرقم 8 (<a href="%s">شاهد عرضًا توضيحيًا</a>) أجهزة هاتفك لإعادة ضبط مستشعر البوصلة الخاص به — لا تتحكم مرصد السماء في هذه العملية.<br/><br/><blockquote><b>المعايرة لا تعني الدقة.</b> تساعد إيماءة الرقم 8 في إعادة ضبط المستشعر، لكنها لا تستطيع إزالة التداخل من الأجسام المعدنية القريبة، أو لوحات قيادة السيارات، أو حافظات الهاتف. إذا كانت الخريطة لا تزال غير دقيقة بعد المعايرة، فإن هذه المصادر الخارجية هي السبب الأكثر احتمالاً — وليس مرصد السماء.</blockquote>انتقل إلى منطقة مفتوحة بعيدًا عن المعدن وحاول مرة أخرى.]]></string>
+    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[يُبلغ هاتفك عن حالة معايرة البوصلة كما هو موضح أعلاه.<br/><br/>إذا لزم الأمر، قم بإجراء حركة الرقم 8 (<a href="%s">شاهد عرضًا توضيحيًا</a>) لتحفيز أجهزة هاتفك على إعادة معايرة مستشعر البوصلة الخاص به.<br/><br/><blockquote><b>هام:</b> تساعد المعايرة المستشعر على إعادة ضبط نفسه داخليًا. هذا لا يعني أن البوصلة دقيقة بالضرورة! التداخل المغناطيسي المحلي (الأجسام المعدنية، لوحات قيادة السيارات، حافظات الهاتف) لا يزال بإمكانه أن يتسبب في إرسال بوصلة هاتفك قراءات غير دقيقة إلى مرصد السماء.</blockquote><b>إذا كانت الخريطة لا تعرض المواقع بشكل صحيح فالمشكلة على الأرجح في هاتفك - وليس في مرصد السماء!</b>]]></string>
+    <string name="calibration_low_accuracy_toast">بوصلة هاتفك دقتها منخفضة</string>
+    <string name="calibration_complete_toast" translation_description="Toast shown when the compass reaches high accuracy and the auto-opened calibration screen closes itself">المستشعرات تتمتع بدقة عالية</string>
+    <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">
+    هذا الجهاز لا يحتوي على بوصلة أو مستشعرات حركة، لذلك لا يمكن لـ مرصد السماء تتبع المكان الذي تشير إليه. اسحب الخريطة يدويًا بدلاً من ذلك.
+    </string>
+    <string name="no_sensor_warning_dismiss">حسناً</string>
+    <string name="hud_alignment_reset_message" translation_description="Snackbar confirming the sensor-alignment correction was cleared; shown with an Undo action.">تم إعادة ضبط تصحيح المحاذاة</string>
+    <string name="ar_auto_mode_snackbar" translation_description="Snackbar shown when turning on through-camera mode switched the map from manual dragging back to automatic sensor pointing.">تم تشغيل الوضع التلقائي لعرض الكاميرا</string>
+    <string name="ar_permission_denied" translation_description="Snackbar shown when the user declined the camera permission that through-camera mode needs.">وضع الكاميرا المباشرة يتطلب إذن الكاميرا</string>
+    <string name="ar_permission_settings_action">الإعدادات</string>
+    <string name="ar_alignment_adjusted_message" translation_description="Snackbar shown after the user drags the star map to align it with the camera image; shown with an Undo action that reverts the whole drag.">تم تعديل محاذاة الخريطة</string>
+    <string name="snackbar_action_undo" translation_description="Snackbar action button that reverses the change the snackbar reports, e.g. re-enabling horizon auto-leveling">تراجع</string>
+    <string name="label_size_hint_message" translation_description="Snackbar shown once, the first time the user zooms in a long way. Explains that the text labels naming stars and other objects stay the same size however far you zoom, and that their size is changed in the app\'s Settings screen instead. Shown with an action button that opens Settings.">حجم التسمية لا يتغير مع التكبير — اضبطه في الإعدادات</string>
+    <string name="label_size_hint_action" translation_description="Action button on the label size snackbar; opens the app\'s Settings screen, where the user can change how large the sky labels are">الإعدادات</string>
+    <string name="auto_level_on_toast" translation_description="Brief confirmation shown when a double tap turns horizon auto-leveling on in manual mode">الموازنة التلقائية للأفق قيد التشغيل</string>
+    <string name="auto_level_off_toast" translation_description="Brief confirmation shown when a double tap turns horizon auto-leveling off in manual mode">الموازنة التلقائية للأفق متوقفة</string>
+    <string name="diagnostics_app_lifecycle" translation_description="Row label in the diagnostics screen for the app\'s technical lifecycle state (for example Started or Resumed), which controls whether sensors are listened to">دورة حياة التطبيق</string>
+    <string name="diagnostics_gyro_none" translation_description="Value shown for the gyro row when the device has no sensors that can supply orientation">لا يوجد</string>
+    <string name="diagnostics_map_mode" translation_description="Row label in the diagnostics screen for whether the map follows the phone\'s sensors or is moved by dragging">الوضع</string>
+    <string name="diagnostics_map_mode_auto" translation_description="Value shown for the map mode row when the map follows the phone\'s sensors (the app calls this auto mode)">تلقائي (المستشعرات)</string>
+    <string name="diagnostics_map_mode_manual" translation_description="Value shown for the map mode row when the map is moved by dragging (the app calls this manual mode)">يدوي</string>
+    <string name="diagnostics_map_orientation" translation_description="Row label in the diagnostics screen for how long ago the map last received the phone\'s orientation from its sensors">آخر تحديث للاستقرار</string>
+    <string name="diagnostics_map_orientation_format" translation_description="Row value in the diagnostics screen giving how long ago the map last received the phone\'s orientation. %1$.1f is a number of seconds.">منذ %1$.1f ثانية</string>
+    <string name="diagnostics_map_orientation_none" translation_description="Value shown for the last orientation update row when the map has not received any orientation from the sensors">لم يتم استلام شيء</string>
+    <string name="diagnostics_rejected_samples" translation_description="Row label in the diagnostics screen for how many sensor readings have been thrown away as invalid since the app started">عينات المستشعرات المرفوضة (منذ البدء)</string>
+    <string name="diagnostics_section_map" translation_description="Section heading in the diagnostics screen for what the sky map itself is doing with the sensor readings">الخريطة</string>
+    <string name="diagnostics_smoother_heals" translation_description="Row label in the diagnostics screen for how many times the orientation smoother had to reset itself after producing an invalid value since the app started">عمليات إعادة ضبط المُنعِّم (منذ البدء)</string>
+    <string name="moon_widget_illumination" translation_description="Widget line showing how much of the Moon\'s disc is lit; %1$d is a percentage number">%1$d%% مضاء</string>
+    <string name="moon_phase_new" translation_description="Name of the lunar phase when the Moon is fully dark">المحاق</string>
+    <string name="moon_phase_waxing_crescent" translation_description="Name of the lunar phase between new moon and first quarter">الهلال المتزايد</string>
+    <string name="moon_phase_first_quarter" translation_description="Name of the lunar phase when half the disc is lit and growing">التربيع الأول</string>
+    <string name="moon_phase_waxing_gibbous" translation_description="Name of the lunar phase between first quarter and full moon">الأحدب المتزايد</string>
+    <string name="moon_phase_full" translation_description="Name of the lunar phase when the disc is fully lit">البدر</string>
+    <string name="moon_phase_waning_gibbous" translation_description="Name of the lunar phase between full moon and last quarter">الأحدب المتناقص</string>
+    <string name="moon_phase_last_quarter" translation_description="Name of the lunar phase when half the disc is lit and shrinking">التربيع الأخير</string>
+    <string name="moon_phase_waning_crescent" translation_description="Name of the lunar phase between last quarter and new moon">الهلال المتناقص</string>
+    <string name="moon_widget_age" translation_description="Widget line giving the Moon\'s age as the day of the lunar cycle, counting the day of new moon as day 1; %1$d is a number from 1 to 30">اليوم %1$d</string>
+    <!-- tm:omitted name="tonight_trailing_direction" reason="identical_to_source" -->
+    <string name="tonight_dark_skies" translation_description="Small trailing note: the moon is dark, so viewing conditions are ideal">سماء مظلمة</string>
+    <string name="tonight_trailing_moon" translation_description="Small trailing note: how much of the moon is lit; %1$d is a percentage">القمر %1$d%%</string>
+    <string name="diagnostics_section_satellites" translation_description="Section heading in the diagnostics screen for satellite orbital-data status">الأقمار الصناعية</string>
+    <string name="diagnostics_satellite_data" translation_description="Row label in the diagnostics screen for the age and count of cached satellite orbital data">بيانات المدار</string>
+    <string name="diagnostics_satellite_data_none" translation_description="Row value in the diagnostics screen when no satellite orbital data has been downloaded yet">لم يتم التنزيل</string>
+    <string name="diagnostics_satellite_data_format" translation_description="Row value in the diagnostics screen showing how many satellites are cached and how many days old the data is. %1$d is a count, %2$.1f is a number of days">%1$d قمر صناعي، عمرها %2$.1f يوم</string>
+    <string name="diagnostics_satellite_last_fetch" translation_description="Row label in the diagnostics screen for the result of the most recent attempt to download satellite orbital data">آخر جلب</string>
+    <string name="diagnostics_satellite_never_fetched" translation_description="Row value in the diagnostics screen when satellite orbital data has never been downloaded">أبداً</string>
+    <string name="diagnostics_satellite_circuit_open" translation_description="Row label in the diagnostics screen for when satellite downloads are paused after repeated server errors">التنزيلات متوقفة مؤقتاً</string>
+    <string name="diagnostics_satellite_circuit_open_format" translation_description="Row value in the diagnostics screen showing when paused satellite downloads will resume and how many failures caused the pause. %1$s is a date and time, %2$d is a count">حتى %1$s (%2$d إخفاقات)</string>
+    <string name="satellite_description" translation_description="Short description shown on the info card for an artificial satellite.">
+    قمر صناعي في مدار أرضي منخفض، مضاء بالشمس في سماء مظلمة. يعبر من الأفق إلى الأفق في بضع دقائق، متحركًا بثبات ودون وميض.
+    </string>
+    <string name="satellite_search_name_iss" translation_description="Common name of the International Space Station, matched when the user types it in search. Use the name people in this language actually type.">محطة الفضاء الدولية</string>
+    <string name="satellite_search_name_tiangong" translation_description="Common name of the Chinese Tiangong space station, matched when the user types it in search. Use the name people in this language actually type.">محطة تيانگونغ الفضائية</string>
+    <string name="notif_shower_title" translation_description="Title of the meteor-shower notification; %1$s is the shower name">ذروة %1$s الليلة</string>
+    <string name="notif_shower_direction" translation_description="Notification sentence telling the user where to look; %1$s is a compass point like NE">الأفضل بعد منتصف الليل، بالنظر إلى %1$s.</string>
+    <string name="notif_shower_dark_moon" translation_description="Notification sentence when the moon is dark during a meteor shower peak; %1$d is the expected meteors per hour">
+    سماء مظلمة وخالية من القمر — توقع ما يصل إلى %1$d شهاب في الساعة بعيدًا عن أضواء المدينة.
+    </string>
+    <string name="notif_shower_bright_moon" translation_description="Notification sentence when a bright moon will interfere with a meteor shower; %1$d is the moon illumination percentage, %2$d the meteors per hour under ideal skies">
+    القمر المضاء بنسبة %1$d%% سيحجب الشهب الخافتة — ما يصل إلى %2$d في الساعة تحت سماء مثالية.
+    </string>
+    <string name="notif_digest_title" translation_description="Title of the tonight\'s-sky digest notification">يستحق المشاهدة الليلة</string>
+    <string name="tonight_well_placed" translation_description="Tonight-widget row: a planet is high in the sky and easy to observe; %1$s is the planet name, %2$s the time from which it is well placed">%1$s في موقع جيد من %2$s</string>
+    <string name="tonight_shower_peak" translation_description="Tonight-widget row: a meteor shower reaches its annual peak tonight; %1$s is the shower name">ذروة %1$s الليلة</string>
+    <string name="tonight_shower_days" translation_description="Tonight-widget row: a meteor shower peaks within a few days; %1$s is the shower name, %2$d the number of days">ذروة %1$s في غضون %2$d يوم</string>
+    <string name="tonight_new_moon" translation_description="Tonight-widget row shown at new moon">المحاق — أحلك سماء الشهر</string>
+    <string name="tonight_full_moon" translation_description="Tonight-widget row shown at full moon">البدر الليلة</string>
+    <string name="tonight_bright_moon" translation_description="Tonight-widget row warning that a bright moon washes out faint objects">القمر الساطع يحجب الأجرام الخافتة</string>
+    <!-- tm:omitted name="tonight_satellite_pass" reason="identical_to_source" -->
+    <string name="moon_widget_set_time" translation_description="Widget fragment showing today\'s moonset time; %1$s is a clock time like 03:12">يغرب %1$s</string>
+    <string name="sun">الشمس</string>
+    <string name="moon">القمر</string>
+    <string name="mercury">عطارد</string>
+    <string name="venus">الزهرة</string>
+    <string name="earth">الأرض</string>
+    <string name="mars">المريخ</string>
+    <string name="jupiter">المشتري</string>
+    <string name="saturn">زحل</string>
+    <string name="uranus">اورانوس</string>
+    <string name="neptune">نبتون</string>
+    <string name="pluto">بلوتو</string>
+    <string name="notif_pass_title" translation_description="Title of the notification sent shortly before a satellite passes overhead. %1$s is the satellite name.">%1$s يمر فوقك قريباً</string>
+    <string name="notif_pass_text" translation_description="Body of the satellite pass notification, telling the user when to go outside. %1$s is a time.">مرئي من حوالي %1$s — اخرج ودع عينيك تتكيف</string>
+    <string name="notif_eclipse_title" translation_description="Title of the notification sent before a lunar eclipse starts. %1$s is a localized eclipse type like \'Total lunar eclipse\'.">%1$s سيبدأ قريباً</string>
+    <string name="notif_eclipse_text" translation_description="Body of the lunar eclipse notification, telling the user when it begins. %1$s is a time.">يبدأ حوالي %1$s — يستحق الخروج لمشاهدته</string>
+    <string name="satellite_name_iss" translation_description="Display name for the International Space Station.">محطة الفضاء</string>
+    <!-- tm:omitted name="satellite_name_tiangong" reason="identical_to_source" -->
+    <string name="tonight_trailing_pass_peak" translation_description="Small trailing note on a satellite pass row. %1$d is the peak altitude in degrees, %2$.1f is a brightness magnitude.">الذروة %1$d°، القدر %2$.1f</string>
+    <string name="tonight_sheet_title" translation_description="Title of the sheet listing what is worth seeing in tonight\'s sky">الليلة</string>
+    <string name="tonight_button" translation_description="Map-screen menu item that opens the Tonight sheet: what is worth seeing in tonight\'s sky">الليلة</string>
+    <string name="tonight_announcements_heading" translation_description="Heading above messages from the مرصد السماء team in the Tonight sheet">من فريق مرصد السماء</string>
+    <string name="tonight_widget_header" translation_description="Small header label on the tonight widget; %1$s is a short date like \'Wed 30 Jul\'">الليلة · %1$s</string>
+    <string name="tonight_widget_sun_times" translation_description="Header line on the tonight widget; %1$s is the sunset time, %2$s the time the sky becomes fully dark">الشمس تغرب %1$s · الظلام %2$s</string>
+    <string name="tonight_widget_sunset_only" translation_description="Header fragment when only the sunset time is known; %1$s is the sunset time">الشمس تغرب %1$s</string>
+    <string name="tonight_quiet" translation_description="Tonight-widget line shown when nothing notable is visible tonight">سماء هادئة الليلة</string>
+    <string name="tonight_quiet_next" translation_description="Tonight-widget line under the quiet-night message; %1$s is an event name, %2$d the days until it">التالي: %1$s في غضون %2$d يوم</string>
+    <string name="countdown_shower_peak" translation_description="Countdown-widget event name; %1$s is a meteor shower name">ذروة %1$s</string>
+    <string name="countdown_new_moon" translation_description="Countdown-widget event name for the next new moon">القمر الجديد</string>
+    <string name="countdown_full_moon" translation_description="Countdown-widget event name for the next full moon">البدر</string>
+    <string name="announcement_dialog_dismiss" translation_description="Button that closes an announcement dialog and hides that message everywhere">تجاهل</string>
+    <string name="announcement_dialog_open" translation_description="Button on an announcement dialog that jumps to the sky object the message is about">ألق نظرة</string>
+    <string name="announcement_dialog_continue" translation_description="Button on an announcement dialog that closes it and continues to the sky map">متابعة</string>
+    <string name="north_pole">القطب السماوي الشمالي</string>
+    <string name="south_pole">القطب السماوي الجنوبي</string>
+    <string name="zenith">سمت الرأس</string>
+    <string name="nadir">النظير</string>
+    <string name="north">شمال</string>
+    <string name="south">جنوب</string>
+    <string name="east">شرق</string>
+    <string name="west">غرب</string>
+    <string name="ecliptic">مسير الشمس</string>
+    <string name="telescope_button">التلسكوب</string>
+    <string name="object_info_point_telescope">وجّه التلسكوب إلى هنا</string>
+    <string name="widgets_explainer_intro">لتطبيق مرصد السماء أدوات للشاشة الرئيسية وشاشة القفل. نظام iOS لا يسمح للتطبيقات بإضافتها نيابةً عنك، لذا تضيفها بنفسك.</string>
+    <string name="widgets_explainer_moon_title">القمر والشمس</string>
+    <string name="widgets_explainer_moon_desc">طور القمر ونسبة إضاءته وأوقات شروقه وغروبه. الحجم المتوسط يضيف شروق الشمس وغروبها وطول النهار.</string>
+    <string name="widgets_explainer_tonight_title">سماء الليلة</string>
+    <string name="widgets_explainer_tonight_desc">أفضل مشاهد الليلة: الكواكب في مواقع جيدة، وزخات الشهب، وأحداث القمر، تُحدَّث يوميًا.</string>
+    <string name="widgets_explainer_countdown_title">العدّ التنازلي للسماء</string>
+    <string name="widgets_explainer_countdown_desc">الأيام المتبقية حتى ذروة زخة الشهب القادمة أو حدث القمر القادم.</string>
+    <string name="widgets_explainer_step_1">المس مكانًا فارغًا في الشاشة الرئيسية مطولًا حتى تهتز الأيقونات.</string>
+    <string name="widgets_explainer_step_2">اضغط زر + في أعلى الشاشة.</string>
+    <string name="widgets_explainer_step_3">ابحث عن مرصد السماء، واختر أداة، ثم اضغط «إضافة أداة».</string>
+    <string name="widgets_explainer_lock_screen">لشاشة القفل: المسها مطولًا، واضغط «تخصيص»، ثم اضغط المنطقة أسفل الساعة.</string>
+    <string name="support_header_help">تحتاج مساعدة؟</string>
+    <string name="support_header_give">ادعم مرصد السماء</string>
+    <string name="object_info_solar_eclipse_greatest">%1$s — أعمق مرحلة %2$s عند %3$s</string>
+    <string name="object_info_solar_eclipse_covered">%1$d٪ من الشمس مغطّى</string>
+    <string name="object_info_solar_eclipse_annularity">الحلقة النارية %1$s – %2$s</string>
+    <string name="object_info_solar_eclipse_safety">لا تنظر إلى الشمس أبدًا بدون نظارات الكسوف.</string>
+    <string name="tonight_solar_eclipse_total">كسوف كلي للشمس</string>
+    <string name="tonight_solar_eclipse_annular">كسوف حلقي للشمس</string>
+    <string name="tonight_solar_eclipse_partial">كسوف جزئي للشمس</string>
+    <string name="tonight_solar_eclipse_edge_total">كسوف شمسي، على حافة مسار الكلية</string>
+    <string name="tonight_solar_eclipse_edge_annular">كسوف شمسي، على حافة مسار الحلقة</string>
+    <string name="tonight_trailing_eclipse_covered">%1$d٪ عند %2$s</string>
+    <string name="settings_announcements_summary_ios">تنبيهات نادرة مثل شفق قطبي قوي أو كوكب لامع. تظهر عند فتح التطبيق وفي «الليلة».</string>
+    <string name="notif_solar_eclipse_tomorrow_title">%1$s غدًا</string>
+    <string name="notif_solar_eclipse_soon_title">%1$s يبدأ قريبًا</string>
+    <string name="notif_solar_eclipse_partial_text">يبدأ %1$s، ويُغطّى %2$d٪ من الشمس عند %3$s. لا تنظر إلى الشمس أبدًا بدون نظارات الكسوف.</string>
+    <string name="notif_solar_eclipse_total_text">يبدأ %1$s، والكلية %2$s–%3$s. أبقِ نظارات الكسوف حتى تُغطّى الشمس بالكامل.</string>
+    <string name="notif_solar_eclipse_annular_text">يبدأ %1$s، والحلقة النارية %2$s–%3$s. لا تنظر إلى الشمس أبدًا بدون نظارات الكسوف، حتى حينها.</string>
+    <string name="satellite_name_tiangong">تيانغونغ</string>
+</resources>

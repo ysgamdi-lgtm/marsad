@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Tube, tilted up to the right. -->
+    <path
+        android:pathData="M3.2 12.6l13.2 -6.4 1.9 3.9 -13.2 6.4z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Dew shield at the front. -->
+    <path
+        android:pathData="M16.4 6.2l2.6 -1.3 1.9 3.9 -2.6 1.3"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Tripod. -->
+    <path
+        android:pathData="M10.5 13.8l-3.5 7M11.6 13.4l3.4 7.1M11.1 13.6v7.2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Carried over from v1 by tools/salvage-translations/salvage.py.
+  Only strings whose English source is identical between v1 and v2 appear here;
+  everything else is translated by `tm`. Safe to hand-edit thereafter.
+-->
+<resources>
+</resources>

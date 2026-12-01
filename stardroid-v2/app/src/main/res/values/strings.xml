@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Launch splash banner. -->
+
+    <!-- Sky-map labels drawn by the computed layers (LayerStrings). -->
+
+    <!-- Solar-system body names, drawn as labels next to each body. -->
+
+    <!-- Search (map-screen search dialog and overlay). -->
+
+    <!-- Layer names in the layer-visibility sheet. -->
+    <string name="channel_passes_name" translation_description="Name of the notification channel for alerts shortly before a satellite passes overhead.">Satellite passes</string>
+    <string name="channel_passes_description" translation_description="Description of the satellite-pass notification channel.">A single alert shortly before the best visible pass of the night</string>
+    <string name="channel_passes_now_name" translation_description="Name of the notification channel for the alert sent the moment a satellite rises.">Satellite rising now</string>
+    <string name="channel_passes_now_description" translation_description="Description of the notification channel for the alert sent the moment a satellite pass begins.">An alert, with vibration, as the best visible pass of the night begins</string>
+    <string name="notif_pass_now_title" translation_description="Title of the notification sent the moment a satellite pass begins. %1$s is the satellite name.">%1$s is rising now</string>
+    <string name="notif_pass_now_text" translation_description="Body of the notification sent the moment a satellite pass begins.">Look up — it is crossing the sky right now</string>
+    <string name="channel_eclipses_name" translation_description="Name of the notification channel for alerts before a lunar eclipse starts.">Lunar eclipses</string>
+    <string name="channel_eclipses_description" translation_description="Description of the lunar-eclipse notification channel.">A single alert before a lunar eclipse begins</string>
+    <string name="channel_solar_eclipses_name" translation_description="Name of the notification channel for alerts about solar eclipses visible from the user\'s location.">Solar eclipses</string>
+    <string name="channel_solar_eclipses_description" translation_description="Description of the solar-eclipse notification channel.">An alert the evening before a solar eclipse you can see, and another just before it begins</string>
+
+    <!-- Long-press help for layers in the layer-visibility sheet. -->
+
+    <!-- Map screen controls. -->
+
+    <!-- The map HUD (map-hud.md, D65): the top-right pointing readout shown with the chrome. -->
+
+
+    <!-- Through-camera (AR) mode (camera-ar-mode.md, D64). -->
+    <string name="share_chooser_title" translation_description="Title of the system share sheet when sharing a captured sky image.">Share this sky</string>
+    <string name="share_invitation" translation_description="Short invitation stamped on the footer of shared sky images, above the store link.">The Universe in your pocket — get Sky Map free</string>
+    <string name="share_text" translation_description="Text accompanying a shared sky image in apps that accept both an image and text. %1$s is the app-store link.">The Universe in your pocket — get Sky Map free: %1$s</string>
+    <!--
+      Untranslatable: the link in the share text and stamped on shared images. The same for every
+      flavor, because it addresses the *recipient*, whose platform and store we do not know — a
+      store URL would dead-end anyone who is not on the sender's (D110). The landing page sorts
+      them out; upstream it must stay a 302 so links already shared remain retargetable.
+    -->
+    <string name="share_store_link" translatable="false">https://getskymap.app</string>
+    <string name="share_layout_overlay" translation_description="Caption of the share-layout choice that draws the star map over the camera photo, as seen on screen.">Overlay</string>
+    <string name="share_layout_side_by_side" translation_description="Caption of the share-layout choice that puts the camera photo and the star map next to each other.">Side by side</string>
+    <string name="share_failed_message" translation_description="Snackbar shown when capturing the sky image for sharing failed.">Couldn\'t capture the sky — try again</string>
+
+    <!-- Time travel: entry button, dialog, and the player bar shown while travelling. -->
+
+    <!-- Time travel playback-rate labels (v1 wording). -->
+
+    <!-- Popular events in the time travel dialog (timestamps live in TimeTravelEvents.kt). -->
+
+    <!-- Location management. -->
+
+    <!-- Object info card -->
+
+    <!-- Image gallery -->
+
+    <!-- Settings screen (v1 wording where a v1 string existed) -->
+
+    <!-- Compass calibration screen (slice 15) -->
+
+    <!-- Startup routing: EULA, warm welcome, What's New (slice 16) -->
+
+    <string name="whats_new_version_heading" translation_description="Heading above the list of new features. %1$s is the app version name">New in version %1$s</string>
+
+    <!-- Warm welcome (onboarding pager, slice 16) -->
+
+    <!-- Help dialog (slice 16) -->
+
+    <!-- The Help screen's search box, which filters the document to the matching sections. -->
+
+    <!-- The deep-sky symbol key at the foot of the Help screen. -->
+
+    <!-- The widgets catalogue reached from the map\'s overflow menu. -->
+    <string name="widgets_sheet_title" translation_description="Title of the sheet listing the home-screen widgets the app offers">Home screen widgets</string>
+    <string name="widgets_sheet_subtitle" translation_description="Subtitle of the widgets sheet, explaining what the listed widgets are for">Keep tonight\'s sky on your home screen. Choose one to add.</string>
+
+    <!-- Moon-phase home-screen widget (D69). -->
+    <string name="moon_widget_label" translation_description="Name of the home-screen widget showing the Moon\'s phase and, at its wider size, the Sun\'s rise and set; shown in the launcher\'s widget picker. Keep it short">Moon &amp; Sun</string>
+    <string name="moon_widget_description" translation_description="Description of the moon and sun widget, shown under its preview in the launcher\'s widget picker">The Moon\'s phase, illumination and rise and set times. At its wider size it adds sunrise, sunset and the length of the day.</string>
+    <string name="moon_widget_illumination_short" translation_description="Compact widget line showing the percentage of the Moon\'s disc that is lit; %1$d is a percentage number">%1$d%%</string>
+    <string name="moon_widget_rise_time" translation_description="Widget fragment showing the next moonrise time, which may be tomorrow\'s; %1$s is a clock time like 17:42">rises %1$s</string>
+    <string name="moon_widget_time_day_offset" translation_description="Compact suffix appended after a widget rise/set time that falls on a later day than today, so a reader doesn\'t mistake it for today\'s crossing; %1$d is the number of days ahead (almost always 1). Keep it short — the widget is very narrow. Note the leading space.">" +%1$d"</string>
+    <string name="moon_widget_next_full" translation_description="Line on the widened moon and sun widget giving the date of the next full moon; %1$s is a short date like Dec 4. Keep it short, the column is narrow.">Full moon %1$s</string>
+    <string name="moon_widget_next_new" translation_description="Line on the widened moon and sun widget giving the date of the next new moon; %1$s is a short date like Dec 19. Keep it short, the column is narrow.">New moon %1$s</string>
+    <string name="sun_widget_daylight" translation_description="Heading of the sun column on the widened moon and sun widget, above the length of the day (after sunset, the next day\'s)">Daylight</string>
+    <string name="sun_widget_day_length" translation_description="How long the Sun is up today on the widened moon and sun widget; %1$d is hours, %2$02d is minutes. Keep it compact, like 9h 12m.">%1$dh %2$02dm</string>
+    <string name="sun_widget_day_longer" translation_description="Widget line: the day has this many more minutes of daylight than the day before; %1$d is a number of minutes. Keep it short, the column is narrow.">+%1$d min a day</string>
+    <string name="sun_widget_day_shorter" translation_description="Widget line: the day has this many fewer minutes of daylight than the day before; %1$d is a number of minutes. The leading sign is a minus. Keep it short, the column is narrow.">−%1$d min a day</string>
+    <string name="sun_widget_day_unchanged" translation_description="Widget line: the day has about the same length of daylight as the day before, to the minute. Keep it short, the column is narrow.">±0 min a day</string>
+    <string name="sun_widget_up_all_day" translation_description="Widget line shown near the poles in summer, when the Sun does not set at all today">Up all day</string>
+    <string name="sun_widget_down_all_day" translation_description="Widget line shown near the poles in winter, when the Sun does not rise at all today">Down all day</string>
+    <string name="sun_widget_rise_time" translation_description="Widget fragment showing the next sunrise time, which may be tomorrow\'s; %1$s is a clock time like 07:42">rises %1$s</string>
+    <string name="sun_widget_set_time" translation_description="Widget fragment showing the next sunset time, which may be tomorrow\'s; %1$s is a clock time like 16:03">sets %1$s</string>
+    <string name="sun_widget_no_location" translation_description="Line in the sun column of the wide moon and sun widget when the app has no location yet, so it cannot say when the Sun rises or sets. Keep it very short, the column is narrow">Location needed</string>
+    <string name="sun_widget_icon_description" translation_description="Accessibility label for the sun icon on the widened moon and sun widget">Sun</string>
+    <string name="moon_widget_promo_title" translation_description="Title of the row on the Moon\'s info card offering to add the moon and sun widget to the home screen">Keep the Moon on your home screen</string>
+    <string name="moon_widget_promo_subtitle" translation_description="Subtitle of the row offering the moon and sun widget, summarizing what the widget shows">Phase, illumination and rise times, plus sunrise and sunset when it\'s wide</string>
+    <string name="sun_widget_promo_title" translation_description="Title of the row on the Sun\'s info card offering to add the moon and sun widget to the home screen">Keep sunrise and sunset on your home screen</string>
+    <string name="sun_widget_promo_subtitle" translation_description="Subtitle of the row on the Sun\'s info card offering the moon and sun widget, summarizing what it shows">Daylight, sunrise and sunset, with the Moon beside them</string>
+    <string name="moon_widget_preview_next" translation_description="Representative next-phase line in the widget picker\'s preview of the moon and sun widget; the next full moon and a short date">Full moon Dec 4</string>
+    <string name="moon_widget_preview_moonrise" translation_description="Representative moonrise line in the widget picker\'s preview of the moon and sun widget">rises 17:42</string>
+    <string name="moon_widget_preview_moonset" translation_description="Representative moonset line in the widget picker\'s preview of the moon and sun widget">sets 06:15</string>
+    <string name="sun_widget_preview_day_length" translation_description="Representative length of the day in the widget picker\'s preview of the moon and sun widget, hours and minutes">9h 12m</string>
+    <string name="sun_widget_preview_change" translation_description="Representative change in day length in the widget picker\'s preview of the moon and sun widget; the day is shorter than yesterday\'s by this many minutes">2 min shorter</string>
+    <string name="sun_widget_preview_sunrise" translation_description="Representative sunrise line in the widget picker\'s preview of the moon and sun widget">rises 07:42</string>
+    <string name="sun_widget_preview_sunset" translation_description="Representative sunset line in the widget picker\'s preview of the moon and sun widget">sets 16:03</string>
+    <string name="moon_widget_promo_add" translation_description="Button that adds the moon and sun widget to the home screen via the system dialog">Add widget</string>
+    <string name="moon_widget_pin_unsupported_title" translation_description="Title of the fallback dialog when the launcher cannot add widgets directly">Add the widget from your home screen</string>
+    <string name="moon_widget_pin_unsupported_body" translation_description="Body of the fallback dialog explaining how to add the widget manually">Your launcher doesn\'t support adding widgets from an app. Touch and hold your home screen, choose Widgets, then find Sky Map.</string>
+    <string name="moon_widget_pin_unsupported_ok" translation_description="Confirmation button of the manual widget-adding instructions dialog">Got it</string>
+    <string name="moon_widget_preview_illumination" translation_description="Representative illumination line shown in the widget picker\'s preview of the moon and sun widget">83% illuminated</string>
+    <string name="moon_widget_preview_age" translation_description="Representative Moon-age line shown in the widget picker\'s preview of the moon and sun widget; a day of the lunar cycle, counting the day of new moon as day 1">Day 11</string>
+
+    <!-- Tonight's-sky and countdown home-screen widgets (D69 phase 2). -->
+    <string name="tonight_widget_label" translation_description="Name of the tonight\'s-sky home-screen widget, shown in the launcher\'s widget picker">Tonight\'s sky</string>
+    <string name="tonight_widget_description" translation_description="Description of the tonight\'s-sky widget, shown under its preview in the launcher\'s widget picker">Tonight\'s best sights: well-placed planets, meteor showers and moon events, updated daily.</string>
+    <string name="countdown_widget_label" translation_description="Name of the countdown home-screen widget, shown in the launcher\'s widget picker">Sky countdown</string>
+    <string name="countdown_widget_description" translation_description="Description of the countdown widget, shown under its preview in the launcher\'s widget picker">Days until the next meteor shower peak or moon event.</string>
+    <string name="countdown_days" translation_description="Unit label inside the countdown ring, under the number of days">days</string>
+    <string name="countdown_tonight" translation_description="Shown inside the countdown ring when the event is tonight (zero days left)">now</string>
+    <string name="countdown_new_moon_peak" translation_description="Countdown-widget note: the shower peaks near new moon, so skies will be dark">New-moon peak</string>
+    <string name="tonight_widget_preview_row" translation_description="Representative highlight row shown in the widget picker\'s preview of the tonight widget">Jupiter well placed from 9:30 PM</string>
+    <string name="countdown_widget_preview_days" translation_description="Representative day count shown in the widget picker\'s preview of the countdown widget">14</string>
+    <string name="countdown_widget_preview_name" translation_description="Representative event name shown in the widget picker\'s preview of the countdown widget">Perseids peak</string>
+
+    <!-- Sky-event notifications (D77). -->
+    <string name="channel_announcements_name" translation_description="Notification channel name for occasional messages from the Sky Map team">Messages from Sky Map</string>
+    <string name="channel_announcements_description" translation_description="Notification channel description for occasional messages from the Sky Map team">Rare heads-ups about notable sky events</string>
+    <string name="channel_showers_name" translation_description="Name of the meteor-shower notification channel, shown in the system\'s notification settings">Meteor shower peaks</string>
+    <string name="channel_showers_description" translation_description="Description of the meteor-shower notification channel in the system\'s notification settings">About a dozen a year, on the evening of the peak</string>
+    <string name="channel_digest_name" translation_description="Name of the tonight-digest notification channel, shown in the system\'s notification settings">Tonight\'s sky digest</string>
+    <string name="channel_digest_description" translation_description="Description of the tonight-digest notification channel in the system\'s notification settings">One evening summary, skipped on quiet nights</string>
+    <string name="notif_action_mute_showers" translation_description="Notification action button that opens the system toggle for the meteor-shower channel">Mute showers</string>
+    <!-- Layers sheet: per-layer parameters (D87). -->
+</resources>

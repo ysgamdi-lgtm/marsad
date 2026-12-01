@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="telescope_title">التلسكوب</string>
+    <string name="telescope_back">رجوع</string>
+
+    <string name="telescope_connection">الاتصال</string>
+    <string name="telescope_connect_hint">من إعدادات الواي فاي في جوالك، اتصل بشبكة التلسكوب نفسه (اسمها يبدأ بـ CELESTRON)، ثم اضغط «اتصال». لازم يكون التلسكوب مشغّل.</string>
+    <string name="telescope_host">العنوان</string>
+    <string name="telescope_port">المنفذ</string>
+    <string name="telescope_connect">اتصال</string>
+    <string name="telescope_connecting">جارٍ الاتصال…</string>
+    <string name="telescope_disconnect">قطع الاتصال</string>
+    <string name="telescope_connected">متصل</string>
+    <string name="telescope_disconnected">غير متصل</string>
+    <string name="telescope_firmware">إصدار برنامج المحرّك %1$s</string>
+
+    <string name="telescope_location">موقعك</string>
+    <string name="telescope_location_value">خط العرض %1$.4f°، خط الطول %2$.4f°</string>
+    <string name="telescope_location_unknown">حدّد موقعك أولًا من قائمة خريطة السماء: دقة التوجيه تعتمد على صحة موقعك وساعة جوالك.</string>
+
+    <string name="telescope_alignment">المحاذاة</string>
+    <string name="telescope_alignment_intro">وجّه التلسكوب إلى نجمين أو ثلاثة من النجوم اللامعة، واحدًا بعد الآخر، حتى يعرف اتجاهه. اختر نجومًا متباعدة في السماء.</string>
+    <string name="telescope_not_aligned">لم تتم المحاذاة بعد</string>
+    <string name="telescope_one_star">نجم واحد: التوجيه تقريبي، أضف نجمًا ثانيًا بعيدًا عن الأول</string>
+    <string name="telescope_aligned">تمت المحاذاة</string>
+    <string name="telescope_aligned_rms">تمت المحاذاة، الدقة حوالي %1$.1f دقيقة قوسية</string>
+    <string name="telescope_aligned_stars">النجوم: %1$s</string>
+    <string name="telescope_add_star">إضافة نجم للمحاذاة</string>
+    <string name="telescope_clear_alignment">مسح المحاذاة</string>
+    <string name="telescope_restore_alignment">استعادة المحاذاة السابقة</string>
+    <string name="telescope_restore_hint">استعدها فقط إذا ما أطفأت التلسكوب ولا حرّكته باليد من بعدها.</string>
+    <string name="telescope_pick_star">اختر نجمًا تشوفه</string>
+    <string name="telescope_pick_star_none">ما فيه نجوم محاذاة في مكان مناسب الآن. تأكد من موقعك والوقت.</string>
+    <string name="telescope_star_direction">الارتفاع %1$d°، باتجاه %2$s</string>
+    <string name="telescope_centre_star">ضع %1$s في منتصف العدسة باستخدام الأسهم، ثم اضغط «تم التوسيط».</string>
+    <string name="telescope_centre_star_first">حرّك التلسكوب بالأسهم حتى يصير %1$s في منتصف العدسة، ثم اضغط «تم التوسيط».</string>
+    <string name="telescope_centred">تم التوسيط</string>
+    <string name="telescope_cancel">إلغاء</string>
+
+    <string name="telescope_hand_control">التحكم اليدوي</string>
+    <string name="telescope_speed">السرعة %1$d</string>
+    <string name="telescope_stop">إيقاف</string>
+    <string name="telescope_up">أعلى</string>
+    <string name="telescope_down">أسفل</string>
+    <string name="telescope_left">يسار</string>
+    <string name="telescope_right">يمين</string>
+    <string name="telescope_reverse_az">عكس اتجاه يمين/يسار</string>
+    <string name="telescope_reverse_alt">عكس اتجاه أعلى/أسفل</string>
+
+    <string name="telescope_status_idle">متوقف</string>
+    <string name="telescope_status_slewing">يتجه إلى %1$s…</string>
+    <string name="telescope_status_tracking">يتتبّع %1$s</string>
+    <string name="telescope_status_tracking_nothing">يتتبّع</string>
+    <string name="telescope_status_manual">يتحرك</string>
+    <string name="telescope_pointing">يشير الآن إلى</string>
+    <string name="telescope_ra_dec">المطلع المستقيم %1$s، الميل %2$s</string>
+    <string name="telescope_alt_az">الارتفاع %1$.1f°، السَّمت %2$.1f°</string>
+    <string name="telescope_goto_hint">لتوجيه التلسكوب إلى أي جرم: اضغط عليه في خريطة السماء (أو ابحث عنه)، ثم اضغط «وجّه التلسكوب إلى هنا».</string>
+
+    <string name="telescope_msg_connect_failed">ما قدرنا نوصل للتلسكوب. تأكد إنه مشغّل وإن جوالك متصل بشبكته.</string>
+    <string name="telescope_msg_connection_lost">انقطع الاتصال بالتلسكوب.</string>
+    <string name="telescope_msg_below_horizon">هذا الجرم تحت الأفق الآن.</string>
+    <string name="telescope_msg_near_zenith">هذا الجرم فوق الرأس تقريبًا، والحامل السَّمتي ما يقدر يتتبّعه هناك.</string>
+    <string name="telescope_msg_not_aligned">سوِّ المحاذاة على نجمين أولًا.</string>
+    <string name="telescope_msg_stars_too_close">النجمان قريبان من بعض. اختر نجمًا في جهة ثانية من السماء.</string>
+    <string name="telescope_msg_slew_failed">التلسكوب ما ردّ في الوقت المحدد.</string>
+    <string name="telescope_msg_star_added">تمت إضافة النجم. أضف الحين نجمًا ثانيًا في جهة ثانية من السماء.</string>
+    <string name="telescope_msg_alignment_complete">اكتملت المحاذاة. النجم الثالث يحسّن الدقة.</string>
+    <string name="telescope_msg_arrived">وصل للهدف ويتتبّعه الآن.</string>
+    <string name="telescope_msg_no_saved">ما فيه محاذاة محفوظة.</string>
+    <string name="telescope_msg_restored">تمت استعادة المحاذاة.</string>
+
+    <string name="telescope_dir_n">الشمال</string>
+    <string name="telescope_dir_ne">الشمال الشرقي</string>
+    <string name="telescope_dir_e">الشرق</string>
+    <string name="telescope_dir_se">الجنوب الشرقي</string>
+    <string name="telescope_dir_s">الجنوب</string>
+    <string name="telescope_dir_sw">الجنوب الغربي</string>
+    <string name="telescope_dir_w">الغرب</string>
+    <string name="telescope_dir_nw">الشمال الغربي</string>
+</resources>
