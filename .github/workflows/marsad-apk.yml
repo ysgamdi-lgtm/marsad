@@ -41,8 +41,14 @@ jobs:
         with:
           name: marsad-apk
           path: stardroid-v2/out/marsad.apk
-      - name: Attach to release
-        if: startsWith(github.ref, 'refs/tags/v')
+      # Every build on main becomes a public release, so the APK can be downloaded straight
+      # to a phone from the repository's Releases page (artifacts need a GitHub login).
+      - name: Publish release
+        if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || format('build-{0}', github.run_number) }}
+          name: مرصد السماء — نسخة ${{ github.run_number }}
+          body: ملف التطبيق marsad.apk جاهز للتثبيت على أندرويد.
+          make_latest: true
           files: stardroid-v2/out/marsad.apk
