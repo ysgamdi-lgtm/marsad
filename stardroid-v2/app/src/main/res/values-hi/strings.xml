@@ -28,8 +28,8 @@
 
     <!-- Through-camera (AR) mode (camera-ar-mode.md, D64). -->
     <string name="share_chooser_title" translation_description="Title of the system share sheet when sharing a captured sky image.">इस आकाश को साझा करें</string>
-    <string name="share_invitation" translation_description="Short invitation stamped on the footer of shared sky images, above the store link.">ब्रह्मांड आपकी जेब में — Sky Map मुफ़्त में प्राप्त करें</string>
-    <string name="share_text" translation_description="Text accompanying a shared sky image in apps that accept both an image and text. %1$s is the app-store link.">ब्रह्मांड आपकी जेब में — Sky Map मुफ़्त में प्राप्त करें: %1$s</string>
+    <string name="share_invitation" translation_description="Short invitation stamped on the footer of shared sky images, above the store link.">ब्रह्मांड आपकी जेब में — Marsad मुफ़्त में प्राप्त करें</string>
+    <string name="share_text" translation_description="Text accompanying a shared sky image in apps that accept both an image and text. %1$s is the app-store link.">ब्रह्मांड आपकी जेब में — Marsad मुफ़्त में प्राप्त करें: %1$s</string>
     <!-- tm:omitted name="share_store_link" reason="identical_to_source" -->
     <string name="share_layout_overlay" translation_description="Caption of the share-layout choice that draws the star map over the camera photo, as seen on screen.">ओवरले</string>
     <string name="share_layout_side_by_side" translation_description="Caption of the share-layout choice that puts the camera photo and the star map next to each other.">साथ-साथ</string>
@@ -78,7 +78,7 @@
     <string name="moon_widget_promo_add" translation_description="Button that adds the moon-phase widget to the home screen via the system dialog">विजेट जोड़ें</string>
     <string name="moon_widget_pin_unsupported_title" translation_description="Title of the fallback dialog when the launcher cannot add widgets directly">विजेट को अपनी होम स्क्रीन से जोड़ें</string>
     <string name="moon_widget_pin_unsupported_body" translation_description="Body of the fallback dialog explaining how to add the widget manually">
-    आपका लॉन्चर किसी ऐप से विजेट जोड़ने का समर्थन नहीं करता है। अपनी होम स्क्रीन को स्पर्श करके रखें, विजेट चुनें, फिर Sky Map ढूंढें।
+    आपका लॉन्चर किसी ऐप से विजेट जोड़ने का समर्थन नहीं करता है। अपनी होम स्क्रीन को स्पर्श करके रखें, विजेट चुनें, फिर Marsad ढूंढें।
     </string>
     <string name="moon_widget_pin_unsupported_ok" translation_description="Confirmation button of the manual widget-adding instructions dialog">समझ गया</string>
     <string name="moon_widget_preview_illumination" translation_description="Representative illumination line shown in the widget picker\'s preview of the moon-phase widget">83% प्रकाशित</string>
@@ -99,7 +99,7 @@
     <string name="countdown_widget_preview_name" translation_description="Representative event name shown in the widget picker\'s preview of the countdown widget">पर्सीड्स चरम</string>
 
     <!-- Sky-event notifications (D77). -->
-    <string name="channel_announcements_name" translation_description="Notification channel name for occasional messages from the Sky Map team">Sky Map से संदेश</string>
+    <string name="channel_announcements_name" translation_description="Notification channel name for occasional messages from the Sky Map team">Marsad से संदेश</string>
     <string name="channel_announcements_description" translation_description="Notification channel description for occasional messages from the Sky Map team">उल्लेखनीय खगोलीय घटनाओं के बारे में दुर्लभ पूर्वसूचना</string>
     <string name="channel_showers_name" translation_description="Name of the meteor-shower notification channel, shown in the system\'s notification settings">उल्का वर्षा का चरम</string>
     <string name="channel_showers_description" translation_description="Description of the meteor-shower notification channel in the system\'s notification settings">साल में लगभग एक दर्जन, चरम की शाम को</string>

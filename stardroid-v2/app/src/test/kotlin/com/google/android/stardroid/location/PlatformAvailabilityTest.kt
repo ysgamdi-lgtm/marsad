@@ -48,7 +48,11 @@ class PlatformAvailabilityTest {
     @Test
     fun `the cache is only consulted when no live provider works`() {
         var consulted = false
-        canProvideLocation(networkEnabled = true, gpsEnabled = false, fineLocationGranted = false) {
+        canProvideLocation(
+            coarseProviderEnabled = true,
+            gpsEnabled = false,
+            fineLocationGranted = false,
+        ) {
             consulted = true
             true
         }

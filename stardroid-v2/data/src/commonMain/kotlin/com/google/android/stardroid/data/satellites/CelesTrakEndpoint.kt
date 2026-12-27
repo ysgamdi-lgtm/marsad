@@ -28,6 +28,6 @@ object CelesTrakEndpoint {
         platform: String,
     ): String {
         val version = appVersionName.substringBefore(':').trim().ifEmpty { "unknown" }
-        return "SkyMap/$version ($platform; +https://github.com/sky-map-team/stardroid)"
+        return "Marsad/$version ($platform; +https://github.com/ysgamdi-lgtm/marsad)"
     }
 }

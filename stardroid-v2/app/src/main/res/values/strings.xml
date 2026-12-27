@@ -30,15 +30,15 @@
 
     <!-- Through-camera (AR) mode (camera-ar-mode.md, D64). -->
     <string name="share_chooser_title" translation_description="Title of the system share sheet when sharing a captured sky image.">Share this sky</string>
-    <string name="share_invitation" translation_description="Short invitation stamped on the footer of shared sky images, above the store link.">The Universe in your pocket — get Sky Map free</string>
-    <string name="share_text" translation_description="Text accompanying a shared sky image in apps that accept both an image and text. %1$s is the app-store link.">The Universe in your pocket — get Sky Map free: %1$s</string>
+    <string name="share_invitation" translation_description="Short invitation stamped on the footer of shared sky images, above the store link.">The Universe in your pocket — get Marsad free</string>
+    <string name="share_text" translation_description="Text accompanying a shared sky image in apps that accept both an image and text. %1$s is the app-store link.">The Universe in your pocket — get Marsad free: %1$s</string>
     <!--
       Untranslatable: the link in the share text and stamped on shared images. The same for every
       flavor, because it addresses the *recipient*, whose platform and store we do not know — a
       store URL would dead-end anyone who is not on the sender's (D110). The landing page sorts
       them out; upstream it must stay a 302 so links already shared remain retargetable.
     -->
-    <string name="share_store_link" translatable="false">https://getskymap.app</string>
+    <string name="share_store_link" translatable="false">https://github.com/ysgamdi-lgtm/marsad/releases/latest</string>
     <string name="share_layout_overlay" translation_description="Caption of the share-layout choice that draws the star map over the camera photo, as seen on screen.">Overlay</string>
     <string name="share_layout_side_by_side" translation_description="Caption of the share-layout choice that puts the camera photo and the star map next to each other.">Side by side</string>
     <string name="share_failed_message" translation_description="Snackbar shown when capturing the sky image for sharing failed.">Couldn\'t capture the sky — try again</string>
@@ -107,7 +107,7 @@
     <string name="sun_widget_preview_sunset" translation_description="Representative sunset line in the widget picker\'s preview of the moon and sun widget">sets 16:03</string>
     <string name="moon_widget_promo_add" translation_description="Button that adds the moon and sun widget to the home screen via the system dialog">Add widget</string>
     <string name="moon_widget_pin_unsupported_title" translation_description="Title of the fallback dialog when the launcher cannot add widgets directly">Add the widget from your home screen</string>
-    <string name="moon_widget_pin_unsupported_body" translation_description="Body of the fallback dialog explaining how to add the widget manually">Your launcher doesn\'t support adding widgets from an app. Touch and hold your home screen, choose Widgets, then find Sky Map.</string>
+    <string name="moon_widget_pin_unsupported_body" translation_description="Body of the fallback dialog explaining how to add the widget manually">Your launcher doesn\'t support adding widgets from an app. Touch and hold your home screen, choose Widgets, then find Marsad.</string>
     <string name="moon_widget_pin_unsupported_ok" translation_description="Confirmation button of the manual widget-adding instructions dialog">Got it</string>
     <string name="moon_widget_preview_illumination" translation_description="Representative illumination line shown in the widget picker\'s preview of the moon and sun widget">83% illuminated</string>
     <string name="moon_widget_preview_age" translation_description="Representative Moon-age line shown in the widget picker\'s preview of the moon and sun widget; a day of the lunar cycle, counting the day of new moon as day 1">Day 11</string>
@@ -125,7 +125,7 @@
     <string name="countdown_widget_preview_name" translation_description="Representative event name shown in the widget picker\'s preview of the countdown widget">Perseids peak</string>
 
     <!-- Sky-event notifications (D77). -->
-    <string name="channel_announcements_name" translation_description="Notification channel name for occasional messages from the Sky Map team">Messages from Sky Map</string>
+    <string name="channel_announcements_name" translation_description="Notification channel name for occasional messages from the Sky Map team">Messages from Marsad</string>
     <string name="channel_announcements_description" translation_description="Notification channel description for occasional messages from the Sky Map team">Rare heads-ups about notable sky events</string>
     <string name="channel_showers_name" translation_description="Name of the meteor-shower notification channel, shown in the system\'s notification settings">Meteor shower peaks</string>
     <string name="channel_showers_description" translation_description="Description of the meteor-shower notification channel in the system\'s notification settings">About a dozen a year, on the evening of the peak</string>

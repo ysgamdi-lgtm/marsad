@@ -28,8 +28,8 @@
 
     <!-- Through-camera (AR) mode (camera-ar-mode.md, D64). -->
     <string name="share_chooser_title" translation_description="Title of the system share sheet when sharing a captured sky image.">이 하늘 공유</string>
-    <string name="share_invitation" translation_description="Short invitation stamped on the footer of shared sky images, above the store link.">주머니 속의 우주 — Sky Map을 무료로 다운로드하세요</string>
-    <string name="share_text" translation_description="Text accompanying a shared sky image in apps that accept both an image and text. %1$s is the app-store link.">주머니 속의 우주 — Sky Map을 무료로 다운로드하세요: %1$s</string>
+    <string name="share_invitation" translation_description="Short invitation stamped on the footer of shared sky images, above the store link.">주머니 속의 우주 — Marsad을 무료로 다운로드하세요</string>
+    <string name="share_text" translation_description="Text accompanying a shared sky image in apps that accept both an image and text. %1$s is the app-store link.">주머니 속의 우주 — Marsad을 무료로 다운로드하세요: %1$s</string>
     <!-- tm:omitted name="share_store_link" reason="identical_to_source" -->
     <string name="share_layout_overlay" translation_description="Caption of the share-layout choice that draws the star map over the camera photo, as seen on screen.">오버레이</string>
     <string name="share_layout_side_by_side" translation_description="Caption of the share-layout choice that puts the camera photo and the star map next to each other.">나란히</string>
@@ -77,7 +77,7 @@
     <string name="moon_widget_promo_subtitle" translation_description="Subtitle of the row offering the moon-phase widget, summarizing what the widget shows">위상, 밝기, 뜨는 시간. 매일 업데이트됩니다</string>
     <string name="moon_widget_promo_add" translation_description="Button that adds the moon-phase widget to the home screen via the system dialog">위젯 추가</string>
     <string name="moon_widget_pin_unsupported_title" translation_description="Title of the fallback dialog when the launcher cannot add widgets directly">홈 화면에서 위젯을 추가하세요</string>
-    <string name="moon_widget_pin_unsupported_body" translation_description="Body of the fallback dialog explaining how to add the widget manually">런처에서 앱을 통해 위젯을 추가하는 것을 지원하지 않습니다. 홈 화면을 길게 터치하여 위젯을 선택한 다음, Sky Map을 찾으세요.</string>
+    <string name="moon_widget_pin_unsupported_body" translation_description="Body of the fallback dialog explaining how to add the widget manually">런처에서 앱을 통해 위젯을 추가하는 것을 지원하지 않습니다. 홈 화면을 길게 터치하여 위젯을 선택한 다음, Marsad을 찾으세요.</string>
     <string name="moon_widget_pin_unsupported_ok" translation_description="Confirmation button of the manual widget-adding instructions dialog">확인</string>
     <string name="moon_widget_preview_illumination" translation_description="Representative illumination line shown in the widget picker\'s preview of the moon-phase widget">83% 밝음</string>
     <string name="moon_widget_preview_age" translation_description="Representative Moon-age line shown in the widget picker\'s preview of the moon-phase widget; a day of the lunar cycle, counting the day of new moon as day 1">11일째</string>
@@ -95,7 +95,7 @@
     <string name="countdown_widget_preview_name" translation_description="Representative event name shown in the widget picker\'s preview of the countdown widget">페르세우스자리 유성우 극대기</string>
 
     <!-- Sky-event notifications (D77). -->
-    <string name="channel_announcements_name" translation_description="Notification channel name for occasional messages from the Sky Map team">Sky Map 메시지</string>
+    <string name="channel_announcements_name" translation_description="Notification channel name for occasional messages from the Sky Map team">Marsad 메시지</string>
     <string name="channel_announcements_description" translation_description="Notification channel description for occasional messages from the Sky Map team">주요 천체 관측 이벤트에 대한 특별 안내</string>
     <string name="channel_showers_name" translation_description="Name of the meteor-shower notification channel, shown in the system\'s notification settings">유성우 극대기</string>
     <string name="channel_showers_description" translation_description="Description of the meteor-shower notification channel in the system\'s notification settings">매년 약 12회, 극대기 저녁에 알림</string>

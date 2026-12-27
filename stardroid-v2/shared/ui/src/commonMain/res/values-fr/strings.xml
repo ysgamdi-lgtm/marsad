@@ -171,23 +171,21 @@ Luminosité des lignes : normale, brillante ou très brillante, pour le crépusc
     <string name="whats_new_button" translation_description="Map-screen menu item that opens the What's New and Credits screen">Nouveautés</string>
     <!-- tm:omitted name="widgets_button" reason="identical_to_source" -->
     <string name="support_button" translation_description="Map-screen menu item that opens the screen listing ways to support Sky Map">Soutenir</string>
-    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Soutenir Sky Map</string>
+    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Soutenir Marsad</string>
     <string name="support_intro" translation_description="Opening paragraph of the Support screen. Sky Map is a free, open-source app.">
-    Sky Map est un logiciel libre et gratuit, et il le restera. Si vous l\'appréciez, voici quelques façons d\'aider.
+    Marsad est un logiciel libre et gratuit, et il le restera. Si vous l\'appréciez, voici quelques façons d\'aider.
     </string>
-    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">Mettre une étoile à Sky Map sur GitHub</string>
+    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">Mettre une étoile à Marsad sur GitHub</string>
     <string name="support_star_desc" translation_description="Support screen row description: starring helps other people find the app">Cela aide d\'autres personnes à trouver l\'application.</string>
     <string name="support_issues_title" translation_description="Support screen row: report a problem or suggest an idea on GitHub">Signaler un problème ou suggérer une idée</string>
     <string name="support_issues_desc" translation_description="Support screen row description: opens the issue tracker on GitHub">Ouvrir un ticket sur GitHub.</string>
-    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Noter Sky Map</string>
+    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Noter Marsad</string>
     <string name="support_rate_desc" translation_description="Support screen row description: a store review helps other stargazers find the app">Un avis sur le store aide les autres passionnés d\'astronomie à nous trouver.</string>
     <string name="support_share_title" translation_description="Support screen row: share the app with a friend">En parler à un ami</string>
-    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">Partager Sky Map avec quelqu\'un qui aime le ciel nocturne.</string>
-    <string name="support_bmac_title" translation_description="Support screen row: make a small voluntary donation on the Buy Me a Coffee website">Offrez-nous un café</string>
-    <string name="support_bmac_desc" translation_description="Support screen row description: donations are optional">Un petit pourboire facultatif pour contribuer aux frais de développement.</string>
+    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">Partager Marsad avec quelqu\'un qui aime le ciel nocturne.</string>
     <string name="support_tip_title" translation_description="iOS Support screen row title: leave a one-time voluntary tip for the developer, paid through the App Store">Laisser un pourboire</string>
     <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">
-    Un remerciement facultatif et unique pour participer aux frais de développement. Sky Map reste gratuit dans tous les cas.
+    Un remerciement facultatif et unique pour participer aux frais de développement. Marsad reste gratuit dans tous les cas.
     </string>
     <string name="tip_mercury" translation_description="Name of the smallest tip amount, a planet name used as a button label next to the price. Mercury, the smallest planet">Mercure</string>
     <!-- tm:omitted name="tip_mars" reason="identical_to_source" -->
@@ -196,9 +194,9 @@ Luminosité des lignes : normale, brillante ou très brillante, pour le crépusc
     <string name="support_tip_pending" translation_description="Shown when a tip purchase is waiting for approval, for example from a family organizer">Votre pourboire est en attente d\'approbation. Merci !</string>
     <string name="support_tip_failed" translation_description="Shown when a tip purchase did not go through">L\'achat n\'a pas abouti. Veuillez réessayer plus tard.</string>
     <string name="support_privacy_title" translation_description="Support screen row title: opens the privacy policy web page">Politique de confidentialité</string>
-    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Ce que Sky Map collecte et comment s\'y opposer.</string>
+    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Ce que Marsad collecte et comment s\'y opposer.</string>
     <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">
-    Avez-vous essayé Sky Map ? C\'est un planétarium gratuit et open source pour votre téléphone : %1$s
+    Avez-vous essayé Marsad ? C\'est un planétarium gratuit et open source pour votre téléphone : %1$s
     </string>
     <string name="support_thanks_html" translation_description="HTML section at the bottom of the Support screen thanking donors and open-source contributors. %1$s is a list of donor names and %2$s a list of contributor names. Please do not change the &lt; and &gt; markup or the placeholders."><![CDATA[<h2>Merci</h2> <h3>Donateurs</h3> <p>%1$s</p> <h3>Contributeurs open source</h3> <p>%2$s</p> <p>Consultez la liste des derniers contributeurs sur <a href="https://github.com/sky-map-team/stardroid/graphs/contributors">GitHub</a>.</p>]]></string>
     <string name="layer_param_disc_size">Taille du disque</string>
@@ -328,7 +326,7 @@ Luminosité des lignes : normale, brillante ou très brillante, pour le crépusc
     <string name="location_map_content_description" translation_description="Accessibility description of the static map image showing the current location of the user">Carte de votre position actuelle</string>
     <string name="location_permission_dialog_title" tm_human="true">Localisation (facultative)</string>
     <string name="location_permission_dialog_message" tm_human="true">
-    Sky Map a besoin de votre position approximative pour afficher le ciel nocturne correct. Cette autorisation est facultative : vous pouvez la refuser et saisir votre position manuellement, ou décider plus tard. Si vous décidez plus tard, la carte ne correspondra pas au ciel au-dessus de vous tant que votre position n\'aura pas été définie.
+    Marsad a besoin de votre position approximative pour afficher le ciel nocturne correct. Cette autorisation est facultative : vous pouvez la refuser et saisir votre position manuellement, ou décider plus tard. Si vous décidez plus tard, la carte ne correspondra pas au ciel au-dessus de vous tant que votre position n\'aura pas été définie.
     </string>
     <string name="location_permission_grant">Accorder l\'autorisation</string>
     <string name="location_permission_enter_manually">Saisir manuellement</string>
@@ -406,7 +404,7 @@ Luminosité des lignes : normale, brillante ou très brillante, pour le crépusc
     <string name="warm_welcome_card_size" translation_description="Size of the Crab Nebula on the sample info card on the second Warm Welcome slide">11 années-lumière de diamètre</string>
     <string name="warm_welcome_slide3_title">Capteurs et étalonnage</string>
     <string name="warm_welcome_slide3_desc">
-    Sky Map utilise les capteurs de votre téléphone pour s\'aligner avec les étoiles.
+    Marsad utilise les capteurs de votre téléphone pour s\'aligner avec les étoiles.
     </string>
     <string name="warm_welcome_slide3_no_sensors" tm_human="true" translation_description="Fallback message on the third Warm Welcome slide when sensors are missing. Please do not change the &lt; and &gt; markup"><![CDATA[Votre appareil semble manquer des capteurs nécessaires pour le suivi automatique. Ne vous inquiétez pas, vous pouvez toujours explorer l\'intégralité du cosmos en <b>Mode Manuel</b> !]]></string>
     <string name="warm_welcome_slide3_compass_calib" tm_human="true" translation_description="Compass calibration advice on the third Warm Welcome slide. Please do not change the &lt; and &gt; markup"><![CDATA[Pour maintenir la précision, faites un bref mouvement en forme de <b>8</b> avec votre téléphone de temps en temps.]]></string>
@@ -422,7 +420,7 @@ Luminosité des lignes : normale, brillante ou très brillante, pour le crépusc
     <string name="settings_section_sensors">Capteurs</string>
     <string name="settings_section_other">Autres</string>
     <string name="enable_analytics">Envoyer des statistiques d\'utilisation</string>
-    <string name="enable_analytics_desc">Améliorer Sky Map en envoyant des données anonymes à Google Analytics</string>
+    <string name="enable_analytics_desc">Améliorer Marsad en envoyant des données anonymes à Google Analytics</string>
     <string name="settings_diagnostics_summary" translation_description="Summary for the settings row that opens the diagnostics screen, which shows technical sensor, location and performance readouts useful when reporting a problem">Détails du capteur, de la position et des performances</string>
     <string name="settings_section_advanced" translation_description="Preferences category heading for advanced or experimental settings that most people will not need to change">Avancé</string>
     <string name="settings_renderer" translation_description="Preference title for choosing which graphics engine draws the sky map">Moteur graphique (bêta)</string>
@@ -493,7 +491,7 @@ Luminosité des lignes : normale, brillante ou très brillante, pour le crépusc
     <!-- tm:omitted name="diagnostics_button" reason="identical_to_source" -->
     <!-- tm:omitted name="settings_section_notifications" reason="identical_to_source" -->
     <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">
-    Sky Map ne notifie que les événements célestes rares, au maximum une fois par jour. Tout est désactivé jusqu\'à ce que vous l\'activiez.
+    Marsad ne notifie que les événements célestes rares, au maximum une fois par jour. Tout est désactivé jusqu\'à ce que vous l\'activiez.
     </string>
     <string name="settings_shower_alerts" translation_description="Preference title: notify on the evening a meteor shower reaches its annual peak">Pics de pluies de météores</string>
     <string name="settings_shower_alerts_summary" translation_description="Explanation of the meteor-shower notification preference">Environ une douzaine par an, le soir du pic</string>
@@ -501,19 +499,19 @@ Luminosité des lignes : normale, brillante ou très brillante, pour le crépusc
     <string name="settings_eclipse_alerts_summary" translation_description="Explanation of the lunar-eclipse notification preference">Une seule alerte avant le début d\'une éclipse lunaire</string>
     <string name="settings_pass_alerts" translation_description="Preference title: notify shortly before a satellite passes overhead">Passages de satellites</string>
     <string name="settings_pass_alerts_summary" translation_description="Explanation of the satellite-pass notification preference">Une seule alerte avant le meilleur passage visible de la nuit</string>
-    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Messages de Sky Map</string>
+    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Messages de Marsad</string>
     <string name="settings_announcements_summary" translation_description="Explanation of the announcements preference">
     Alertes rares telles qu\'une forte aurore ou une planète brillante. Affichées sous forme de notification, dans le widget Ciel ce soir ou lorsque vous ouvrez l\'application.
     </string>
     <string name="settings_tonight_digest" translation_description="Preference title: a single evening notification summarizing what\'s visible tonight">Résumé du ciel de ce soir</string>
     <string name="settings_tonight_digest_summary" translation_description="Explanation of the tonight-digest notification preference">Un résumé après le coucher du soleil, ignoré les nuits calmes</string>
-    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Les notifications sont bloquées pour Sky Map</string>
+    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Les notifications sont bloquées pour Marsad</string>
     <string name="settings_notifications_blocked_action" translation_description="Hint under the blocked-notifications warning; tapping opens the system settings page">Appuyez pour les autoriser dans les paramètres système</string>
     <!-- tm:omitted name="diagnostics_title" reason="identical_to_source" -->
     <string name="diagnostics_share" translation_description="Accessibility label for the diagnostics screen button that emails these details to the developers">Envoyer aux développeurs</string>
-    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Rapport de diagnostic Sky Map</string>
+    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Rapport de diagnostic Marsad</string>
     <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">
-    --- Diagnostic Sky Map. Veuillez décrire le problème au-dessus de cette ligne. ---
+    --- Diagnostic Marsad. Veuillez décrire le problème au-dessus de cette ligne. ---
     </string>
     <string name="diagnostics_section_recent_log" translation_description="Section heading, in the emailed diagnostics report only (not shown on screen), for the app's own recent log lines">Journal récent</string>
     <string name="diagnostics_section_general">Général</string>
@@ -521,7 +519,7 @@ Luminosité des lignes : normale, brillante ou très brillante, pour le crépusc
     <!-- tm:omitted name="diagnostics_phone_format" reason="identical_to_source" -->
     <string name="diagnostics_android_version">Version Android</string>
     <string name="diagnostics_ios_version" translation_description="Row label in the diagnostics screen for the iOS version on an iPhone. iOS is Apple\'s operating system name and stays as is">Version iOS</string>
-    <string name="diagnostics_sky_map_version">Version de Sky Map</string>
+    <string name="diagnostics_sky_map_version">Version de Marsad</string>
     <!-- tm:omitted name="diagnostics_sky_map_version_format" reason="identical_to_source" -->
     <string name="diagnostics_section_graphics" translation_description="Section heading in the diagnostics screen for graphics/GPU information">Graphiques</string>
     <string name="diagnostics_gl_renderer" translation_description="Row label in the diagnostics screen for the name of the graphics processor (GPU) drawing the sky">Rendu</string>
@@ -604,12 +602,12 @@ Luminosité des lignes : normale, brillante ou très brillante, pour le crépusc
     <string name="calibration_accuracy_high">Étalonnage : Bon</string>
     <string name="calibration_accuracy_no_contact">Étalonnage : Pas de contact</string>
     <string name="calibration_do_not_show_again">Ne plus afficher ce message</string>
-    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Le capteur de boussole de votre téléphone signale une mauvaise calibration. Le mouvement en forme de 8 (<a href="%s">voir une démonstration</a>) invite le matériel de votre téléphone à réinitialiser son capteur de boussole — Sky Map n\'a aucun contrôle sur ce processus.<br/><br/><blockquote><b>Calibré ne signifie pas précis.</b> Le geste en forme de 8 aide à réinitialiser le capteur, mais il ne peut pas supprimer les interférences provenant d\'objets métalliques proches, de tableaux de bord de voiture ou d\'étuis de téléphone. Si la carte est toujours décalée après la calibration, ces sources externes en sont la cause la plus probable — et non Sky Map.</blockquote>Déplacez-vous dans une zone dégagée, loin de tout métal, et réessayez.]]></string>
-    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Votre téléphone signale l\'état d\'étalonnage de sa boussole comme indiqué ci-dessus.<br/><br/>Si nécessaire, effectuez le mouvement en forme de 8 (<a href="%s">regarder une démonstration</a>) pour inciter le matériel de votre téléphone à réétalonner son capteur de boussole.<br/><br/><blockquote><b>Important :</b> l\'étalonnage aide le capteur à se réinitialiser en interne. Cela ne signifie pas que la boussole est nécessairement précise ! Les interférences magnétiques locales (objets métalliques, tableaux de bord de voiture, étuis de téléphone) peuvent toujours amener la boussole de votre téléphone à envoyer des lectures imprécises à Sky Map.</blockquote><b>Si la carte n\'affiche pas les positions correctement, le problème vient probablement de votre téléphone - pas de Sky Map !</b>]]></string>
+    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Le capteur de boussole de votre téléphone signale une mauvaise calibration. Le mouvement en forme de 8 (<a href="%s">voir une démonstration</a>) invite le matériel de votre téléphone à réinitialiser son capteur de boussole — Marsad n\'a aucun contrôle sur ce processus.<br/><br/><blockquote><b>Calibré ne signifie pas précis.</b> Le geste en forme de 8 aide à réinitialiser le capteur, mais il ne peut pas supprimer les interférences provenant d\'objets métalliques proches, de tableaux de bord de voiture ou d\'étuis de téléphone. Si la carte est toujours décalée après la calibration, ces sources externes en sont la cause la plus probable — et non Marsad.</blockquote>Déplacez-vous dans une zone dégagée, loin de tout métal, et réessayez.]]></string>
+    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Votre téléphone signale l\'état d\'étalonnage de sa boussole comme indiqué ci-dessus.<br/><br/>Si nécessaire, effectuez le mouvement en forme de 8 (<a href="%s">regarder une démonstration</a>) pour inciter le matériel de votre téléphone à réétalonner son capteur de boussole.<br/><br/><blockquote><b>Important :</b> l\'étalonnage aide le capteur à se réinitialiser en interne. Cela ne signifie pas que la boussole est nécessairement précise ! Les interférences magnétiques locales (objets métalliques, tableaux de bord de voiture, étuis de téléphone) peuvent toujours amener la boussole de votre téléphone à envoyer des lectures imprécises à Marsad.</blockquote><b>Si la carte n\'affiche pas les positions correctement, le problème vient probablement de votre téléphone - pas de Marsad !</b>]]></string>
     <string name="calibration_low_accuracy_toast" translation_description="Brief toast shown when compass accuracy is low and the user has disabled the calibration screen">La boussole de votre téléphone signale une faible précision</string>
     <string name="calibration_complete_toast" translation_description="Toast shown when the compass reaches high accuracy and the auto-opened calibration screen closes itself">Les capteurs sont très précis</string>
     <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">
-    Cet appareil n\'a pas de boussole ni de capteurs de mouvement, donc Sky Map ne peut pas suivre votre orientation. Faites glisser la carte manuellement à la place.
+    Cet appareil n\'a pas de boussole ni de capteurs de mouvement, donc Marsad ne peut pas suivre votre orientation. Faites glisser la carte manuellement à la place.
     </string>
     <!-- tm:omitted name="no_sensor_warning_dismiss" reason="identical_to_source" -->
     <string name="hud_alignment_reset_message" translation_description="Snackbar confirming the sensor-alignment correction was cleared; shown with an Undo action.">Correction d\'alignement réinitialisée</string>
@@ -698,7 +696,7 @@ Luminosité des lignes : normale, brillante ou très brillante, pour le crépusc
     <string name="tonight_trailing_pass_peak" translation_description="Small trailing note on a satellite pass row. %1$d is the peak altitude in degrees, %2$.1f is a brightness magnitude.">Max %1$d°, mag %2$.1f</string>
     <string name="tonight_sheet_title" translation_description="Title of the sheet listing what is worth seeing in tonight\'s sky">Ce soir</string>
     <string name="tonight_button" translation_description="Map-screen menu item that opens the Tonight sheet: what is worth seeing in tonight\'s sky">Ce soir</string>
-    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">De l\'équipe de Sky Map</string>
+    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">De l\'équipe de Marsad</string>
     <string name="tonight_widget_header" translation_description="Small header label on the tonight widget; %1$s is a short date like \'Wed 30 Jul\'">Ce soir · %1$s</string>
     <string name="tonight_widget_sun_times" translation_description="Header line on the tonight widget; %1$s is the sunset time, %2$s the time the sky becomes fully dark">coucher du soleil %1$s · nuit noire %2$s</string>
     <string name="tonight_widget_sunset_only" translation_description="Header fragment when only the sunset time is known; %1$s is the sunset time">le soleil se couche %1$s</string>

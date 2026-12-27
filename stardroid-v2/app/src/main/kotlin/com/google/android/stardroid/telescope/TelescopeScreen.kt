@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 Penterakt LLC.
+ * Copyright (c) 2026 YSGAMDI@ (Marsad).
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -9,29 +9,28 @@
 
 package com.google.android.stardroid.telescope
 
+import android.content.ActivityNotFoundException
+import android.content.Context
+import android.content.Intent
+import android.os.Build
+import android.provider.Settings
+import android.util.Log
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
-import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
-import androidx.compose.material.icons.filled.KeyboardArrowDown
-import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -62,9 +61,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.pointer.pointerInput
-import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
@@ -143,7 +140,7 @@ fun TelescopeScreen(
 @Composable
 private fun SectionCard(
     title: String,
-    content: @Composable () -> Unit,
+    content: @Composable ColumnScope.() -> Unit,
 ) {
     Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -163,6 +160,7 @@ private fun ConnectionCard(
             when (state.connection) {
                 Connection.CONNECTED -> R.string.telescope_connected
                 Connection.CONNECTING -> R.string.telescope_connecting
+                Connection.RECONNECTING -> R.string.telescope_reconnecting
                 Connection.DISCONNECTED -> R.string.telescope_disconnected
             }
         Text(stringResource(status), style = MaterialTheme.typography.bodyLarge)
@@ -204,7 +202,12 @@ private fun ConnectionCard(
                 },
                 modifier = Modifier.fillMaxWidth(),
             ) { Text(stringResource(R.string.telescope_connect)) }
-        } else if (state.connection == Connection.CONNECTED) {
+            val context = LocalContext.current
+            TextButton(
+                onClick = { context.openWifiSettings() },
+                modifier = Modifier.fillMaxWidth(),
+            ) { Text(stringResource(R.string.telescope_wifi_settings)) }
+        } else if (state.connection != Connection.CONNECTING) {
             OutlinedButton(onClick = controller::disconnect, modifier = Modifier.fillMaxWidth()) {
                 Text(stringResource(R.string.telescope_disconnect))
             }
@@ -218,20 +221,10 @@ private fun StatusCard(
     controller: TelescopeController,
 ) {
     SectionCard(stringResource(R.string.telescope_pointing)) {
-        val target = state.targetName.orEmpty()
-        val status =
-            when (state.activity) {
-                MountActivity.IDLE -> stringResource(R.string.telescope_status_idle)
-                MountActivity.SLEWING -> stringResource(R.string.telescope_status_slewing, target)
-                MountActivity.MANUAL -> stringResource(R.string.telescope_status_manual)
-                MountActivity.TRACKING ->
-                    if (target.isEmpty()) {
-                        stringResource(R.string.telescope_status_tracking_nothing)
-                    } else {
-                        stringResource(R.string.telescope_status_tracking, target)
-                    }
-            }
-        Text(status, style = MaterialTheme.typography.bodyLarge)
+        Text(
+            state.statusText(LocalContext.current),
+            style = MaterialTheme.typography.bodyLarge,
+        )
         state.pointing?.let { p ->
             Body(
                 stringResource(
@@ -264,7 +257,7 @@ private fun AlignmentCard(
     controller: TelescopeController,
     onPickStar: () -> Unit,
 ) {
-    val arabic = isArabic()
+    val arabic = LocalContext.current.isArabic()
     SectionCard(stringResource(R.string.telescope_alignment)) {
         val summary =
             when {
@@ -339,29 +332,7 @@ private fun HandControlCard(
     controller: TelescopeController,
 ) {
     SectionCard(stringResource(R.string.telescope_hand_control)) {
-        // The pad mirrors the sky, not the reading direction: right is right in Arabic too.
-        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
-            Column(
-                Modifier.fillMaxWidth(),
-                horizontalAlignment = Alignment.CenterHorizontally,
-            ) {
-                PadButton(Icons.Filled.KeyboardArrowUp, R.string.telescope_up) {
-                    controller.move(0, if (it) 1 else 0)
-                }
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    PadButton(ArrowLeft, R.string.telescope_left) {
-                        controller.move(if (it) -1 else 0, 0)
-                    }
-                    Spacer(Modifier.width(72.dp))
-                    PadButton(ArrowRight, R.string.telescope_right) {
-                        controller.move(if (it) 1 else 0, 0)
-                    }
-                }
-                PadButton(Icons.Filled.KeyboardArrowDown, R.string.telescope_down) {
-                    controller.move(0, if (it) -1 else 0)
-                }
-            }
-        }
+        DirectionPad(controller, buttonSize = 72.dp, Modifier.align(Alignment.CenterHorizontally))
         Text(stringResource(R.string.telescope_speed, state.slewRate))
         Slider(
             value = state.slewRate.toFloat(),
@@ -384,39 +355,6 @@ private fun Body(text: String) = Text(text, style = MaterialTheme.typography.bod
 @Composable
 private fun Small(text: String) = Text(text, style = MaterialTheme.typography.bodySmall)
 
-private val ArrowLeft = Icons.AutoMirrored.Filled.KeyboardArrowLeft
-private val ArrowRight = Icons.AutoMirrored.Filled.KeyboardArrowRight
-
-/** A hold-to-move button: [onHold] gets true on press and false on release. */
-@Composable
-private fun PadButton(
-    icon: ImageVector,
-    label: Int,
-    onHold: (Boolean) -> Unit,
-) {
-    Surface(
-        shape = CircleShape,
-        color = MaterialTheme.colorScheme.primaryContainer,
-        modifier =
-            Modifier
-                .padding(4.dp)
-                .size(72.dp)
-                .pointerInput(Unit) {
-                    detectTapGestures(
-                        onPress = {
-                            onHold(true)
-                            tryAwaitRelease()
-                            onHold(false)
-                        },
-                    )
-                },
-    ) {
-        Box(contentAlignment = Alignment.Center) {
-            Icon(icon, contentDescription = stringResource(label), modifier = Modifier.size(40.dp))
-        }
-    }
-}
-
 @Composable
 private fun SwitchRow(
     label: String,
@@ -432,19 +370,21 @@ private fun SwitchRow(
 @Composable
 private fun LocationCard(state: TelescopeState) {
     SectionCard(stringResource(R.string.telescope_location)) {
-        if (state.locationKnown) {
-            Text(
-                stringResource(
-                    R.string.telescope_location_value,
-                    state.latitudeDeg,
-                    state.longitudeDeg,
-                ),
-            )
-        } else {
-            Text(
-                stringResource(R.string.telescope_location_unknown),
-                color = MaterialTheme.colorScheme.error,
-            )
+        when (state.siteStatus) {
+            SiteStatus.KNOWN ->
+                Text(
+                    stringResource(
+                        R.string.telescope_location_value,
+                        state.latitudeDeg,
+                        state.longitudeDeg,
+                    ),
+                )
+            SiteStatus.LOCATING -> Text(stringResource(R.string.telescope_location_finding))
+            SiteStatus.UNKNOWN ->
+                Text(
+                    stringResource(R.string.telescope_location_unknown),
+                    color = MaterialTheme.colorScheme.error,
+                )
         }
     }
 }
@@ -455,7 +395,7 @@ private fun StarPicker(
     onPick: (AlignmentStar) -> Unit,
     onDismiss: () -> Unit,
 ) {
-    val arabic = isArabic()
+    val arabic = LocalContext.current.isArabic()
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.telescope_pick_star)) },
@@ -490,26 +430,6 @@ private fun StarPicker(
     )
 }
 
-private fun AlignmentStar.localName(arabic: Boolean): String = if (arabic) nameAr else nameEn
-
-@Composable
-private fun isArabic() = LocalConfiguration.current.locales[0].language == "ar"
-
-private fun compassPoint(azDeg: Double): Int {
-    val points =
-        listOf(
-            R.string.telescope_dir_n,
-            R.string.telescope_dir_ne,
-            R.string.telescope_dir_e,
-            R.string.telescope_dir_se,
-            R.string.telescope_dir_s,
-            R.string.telescope_dir_sw,
-            R.string.telescope_dir_w,
-            R.string.telescope_dir_nw,
-        )
-    return points[(((azDeg % 360 + 360) % 360 + 22.5) / 45).toInt() % 8]
-}
-
 private fun formatHours(hours: Double): String {
     val total = ((hours % 24 + 24) % 24 * 3600).roundToInt()
     return String.format(
@@ -534,18 +454,17 @@ private fun formatDegrees(deg: Double): String {
     )
 }
 
-private fun TelescopeMessage.textRes(): Int =
-    when (this) {
-        TelescopeMessage.CONNECT_FAILED -> R.string.telescope_msg_connect_failed
-        TelescopeMessage.CONNECTION_LOST -> R.string.telescope_msg_connection_lost
-        TelescopeMessage.BELOW_HORIZON -> R.string.telescope_msg_below_horizon
-        TelescopeMessage.NEAR_ZENITH -> R.string.telescope_msg_near_zenith
-        TelescopeMessage.NOT_ALIGNED -> R.string.telescope_msg_not_aligned
-        TelescopeMessage.STARS_TOO_CLOSE -> R.string.telescope_msg_stars_too_close
-        TelescopeMessage.SLEW_FAILED -> R.string.telescope_msg_slew_failed
-        TelescopeMessage.STAR_ADDED -> R.string.telescope_msg_star_added
-        TelescopeMessage.ALIGNMENT_COMPLETE -> R.string.telescope_msg_alignment_complete
-        TelescopeMessage.ARRIVED -> R.string.telescope_msg_arrived
-        TelescopeMessage.NO_SAVED_ALIGNMENT -> R.string.telescope_msg_no_saved
-        TelescopeMessage.ALIGNMENT_RESTORED -> R.string.telescope_msg_restored
+/** Android's own WiFi panel, over the app; the full settings page before Android 10. */
+private fun Context.openWifiSettings() {
+    val action =
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            Settings.Panel.ACTION_WIFI
+        } else {
+            Settings.ACTION_WIFI_SETTINGS
+        }
+    try {
+        startActivity(Intent(action))
+    } catch (e: ActivityNotFoundException) {
+        Log.w("TelescopeScreen", "No WiFi settings on this device", e)
     }
+}

@@ -15,16 +15,16 @@
     -->
 
     <string name="help_home_link" translation_description="Link to the Sky Map home page, shown at the top of the help document."><![CDATA[
-<p><a href="https://stardroid.app">https://stardroid.app</a></p>
+<p><a href="https://github.com/ysgamdi-lgtm/marsad">https://github.com/ysgamdi-lgtm/marsad</a></p>
     ]]></string>
 
     <string name="help_intro" translation_description="Help section: introduction and quick start. Please do not change the markup"><![CDATA[
 <h2>Introduction and Quick Start</h2>
-<p>Hold your phone up and look through it like a window into space. Sky Map uses your phone\'s sensors
+<p>Hold your phone up and look through it like a window into space. Marsad uses your phone\'s sensors
  to track where you\'re looking and update the star map in real time.</p>
-<blockquote>Not all phones are capable of running Sky Map! See the hardware requirements section below.</blockquote>
+<blockquote>Not all phones are capable of running Marsad! See the hardware requirements section below.</blockquote>
 <h3>If this is your first time:</h3>
-<p>1. Allow location access when prompted — Sky Map needs your approximate location to draw the right sky for where you are.<br/>
+<p>1. Allow location access when prompted — Marsad needs your approximate location to draw the right sky for where you are.<br/>
 2. Point your phone at the sky in any direction.<br/>
 3. The map will move to match where you\'re looking.</p>
     ]]></string>
@@ -33,7 +33,7 @@
 <h2>Navigating the Sky</h2>
 Tap the screen to bring up the controls and the head-up display (top right).
 <h3>Automatic Mode</h3>
-<p>In Auto Mode (the default), Sky Map uses your phone\'s compass, accelerometer, and gyro
+<p>In Auto Mode (the default), Marsad uses your phone\'s compass, accelerometer, and gyro
  sensors to show whatever is in
 the direction your phone is pointing. Just move your phone around and the map follows.</p>
 <p>Use a two finger pinch to zoom in and out.</p>
@@ -50,7 +50,7 @@ the direction your phone is pointing. Just move your phone around and the map fo
 
     <string name="help_layers" translation_description="Help section: the visible layers of the sky map. Please do not change the markup"><![CDATA[
 <h2>Layers</h2>
-<p>Sky Map organizes what it shows into layers, each of which can be toggled on or off independently
+<p>Marsad organizes what it shows into layers, each of which can be toggled on or off independently
 via the layer buttons on the left-hand side. Long press, or tap the <b>Layers</b> button near the
 bottom, to bring up toggles for more layers.</p>
 <br/>
@@ -99,7 +99,7 @@ size once you are zoomed in far enough for it to be the larger of the two.</p>
 <blockquote>The two modes tell you different things. <b>Glyphs</b> says Jupiter is a giant and
 Pluto is tiny. <b>True scale</b> says the Sun and Moon look almost exactly the same size from
 Earth — which is why a total solar eclipse works at all, and you can watch it happen.</blockquote>
-<blockquote>Sky Map shows the geometric horizon — a perfectly flat, unobstructed view.
+<blockquote>Marsad shows the geometric horizon — a perfectly flat, unobstructed view.
 Objects just above it may still be hidden by buildings, hills, or trees in practice.</blockquote>
     ]]></string>
 
@@ -126,9 +126,9 @@ Info cards are available for hundreds of objects including stars, planets, the M
 • <b>Constellations</b> — e.g. \"Orion\", \"Cassiopeia\"<br/>
 • <b>Deep-sky objects</b> — e.g. \"M31\", \"Andromeda Galaxy\", \"Pleiades\"<br/>
 • <b>Coordinates</b> — right ascension and declination, e.g. \"5h 55m, 7° 24\'\" (you can use an \'o\' for a degree symbol)</p>
-<p><b>In Auto Mode:</b> after selecting a result, Sky Map shows a targeting circle and a directional arrow. Follow the arrow by rotating your phone — the circle changes color as the object comes into your field of view. Tap <b>Cancel</b> (or press Back) to exit search.</p>
+<p><b>In Auto Mode:</b> after selecting a result, Marsad shows a targeting circle and a directional arrow. Follow the arrow by rotating your phone — the circle changes color as the object comes into your field of view. Tap <b>Cancel</b> (or press Back) to exit search.</p>
 <p><b>In Manual Mode:</b> the map simply jumps to center on the object.</p>
-<blockquote>You can search for objects that Sky Map doesn\'t show such as Europa, one of Jupiter\'s moons.
+<blockquote>You can search for objects that Marsad doesn\'t show such as Europa, one of Jupiter\'s moons.
 In this case search will lead you to the parent object (Jupiter).</blockquote>
     ]]></string>
 
@@ -156,7 +156,7 @@ from the current moment.</p>
 <p>If you\'re outside doing real observing, Night Vision mode helps preserve your dark-adapted eyesight. Toggle it with the <b>Night Mode</b> button
 at the bottom.</p>
 <br/>
-<p>In Night Vision mode, Sky Map switches the display to deep red tones and dims the screen.
+<p>In Night Vision mode, Marsad switches the display to deep red tones and dims the screen.
 The <b>Auto screen dimming</b> option in <a href="skymap://settings"><b>Settings</b></a> gives you additional control over how dark the screen gets.</p>
     ]]></string>
 
@@ -176,55 +176,55 @@ Use the <b>Find</b> button to locate that object in the sky.</p>
 
     <string name="help_widgets" translation_description="Help section: the home-screen widgets. Please do not change the markup"><![CDATA[
 <h2>Home-Screen Widgets</h2>
-<p>Sky Map has widgets that put the sky on your home screen, updated daily:</p>
+<p>Marsad has widgets that put the sky on your home screen, updated daily:</p>
 <p>• <b>Moon and Sun:</b> the Moon\'s current phase, how much of it is lit, and today\'s moonrise and moonset; at its wider size it adds sunrise, sunset and the length of the day<br/>
 • <b>Tonight\'s sky:</b> sunset and when the sky gets fully dark, plus tonight\'s best sights, such as well-placed planets, meteor showers and moon events<br/>
 • <b>Sky countdown:</b> the days until the next meteor shower peak or moon event</p>
-<p>Tap a widget to open Sky Map.</p>
+<p>Tap a widget to open Marsad.</p>
 <h3>Adding a widget</h3>
 <p><a href="skymap://widgets">Browse the widgets</a> and tap <b>Add widget</b> next to the one you want. Or touch and hold an empty space
-on your home screen, choose <b>Widgets</b>, then find <b>Sky Map</b>.</p>
+on your home screen, choose <b>Widgets</b>, then find <b>Marsad</b>.</p>
     ]]></string>
 
     <string name="help_notifications" translation_description="Help section: the optional sky-event notifications. Please do not change the markup"><![CDATA[
 <h2>Notifications</h2>
-<p>Sky Map can notify you about rare sky events — at most once a day, and never unless you turn it on:</p>
+<p>Marsad can notify you about rare sky events — at most once a day, and never unless you turn it on:</p>
 <p>• <b>Meteor shower peaks:</b> an evening alert when a shower reaches its annual peak, with where to look and how much the Moon will interfere<br/>
 • <b>Tonight\'s sky digest:</b> one summary after sunset, skipped on quiet nights<br/>
 • <b>Lunar eclipses:</b> an alert before an eclipse begins<br/>
 • <b>Satellite passes:</b> an alert before the best visible pass of the night, and another as it begins</p>
 <p>Open <a href="skymap://settings"><b>Settings</b></a> to turn these alerts on or off. The shower, eclipse and satellite alerts can also be switched on from their layer\'s options in the Layers sheet.</p>
-<p>If you turned an alert on but nothing arrives, check that notifications are allowed for Sky Map in your <a href="skymap://app-settings">system settings</a>.</p>
+<p>If you turned an alert on but nothing arrives, check that notifications are allowed for Marsad in your <a href="skymap://app-settings">system settings</a>.</p>
     ]]></string>
 
     <string name="help_location" translation_description="Help section: setting your observing location. Please do not change the markup"><![CDATA[
 <h2>Setting Your Location</h2>
-<p>Sky Map needs your approximate location to draw the correct sky. By default it uses your device\'s location
+<p>Marsad needs your approximate location to draw the correct sky. By default it uses your device\'s location
 services (mobile network or GPS).</p>
 <br/>
 <p>If location access is unavailable or you\'d rather set it manually, tap the <b>Enter Location Manually</b> button
 and enter a <b>place name</b> or a <b>latitude and longitude</b> in degrees.</p>
 <blockquote>Internet is required to decode location place names.</blockquote>
-<p>If you\'ve previously denied Sky Map location permission, you may need to re-enable it in your
+<p>If you\'ve previously denied Marsad location permission, you may need to re-enable it in your
 device\'s <a href="skymap://app-settings"><b>App Settings → Permissions</b></a>.</p>
-<blockquote>If you don\'t grant it access, Sky Map will assume you are at (0, 90) — the North Pole!</blockquote>
+<blockquote>If you don\'t grant it access, Marsad will assume you are at (0, 90) — the North Pole!</blockquote>
     ]]></string>
 
     <string name="help_diagnostics" translation_description="Help section: the diagnostics page. Please do not change the markup"><![CDATA[
     <h2>Diagnostics</h2>
-    <p>This page lists various data about your phone and Sky Map that can be useful for debugging issues. Find it under <a href="skymap://diagnostics"><b>Settings → Diagnostics</b></a>.</p>
+    <p>This page lists various data about your phone and Marsad that can be useful for debugging issues. Find it under <a href="skymap://diagnostics"><b>Settings → Diagnostics</b></a>.</p>
     <br/>
-    <p>When reporting a problem, tap the share button at the top of the page to email these details to us at <a href="mailto:skymapdevs@gmail.com">skymapdevs@gmail.com</a>. You can read and edit the report before sending it.</p>
+    <p>When reporting a problem, tap the share button at the top of the page to copy or share these details, then open an issue on <a href="https://github.com/ysgamdi-lgtm/marsad/issues">GitHub</a>. You can read and edit the report before you post it. It includes your location, and issues are public, so remove that first.</p>
     ]]></string>
 
     <string name="help_calibrate" translation_description="Help section: the calibrate page. Please do not change the markup"><![CDATA[
     <h2>Calibrate</h2>
-    From time to time you should calibrate your phone\'s compass – <a href="skymap://calibrate">this page</a> shows you how. Sky Map will
+    From time to time you should calibrate your phone\'s compass – <a href="skymap://calibrate">this page</a> shows you how. Marsad will
     also warn you if your compass requires calibration.
     <blockquote><b>IMPORTANT:</b> A calibrated compass does NOT mean an <b>accurate</b> compass.
     All calibration does is reset the compass internally. It can still be inaccurate due to nearby
     magnetic interference or simply bad hardware. Almost all accuracy issues are due to the
-    phone\'s hardware and are <b>nothing to do with Sky Map</b>. All Sky Map does is report to
+    phone\'s hardware and are <b>nothing to do with Marsad</b>. All Marsad does is report to
     you what the phone is reporting to it.</blockquote>
     <br/>
     <p>See the <a href="skymap://help#troubleshooting">troubleshooting section</a> below for more help.</p>
@@ -236,7 +236,7 @@ device\'s <a href="skymap://app-settings"><b>App Settings → Permissions</b></a
 
     <string name="help_hardware" translation_description="Help section: hardware and sensor requirements. Please do not change the markup"><![CDATA[
 <h2>Hardware Requirements</h2>
-<p>Not all devices can fully support Sky Map!</p>
+<p>Not all devices can fully support Marsad!</p>
  <br/>
  <p>At the very least you need a phone with:</p>
 <p>• A magnetic field sensor (aka a Compass) — to tell which direction you\'re facing<br/>
@@ -244,14 +244,14 @@ device\'s <a href="skymap://app-settings"><b>App Settings → Permissions</b></a
 <p>Ideally also:</p>
 <p>• A gyroscope — this will smooth out the motion and make it less jerky</p>
 <blockquote><b>Phone compasses are notoriously unreliable.</b>
-If the sky map looks wrong, it is almost always a hardware issue with your phone\'s compass — not a bug in Sky Map.
-Sky Map reads exactly what your phone\'s sensor reports; it has no way to automatically correct a bad or biased reading.
+If the sky map looks wrong, it is almost always a hardware issue with your phone\'s compass — not a bug in Marsad.
+Marsad reads exactly what your phone\'s sensor reports; it has no way to automatically correct a bad or biased reading.
 See Troubleshooting below.</blockquote>
 <h3>How do I know which sensors my phone has?</h3>
 <p>Open <a href="skymap://diagnostics"><b>Settings → Diagnostics</b></a> — any sensors your phone doesn\'t have will be marked absent. You will also have been informed
 during <a href="skymap://tutorial">the tutorial</a>.</p>
 <h3>What if my device is missing required sensors?</h3>
-<p>Sky Map will fall back into manual mode. You can still explore the sky, but without the sensors there
+<p>Marsad will fall back into manual mode. You can still explore the sky, but without the sensors there
 is no way any app can show you your direction.</p>
     ]]></string>
 
@@ -262,8 +262,8 @@ is no way any app can show you your direction.</p>
 • Check the <a href="skymap://diagnostics">Diagnostics page</a> to confirm your device has a compass and accelerometer<br/>
 • Try the figure-8 calibration gesture: wave your phone slowly in a large, smooth figure-8 shape</p>
 <h3>The map is pointing the wrong way or is inaccurate</h3>
-<p>Sky Map needs three things to show the correct sky: the direction your phone is facing, your location, and the current time. If the map looks wrong, one of these is likely off.</p>
-<p>• <b>Compass (most common cause):</b> This is a hardware issue with your phone — not a Sky Map bug. The figure-8 calibration gesture asks your phone to reset its compass sensor internally, but <i>a calibrated compass is not necessarily an accurate one</i>. If you\'re near a metal object, car dashboard, or magnetic phone case the map can still be off even after calibrating. Move to an open area and repeat the figure-8 gesture.<br/>
+<p>Marsad needs three things to show the correct sky: the direction your phone is facing, your location, and the current time. If the map looks wrong, one of these is likely off.</p>
+<p>• <b>Compass (most common cause):</b> This is a hardware issue with your phone — not a Marsad bug. The figure-8 calibration gesture asks your phone to reset its compass sensor internally, but <i>a calibrated compass is not necessarily an accurate one</i>. If you\'re near a metal object, car dashboard, or magnetic phone case the map can still be off even after calibrating. Move to an open area and repeat the figure-8 gesture.<br/>
 • <b>Location:</b> Grant location permission via <a href="skymap://app-settings"><b>App Settings → Permissions</b></a>. Check the Diagnostics page (<b>Settings → Diagnostics</b>) to confirm your coordinates. A telltale symptom of missing location is Polaris appearing directly overhead.<br/>
 • <b>Time:</b> Less common, but an incorrect time zone shifts the whole sky. Check the Diagnostics page (<b>Settings → Diagnostics</b>) to confirm your device\'s time and time zone are correct.</p>
 <h3>The map is jittery</h3>
@@ -272,12 +272,12 @@ is no way any app can show you your direction.</p>
 • <b>Smooth sensor movement</b> is new and on by default while we gather feedback; raise <b>Steadiness</b> until the view settles when the phone is held still, then raise <b>Ease off when moving</b> if panning starts to feel laggy<br/>
 • You can turn Smooth sensor movement back off in the same section if you\'d rather use the raw sensor while it\'s being tuned</p>
 <p>For full troubleshooting details see the online <a href="https://ts.stardroid.app">troubleshooting</a> guide.</p>
-<p>If you\'re still stuck, email us at <a href="mailto:skymapdevs@gmail.com">skymapdevs@gmail.com</a> — a screenshot of your Diagnostics page is very helpful.</p>
+<p>If you\'re still stuck, open an issue on <a href="https://github.com/ysgamdi-lgtm/marsad/issues">GitHub</a> — a screenshot of your Diagnostics page is very helpful.</p>
     ]]></string>
 
     <string name="help_pointer_mode" translation_description="Help section: pointer mode for telescope users. Please do not change the markup"><![CDATA[
 <h2>Telescope Users — Pointer Mode</h2>
-<p>Under <a href="skymap://settings"><b>Settings → Sensors</b></a>, change the <b>View Direction</b> to <b>Pointer Mode</b>. In this mode, Sky Map shows what the <i>long edge</i> of the phone is pointing at, rather than what the screen is facing.</p>
+<p>Under <a href="skymap://settings"><b>Settings → Sensors</b></a>, change the <b>View Direction</b> to <b>Pointer Mode</b>. In this mode, Marsad shows what the <i>long edge</i> of the phone is pointing at, rather than what the screen is facing.</p>
 <p>This lets you mount your phone along the side of a telescope tube so the screen is perpendicular to the tube while the map still tracks what the telescope is aimed at.</p>
     ]]></string>
 </resources>

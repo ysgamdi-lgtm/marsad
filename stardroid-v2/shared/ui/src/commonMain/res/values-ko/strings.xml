@@ -139,20 +139,18 @@
     <string name="whats_new_button" translation_description="Map-screen menu item that opens the What's New and Credits screen">새로운 기능</string>
     <string name="widgets_button" translation_description="Map-screen menu item that opens the list of home-screen widgets the app offers">위젯</string>
     <string name="support_button" translation_description="Map-screen menu item that opens the screen listing ways to support Sky Map">후원</string>
-    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Sky Map 후원하기</string>
-    <string name="support_intro" translation_description="Opening paragraph of the Support screen. Sky Map is a free, open-source app.">Sky Map은 무료 오픈 소스이며 앞으로도 그럴 것입니다. 앱이 마음에 드신다면 몇 가지 방법으로 도움을 주실 수 있습니다.</string>
-    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">GitHub에서 Sky Map에 별표 누르기</string>
+    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Marsad 후원하기</string>
+    <string name="support_intro" translation_description="Opening paragraph of the Support screen. Sky Map is a free, open-source app.">Marsad은 무료 오픈 소스이며 앞으로도 그럴 것입니다. 앱이 마음에 드신다면 몇 가지 방법으로 도움을 주실 수 있습니다.</string>
+    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">GitHub에서 Marsad에 별표 누르기</string>
     <string name="support_star_desc" translation_description="Support screen row description: starring helps other people find the app">다른 사람들이 앱을 찾는 데 도움이 됩니다.</string>
     <string name="support_issues_title" translation_description="Support screen row: report a problem or suggest an idea on GitHub">문제 신고 또는 아이디어 제안하기</string>
     <string name="support_issues_desc" translation_description="Support screen row description: opens the issue tracker on GitHub">GitHub에서 이슈를 열어주세요.</string>
-    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Sky Map 평가하기</string>
+    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Marsad 평가하기</string>
     <string name="support_rate_desc" translation_description="Support screen row description: a store review helps other stargazers find the app">스토어에 남겨주신 리뷰는 다른 별지기들이 앱을 찾는 데 도움이 됩니다.</string>
     <string name="support_share_title" translation_description="Support screen row: share the app with a friend">친구에게 알리기</string>
-    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">밤하늘을 사랑하는 사람과 Sky Map을 공유하세요.</string>
-    <string name="support_bmac_title" translation_description="Support screen row: make a small voluntary donation on the Buy Me a Coffee website">커피 한 잔 사주기</string>
-    <string name="support_bmac_desc" translation_description="Support screen row description: donations are optional">개발 비용에 보태는 작고 자발적인 후원입니다.</string>
+    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">밤하늘을 사랑하는 사람과 Marsad을 공유하세요.</string>
     <string name="support_tip_title" translation_description="iOS Support screen row title: leave a one-time voluntary tip for the developer, paid through the App Store">개발자 후원하기</string>
-    <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">개발 비용을 지원하는 일회성 자발적 후원입니다. Sky Map은 후원 여부와 관계없이 계속 무료로 제공됩니다.</string>
+    <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">개발 비용을 지원하는 일회성 자발적 후원입니다. Marsad은 후원 여부와 관계없이 계속 무료로 제공됩니다.</string>
     <string name="tip_mercury" translation_description="Name of the smallest tip amount, a planet name used as a button label next to the price. Mercury, the smallest planet">수성</string>
     <string name="tip_mars" translation_description="Name of the middle tip amount, a planet name used as a button label next to the price. Mars">화성</string>
     <string name="tip_jupiter" translation_description="Name of the largest tip amount, a planet name used as a button label next to the price. Jupiter, the biggest planet">목성</string>
@@ -160,8 +158,8 @@
     <string name="support_tip_pending" translation_description="Shown when a tip purchase is waiting for approval, for example from a family organizer">후원 승인을 대기 중입니다. 감사합니다!</string>
     <string name="support_tip_failed" translation_description="Shown when a tip purchase did not go through">구매가 완료되지 않았습니다. 나중에 다시 시도해 주세요.</string>
     <string name="support_privacy_title" translation_description="Support screen row title: opens the privacy policy web page">개인정보 처리방침</string>
-    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Sky Map이 수집하는 데이터와 거부 방법에 대해 알아보세요.</string>
-    <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">Sky Map을 사용해 보셨나요? 휴대폰을 위한 무료 오픈소스 천체 투영관 앱입니다: %1$s</string>
+    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Marsad이 수집하는 데이터와 거부 방법에 대해 알아보세요.</string>
+    <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">Marsad을 사용해 보셨나요? 휴대폰을 위한 무료 오픈소스 천체 투영관 앱입니다: %1$s</string>
     <string name="support_thanks_html" translation_description="HTML section at the bottom of the Support screen thanking donors and open-source contributors. %1$s is a list of donor names and %2$s a list of contributor names. Please do not change the &lt; and &gt; markup or the placeholders."><![CDATA[<h2>감사합니다</h2> <h3>후원자 분들</h3> <p>%1$s</p> <h3>오픈소스 기여자 분들</h3> <p>%2$s</p> <p>최신 기여자 목록은 <a href="https://github.com/sky-map-team/stardroid/graphs/contributors">GitHub</a>에서 확인하세요.</p>]]></string>
     <string name="layer_param_disc_size">원반 크기</string>
     <string name="layer_param_disc_size_true">실제 크기</string>
@@ -280,7 +278,7 @@
     <string name="location_map_content_description" translation_description="Accessibility description of the static map image showing the current location of the user">현재 위치 지도</string>
     <string name="location_permission_dialog_title" translation_description="Title of the dialog that requests location permission from the user. The permission is optional - the app works fully without it - and the title must not imply otherwise">위치 (선택 사항)</string>
     <string name="location_permission_dialog_message" translation_description="Body text of the dialog requesting location permission, explaining why the app uses it, that it is optional, and what happens without it">
-    Sky Map은 정확한 밤하늘을 표시하기 위해 대략적인 위치를 사용합니다. 이 권한은 선택 사항입니다. 거부하고 위치를 수동으로 입력하거나 나중에 결정할 수 있습니다. 나중에 결정하는 경우, 위치가 설정될 때까지 지도가 정확하지 않을 것입니다.
+    Marsad은 정확한 밤하늘을 표시하기 위해 대략적인 위치를 사용합니다. 이 권한은 선택 사항입니다. 거부하고 위치를 수동으로 입력하거나 나중에 결정할 수 있습니다. 나중에 결정하는 경우, 위치가 설정될 때까지 지도가 정확하지 않을 것입니다.
     </string>
     <string name="location_permission_grant" translation_description="Button in the location permission dialog to grant location access">권한 부여</string>
     <string name="location_permission_enter_manually" translation_description="Button in the location permission dialog to enter location by hand instead of granting permission">수동으로 입력</string>
@@ -347,7 +345,7 @@
     <string name="warm_welcome_card_distance" translation_description="Distance to the Crab Nebula on the sample info card on the second Warm Welcome slide">6,500광년</string>
     <string name="warm_welcome_card_size" translation_description="Size of the Crab Nebula on the sample info card on the second Warm Welcome slide">11광년 너비</string>
     <string name="warm_welcome_slide3_title" translation_description="Title for the third slide of the Warm Welcome onboarding">센서 및 보정</string>
-    <string name="warm_welcome_slide3_desc" translation_description="Description for the third slide of the Warm Welcome onboarding">Sky Map은 휴대전화 센서를 사용하여 별과 정렬합니다.</string>
+    <string name="warm_welcome_slide3_desc" translation_description="Description for the third slide of the Warm Welcome onboarding">Marsad은 휴대전화 센서를 사용하여 별과 정렬합니다.</string>
     <string name="warm_welcome_slide3_no_sensors" translation_description="Fallback message on the third Warm Welcome slide when sensors are missing. Please do not change the &lt; and &gt; markup"><![CDATA[기기에 자동 추적에 필요한 센서가 없는 것 같습니다. 걱정하지 마세요. <b>수동 모드</b>에서 여전히 전체 우주를 탐험할 수 있습니다!]]></string>
     <string name="warm_welcome_slide3_compass_calib" translation_description="Compass calibration advice on the third Warm Welcome slide. Please do not change the &lt; and &gt; markup"><![CDATA[정확도를 유지하려면, 가끔 휴대폰을 빠르게 <b>8자</b> 모양으로 흔들어 주세요.]]></string>
     <string name="warm_welcome_skip" translation_description="Button to skip the Warm Welcome onboarding">건너뛰기</string>
@@ -362,7 +360,7 @@
     <string name="settings_section_sensors" translation_description="Preferences category heading for sensor settings">센서</string>
     <string name="settings_section_other" translation_description="Preferences category heading for miscellaneous settings such as the usage statistics opt-out">기타</string>
     <string name="enable_analytics" translation_description="Preference label to opt in to sending anonymous usage statistics">사용 통계 보내기</string>
-    <string name="enable_analytics_desc" translation_description="Description/summary for the usage statistics preference">Google Analytics에 익명 데이터를 보내 Sky Map을 개선하는 데 도움을 주세요</string>
+    <string name="enable_analytics_desc" translation_description="Description/summary for the usage statistics preference">Google Analytics에 익명 데이터를 보내 Marsad을 개선하는 데 도움을 주세요</string>
     <string name="settings_diagnostics_summary" translation_description="Summary for the settings row that opens the diagnostics screen, which shows technical sensor, location and performance readouts useful when reporting a problem">센서, 위치 및 성능 세부 정보</string>
     <string name="settings_section_advanced" translation_description="Preferences category heading for advanced or experimental settings that most people will not need to change">고급 설정</string>
     <string name="settings_renderer" translation_description="Preference title for choosing which graphics engine draws the sky map">그래픽 엔진 (베타)</string>
@@ -422,30 +420,30 @@
     <string name="settings_view_direction_telescope" translation_description="View direction option that shows the sky as pointed at by the long edge of the phone">포인터 모드</string>
     <string name="diagnostics_button" translation_description="Map-screen button that opens the diagnostics screen">진단</string>
     <string name="settings_section_notifications" translation_description="Settings section header for notification preferences">알림</string>
-    <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">Sky Map은 희귀한 천문 현상에 대해서만 알림을 보내며, 하루에 최대 한 번입니다. 모든 알림은 사용자가 켜기 전까지 꺼져 있습니다.</string>
+    <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">Marsad은 희귀한 천문 현상에 대해서만 알림을 보내며, 하루에 최대 한 번입니다. 모든 알림은 사용자가 켜기 전까지 꺼져 있습니다.</string>
     <string name="settings_shower_alerts" translation_description="Preference title: notify on the evening a meteor shower reaches its annual peak">유성우 극대기</string>
     <string name="settings_shower_alerts_summary" translation_description="Explanation of the meteor-shower notification preference">매년 약 12회, 극대기 저녁에 알림</string>
     <string name="settings_eclipse_alerts" translation_description="Preference title: notify shortly before a lunar eclipse begins">월식</string>
     <string name="settings_eclipse_alerts_summary" translation_description="Explanation of the lunar-eclipse notification preference">월식 시작 직전 단일 알림</string>
     <string name="settings_pass_alerts" translation_description="Preference title: notify shortly before a satellite passes overhead">인공위성 패스</string>
     <string name="settings_pass_alerts_summary" translation_description="Explanation of the satellite-pass notification preference">오늘 밤 가장 잘 보이는 패스 직전 단일 알림</string>
-    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Sky Map 팀의 메시지</string>
+    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Marsad 팀의 메시지</string>
     <string name="settings_announcements_summary" translation_description="Explanation of the announcements preference">강력한 오로라나 밝은 행성과 같은 드문 천체 소식입니다. 알림, Sky Tonight 위젯 또는 앱을 열 때 표시됩니다.</string>
     <string name="settings_tonight_digest" translation_description="Preference title: a single evening notification summarizing what\'s visible tonight">오늘 밤 하늘 요약</string>
     <string name="settings_tonight_digest_summary" translation_description="Explanation of the tonight-digest notification preference">일몰 후 한 번 요약, 조용한 밤에는 건너뜀</string>
-    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Sky Map의 알림이 차단되었습니다</string>
+    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Marsad의 알림이 차단되었습니다</string>
     <string name="settings_notifications_blocked_action" translation_description="Hint under the blocked-notifications warning; tapping opens the system settings page">시스템 설정에서 허용하려면 탭하세요</string>
     <string name="diagnostics_title" translation_description="Title bar text for the diagnostics screen">진단</string>
     <string name="diagnostics_share" translation_description="Accessibility label for the diagnostics screen button that emails these details to the developers">개발자에게 보내기</string>
-    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Sky Map 진단 보고서</string>
-    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Sky Map 진단. 이 줄 위에 문제를 설명해 주세요. ---</string>
+    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Marsad 진단 보고서</string>
+    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Marsad 진단. 이 줄 위에 문제를 설명해 주세요. ---</string>
     <string name="diagnostics_section_recent_log" translation_description="Section heading, in the emailed diagnostics report only (not shown on screen), for the app's own recent log lines">최근 로그</string>
     <string name="diagnostics_section_general" translation_description="Section heading in the diagnostics screen for general device information">일반</string>
     <string name="diagnostics_device" translation_description="Row label in the diagnostics screen for the device model name">기기</string>
     <!-- tm:omitted name="diagnostics_phone_format" reason="identical_to_source" -->
     <string name="diagnostics_android_version" translation_description="Row label in the diagnostics screen for the Android OS version">Android 버전</string>
     <string name="diagnostics_ios_version" translation_description="Row label in the diagnostics screen for the iOS version on an iPhone. iOS is Apple\'s operating system name and stays as is">iOS 버전</string>
-    <string name="diagnostics_sky_map_version" translation_description="Row label in the diagnostics screen for the Sky Map app version">Sky Map 버전</string>
+    <string name="diagnostics_sky_map_version" translation_description="Row label in the diagnostics screen for the Sky Map app version">Marsad 버전</string>
     <!-- tm:omitted name="diagnostics_sky_map_version_format" reason="identical_to_source" -->
     <string name="diagnostics_section_graphics" translation_description="Section heading in the diagnostics screen for graphics/GPU information">그래픽</string>
     <string name="diagnostics_gl_renderer" translation_description="Row label in the diagnostics screen for the name of the graphics processor (GPU) drawing the sky">렌더러</string>
@@ -514,7 +512,6 @@
     <!-- tm:omitted name="support_email" reason="identical_to_source" -->
     <string name="gallery_title" translation_description="Title of the screen showing a gallery of photographs of celestial objects. Not the user\'s own photos - these are catalog images from sources such as NASA and ESA.">하늘 갤러리</string>
     <string name="gallery_back" translation_description="Content description for the back arrow leaving the gallery screen">뒤로</string>
-    <string name="app_name">별지도</string>
     <!-- tm:omitted name="splash_version" reason="identical_to_source" -->
     <string name="splash_dismiss" translation_description="Accessibility label for the action that dismisses the launch splash when it is tapped">닫기</string>
     <string name="snackbar_action_open" translation_description="Snackbar action button that opens the screen the snackbar refers to, e.g. the compass calibration screen">열기</string>
@@ -528,11 +525,11 @@
     <string name="calibration_accuracy_high" translation_description="Sensor calibration level shown in the calibration screen">보정: 좋음</string>
     <string name="calibration_accuracy_no_contact" translation_description="Sensor calibration level shown when the sensor has no contact - unlikely to appear in Sky Map but included for completeness">보정: 연결 없음</string>
     <string name="calibration_do_not_show_again" translation_description="Checkbox label in the compass calibration screen to suppress future automatic appearances">다시 표시 안 함</string>
-    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[휴대폰의 나침반 센서가 보정 상태가 좋지 않다고 보고하고 있습니다. 숫자 8자 모양으로 움직이는 동작(<a href="%s">시연 보기</a>)은 휴대폰 하드웨어의 나침반 센서를 재설정하도록 유도합니다. Sky Map은 이 과정에 대해 제어할 수 없습니다.<br/><br/><blockquote><b>보정되었다고 정확하다는 의미는 아닙니다.</b> 숫자 8자 제스처는 센서를 재설정하는 데 도움이 되지만, 주변 금속 물체, 자동차 대시보드 또는 휴대폰 케이스로 인한 간섭을 제거할 수는 없습니다. 보정 후에도 지도가 여전히 정확하지 않다면, Sky Map이 아닌 이러한 외부 요인이 가장 큰 원인일 가능성이 높습니다.</blockquote>금속이 없는 개방된 공간으로 이동하여 다시 시도해 보세요.]]></string>
-    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[휴대전화에서 나침반 보정 상태를 위와 같이 보고하고 있습니다.<br/><br/>필요한 경우, 8자 모양으로 움직여 (<a href="%s">시연 영상 보기</a>) 휴대전화 하드웨어에서 나침반 센서를 다시 보정하도록 유도하세요.<br/><br/><blockquote><b>중요:</b> 보정은 센서가 내부적으로 자체 재설정하는 데 도움이 됩니다. 그렇다고 나침반이 반드시 정확하다는 의미는 아닙니다! 국부적인 자기 간섭(금속 물체, 자동차 대시보드, 휴대전화 케이스)으로 인해 휴대전화의 나침반이 Sky Map에 부정확한 판독값을 보낼 수 있습니다.</blockquote><b>지도가 위치를 올바르게 표시하지 않는다면 문제는 Sky Map이 아니라 휴대전화일 가능성이 높습니다!</b>]]></string>
+    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[휴대폰의 나침반 센서가 보정 상태가 좋지 않다고 보고하고 있습니다. 숫자 8자 모양으로 움직이는 동작(<a href="%s">시연 보기</a>)은 휴대폰 하드웨어의 나침반 센서를 재설정하도록 유도합니다. Marsad은 이 과정에 대해 제어할 수 없습니다.<br/><br/><blockquote><b>보정되었다고 정확하다는 의미는 아닙니다.</b> 숫자 8자 제스처는 센서를 재설정하는 데 도움이 되지만, 주변 금속 물체, 자동차 대시보드 또는 휴대폰 케이스로 인한 간섭을 제거할 수는 없습니다. 보정 후에도 지도가 여전히 정확하지 않다면, Marsad이 아닌 이러한 외부 요인이 가장 큰 원인일 가능성이 높습니다.</blockquote>금속이 없는 개방된 공간으로 이동하여 다시 시도해 보세요.]]></string>
+    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[휴대전화에서 나침반 보정 상태를 위와 같이 보고하고 있습니다.<br/><br/>필요한 경우, 8자 모양으로 움직여 (<a href="%s">시연 영상 보기</a>) 휴대전화 하드웨어에서 나침반 센서를 다시 보정하도록 유도하세요.<br/><br/><blockquote><b>중요:</b> 보정은 센서가 내부적으로 자체 재설정하는 데 도움이 됩니다. 그렇다고 나침반이 반드시 정확하다는 의미는 아닙니다! 국부적인 자기 간섭(금속 물체, 자동차 대시보드, 휴대전화 케이스)으로 인해 휴대전화의 나침반이 Marsad에 부정확한 판독값을 보낼 수 있습니다.</blockquote><b>지도가 위치를 올바르게 표시하지 않는다면 문제는 Marsad이 아니라 휴대전화일 가능성이 높습니다!</b>]]></string>
     <string name="calibration_low_accuracy_toast" translation_description="Brief toast shown when compass accuracy is low and the user has disabled the calibration screen">휴대전화 나침반의 정확도가 낮습니다</string>
     <string name="calibration_complete_toast" translation_description="Toast shown when the compass reaches high accuracy and the auto-opened calibration screen closes itself">센서 정확도가 높습니다</string>
-    <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">이 기기에는 나침반이나 모션 센서가 없으므로 Sky Map이 가리키는 방향을 따라갈 수 없습니다. 대신 지도를 직접 드래그하세요.</string>
+    <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">이 기기에는 나침반이나 모션 센서가 없으므로 Marsad이 가리키는 방향을 따라갈 수 없습니다. 대신 지도를 직접 드래그하세요.</string>
     <string name="no_sensor_warning_dismiss" translation_description="Button that dismisses the missing-sensors warning dialog.">확인</string>
     <string name="hud_alignment_reset_message" translation_description="Snackbar confirming the sensor-alignment correction was cleared; shown with an Undo action.">정렬 보정 초기화됨</string>
     <string name="ar_auto_mode_snackbar" translation_description="Snackbar shown when turning on through-camera mode switched the map from manual dragging back to automatic sensor pointing.">카메라 보기에서 자동 모드 켜짐</string>
@@ -612,7 +609,7 @@
     <string name="tonight_trailing_pass_peak" translation_description="Small trailing note on a satellite pass row. %1$d is the peak altitude in degrees, %2$.1f is a brightness magnitude.">최고 고도 %1$d°, 등급 %2$.1f</string>
     <string name="tonight_sheet_title" translation_description="Title of the sheet listing what is worth seeing in tonight\'s sky">오늘 밤</string>
     <string name="tonight_button" translation_description="Map-screen menu item that opens the Tonight sheet: what is worth seeing in tonight\'s sky">오늘 밤</string>
-    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">Sky Map 팀에서 전하는 말</string>
+    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">Marsad 팀에서 전하는 말</string>
     <string name="tonight_widget_header" translation_description="Small header label on the tonight widget; %1$s is a short date like \'Wed 30 Jul\'">오늘 밤 · %1$s</string>
     <string name="tonight_widget_sun_times" translation_description="Header line on the tonight widget; %1$s is the sunset time, %2$s the time the sky becomes fully dark">해넘이 %1$s · 어둠 %2$s</string>
     <string name="tonight_widget_sunset_only" translation_description="Header fragment when only the sunset time is known; %1$s is the sunset time">해넘이 %1$s</string>

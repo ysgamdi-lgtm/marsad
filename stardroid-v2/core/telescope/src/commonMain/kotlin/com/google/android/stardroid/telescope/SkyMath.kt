@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 Penterakt LLC.
+ * Copyright (c) 2026 YSGAMDI@ (Marsad).
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -85,8 +85,25 @@ data class AltAz(val azDeg: Double, val altDeg: Double) {
     }
 }
 
-/** Equatorial direction in degrees. */
-data class Equatorial(val raDeg: Double, val decDeg: Double) {
+/**
+ * Something the telescope can follow. Stars keep their J2000 place; the Moon and planets drift
+ * against them (the Moon by its own width every hour), so tracking asks again at every step.
+ */
+interface SkyTarget {
+    /** J2000 position at [epochMs] as seen from [site]. */
+    fun positionAt(
+        epochMs: Long,
+        site: Site,
+    ): Equatorial
+}
+
+/** Equatorial direction in degrees; as a target, one fixed among the stars. */
+data class Equatorial(val raDeg: Double, val decDeg: Double) : SkyTarget {
+    override fun positionAt(
+        epochMs: Long,
+        site: Site,
+    ) = this
+
     fun toVector(): Vec3 {
         val ra = raDeg.toRad()
         val dec = decDeg.toRad()

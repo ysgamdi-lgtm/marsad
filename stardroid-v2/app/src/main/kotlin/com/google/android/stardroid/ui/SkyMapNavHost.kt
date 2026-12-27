@@ -45,7 +45,9 @@ import com.google.android.stardroid.startup.Experiment
 import com.google.android.stardroid.startup.ExperimentConfig
 import com.google.android.stardroid.telescope.Connection
 import com.google.android.stardroid.telescope.TelescopeController
+import com.google.android.stardroid.telescope.TelescopePanel
 import com.google.android.stardroid.telescope.TelescopeScreen
+import com.google.android.stardroid.telescope.batteryForMenu
 import com.google.android.stardroid.ui.calibration.CompassCalibrationScreen
 import com.google.android.stardroid.ui.calibration.CompassCalibrationViewModel
 import com.google.android.stardroid.ui.common.WidgetsSheet
@@ -153,25 +155,27 @@ fun SkyMapNavHost(
 ) {
     val nightMode by mapViewModel.nightMode.collectAsStateWithLifecycle()
     // The shared screens reach the telescope through this: the menu row always, and the info
-    // card's GoTo only while an aligned telescope is connected.
+    // card's GoTo only while a telescope is connected.
     val telescope by telescopeController.state.collectAsStateWithLifecycle()
-    val telescopeReady = telescope.connection == Connection.CONNECTED && telescope.aligned
+    val telescopeReady = telescope.connection == Connection.CONNECTED
+    val battery = telescope.batteryForMenu()
     val telescopeHooks =
-        remember(telescopeReady) {
+        remember(telescopeReady, battery) {
             TelescopeHooks(
                 openTelescope = {
                     navController.navigate(Routes.TELESCOPE) { launchSingleTop = true }
                 },
                 goTo =
                     if (telescopeReady) {
-                        { name, ra, dec ->
-                            telescopeController.goTo(name, ra, dec)
-                            // Show progress, refusals (below the horizon…) and the Stop button.
-                            navController.navigate(Routes.TELESCOPE) { launchSingleTop = true }
+                        { id, name, ra, dec ->
+                            telescopeController.goTo(id, name, ra, dec)
+                            // The map's telescope panel has the progress, the arrows and Stop.
+                            navController.popBackStack(Routes.MAP, inclusive = false)
                         }
                     } else {
                         null
                     },
+                battery = battery,
             )
         }
     CompositionLocalProvider(LocalTelescopeHooks provides telescopeHooks) {
@@ -214,6 +218,11 @@ fun SkyMapNavHost(
                     hasCameraPermission = hasCameraPermission,
                     onRequestCameraPermission = onRequestCameraPermission,
                     experimentConfig = experimentConfig,
+                )
+                TelescopePanel(
+                    telescopeController,
+                    snackbarHostState,
+                    onOpenTelescope = telescopeHooks.openTelescope,
                 )
             }
 

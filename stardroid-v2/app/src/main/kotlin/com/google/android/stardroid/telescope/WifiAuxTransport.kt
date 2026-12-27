@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 Penterakt LLC.
+ * Copyright (c) 2026 YSGAMDI@ (Marsad).
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -9,9 +9,7 @@
 
 package com.google.android.stardroid.telescope
 
-import android.content.Context
-import android.net.ConnectivityManager
-import android.net.NetworkCapabilities
+import android.net.Network
 import java.io.IOException
 import java.net.InetSocketAddress
 import java.net.Socket
@@ -56,31 +54,22 @@ class WifiAuxTransport private constructor(private val socket: Socket) : AuxTran
         const val DEFAULT_PORT = 2000
         private const val CONNECT_TIMEOUT_MS = 6000
 
+        /** Connects over [network]; `null` falls back to whatever route the phone has. */
         fun open(
-            context: Context,
+            network: Network?,
             host: String,
             port: Int,
         ): WifiAuxTransport {
-            val socket = wifiSocket(context) ?: Socket()
+            val socket = network?.socketFactory?.createSocket() ?: Socket()
             try {
                 socket.tcpNoDelay = true
+                socket.keepAlive = true
                 socket.connect(InetSocketAddress(host, port), CONNECT_TIMEOUT_MS)
+                return WifiAuxTransport(socket)
             } catch (e: IOException) {
                 runCatching { socket.close() }
                 throw e
             }
-            return WifiAuxTransport(socket)
-        }
-
-        @Suppress("DEPRECATION")
-        private fun wifiSocket(context: Context): Socket? {
-            val cm = context.getSystemService(ConnectivityManager::class.java) ?: return null
-            val wifi =
-                cm.allNetworks.firstOrNull { network ->
-                    val caps = cm.getNetworkCapabilities(network)
-                    caps?.hasTransport(NetworkCapabilities.TRANSPORT_WIFI) == true
-                } ?: return null
-            return runCatching { wifi.socketFactory.createSocket() }.getOrNull()
         }
     }
 }

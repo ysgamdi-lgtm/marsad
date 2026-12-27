@@ -25,8 +25,8 @@ android {
     defaultConfig {
         // Its own id, so it installs beside Sky Map rather than replacing it.
         applicationId = "app.marsad.sky"
-        versionCode = 1803
-        versionName = "2.4.0:BepiColombo:Beta"
+        versionCode = 1806
+        versionName = "2.5.1:Marsad"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         // D105: CI passes -PskipGlBenchmarks=true, which the D19 perf gate reads to skip
         // itself. Set through the DSL rather than

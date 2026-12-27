@@ -22,15 +22,14 @@
 
     <!-- Through-camera (AR) mode (camera-ar-mode.md, D64). -->
     <string name="share_chooser_title" translation_description="Title of the system share sheet when sharing a captured sky image.">Compartir este ceo</string>
-    <string name="share_invitation" translation_description="Short invitation stamped on the footer of shared sky images, above the store link.">Mira o que estás vendo — consegue Sky Map de balde</string>
-    <string name="share_text" translation_description="Text accompanying a shared sky image in apps that accept both an image and text. %1$s is the app-store link.">Mira o que estás vendo — consegue Sky Map de balde: %1$s</string>
+    <string name="share_invitation" translation_description="Short invitation stamped on the footer of shared sky images, above the store link.">Mira o que estás vendo — consegue Marsad de balde</string>
+    <string name="share_text" translation_description="Text accompanying a shared sky image in apps that accept both an image and text. %1$s is the app-store link.">Mira o que estás vendo — consegue Marsad de balde: %1$s</string>
     <!--
       Untranslatable: the link in the share text and stamped on shared images. The same for every
       flavor, because it addresses the *recipient*, whose platform and store we do not know — a
       store URL would dead-end anyone who is not on the sender's (D110). The landing page sorts
       them out; upstream it must stay a 302 so links already shared remain retargetable.
     -->
-    <string name="share_store_link" translatable="false">https://getskymap.app</string>
     <string name="share_layout_overlay" translation_description="Caption of the share-layout choice that draws the star map over the camera photo, as seen on screen.">Superposición</string>
     <string name="share_layout_side_by_side" translation_description="Caption of the share-layout choice that puts the camera photo and the star map next to each other.">Lado a lado</string>
     <string name="share_failed_message" translation_description="Snackbar shown when capturing the sky image for sharing failed.">Non se puido capturar o ceo — téntao de novo</string>
@@ -71,7 +70,7 @@
     <string name="moon_widget_promo_subtitle" translation_description="Subtitle of the row offering the moon-phase widget, summarizing what the widget shows">Fase, iluminación e horas de saída, actualizadas diariamente</string>
     <string name="moon_widget_promo_add" translation_description="Button that adds the moon-phase widget to the home screen via the system dialog">Engadir trebello</string>
     <string name="moon_widget_pin_unsupported_title" translation_description="Title of the fallback dialog when the launcher cannot add widgets directly">Engade o trebello dende a túa pantalla de inicio</string>
-    <string name="moon_widget_pin_unsupported_body" translation_description="Body of the fallback dialog explaining how to add the widget manually">O teu lanzador non admite engadir trebellos dende unha aplicación. Mantén premida a pantalla de inicio, escolle trebellos e logo busca Sky Map.</string>
+    <string name="moon_widget_pin_unsupported_body" translation_description="Body of the fallback dialog explaining how to add the widget manually">O teu lanzador non admite engadir trebellos dende unha aplicación. Mantén premida a pantalla de inicio, escolle trebellos e logo busca Marsad.</string>
     <string name="moon_widget_pin_unsupported_ok" translation_description="Confirmation button of the manual widget-adding instructions dialog">Entendido</string>
     <string name="moon_widget_preview_illumination" translation_description="Representative illumination line shown in the widget picker\'s preview of the moon-phase widget">83% iluminada</string>
 

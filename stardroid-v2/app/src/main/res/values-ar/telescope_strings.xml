@@ -4,7 +4,7 @@
     <string name="telescope_back">رجوع</string>
 
     <string name="telescope_connection">الاتصال</string>
-    <string name="telescope_connect_hint">من إعدادات الواي فاي في جوالك، اتصل بشبكة التلسكوب نفسه (اسمها يبدأ بـ CELESTRON)، ثم اضغط «اتصال». لازم يكون التلسكوب مشغّل.</string>
+    <string name="telescope_connect_hint">من إعدادات الواي فاي في جوالك، اتصل بشبكة التلسكوب نفسه (اسمها يبدأ بـ CELESTRON)، ثم اضغط «اتصال». لو نبّهك الجوال إن الشبكة بدون إنترنت، اختر البقاء متصلًا، وإلا بيفصلك عنها.</string>
     <string name="telescope_host">العنوان</string>
     <string name="telescope_port">المنفذ</string>
     <string name="telescope_connect">اتصال</string>
@@ -61,7 +61,7 @@
     <string name="telescope_msg_connection_lost">انقطع الاتصال بالتلسكوب.</string>
     <string name="telescope_msg_below_horizon">هذا الجرم تحت الأفق الآن.</string>
     <string name="telescope_msg_near_zenith">هذا الجرم فوق الرأس تقريبًا، والحامل السَّمتي ما يقدر يتتبّعه هناك.</string>
-    <string name="telescope_msg_not_aligned">سوِّ المحاذاة على نجمين أولًا.</string>
+    <string name="telescope_msg_not_aligned">اختر هدفًا من «الأهداف» أولًا، ووسّطه بالأسهم.</string>
     <string name="telescope_msg_stars_too_close">النجمان قريبان من بعض. اختر نجمًا في جهة ثانية من السماء.</string>
     <string name="telescope_msg_slew_failed">التلسكوب ما ردّ في الوقت المحدد.</string>
     <string name="telescope_msg_star_added">تمت إضافة النجم. أضف الحين نجمًا ثانيًا في جهة ثانية من السماء.</string>
@@ -78,4 +78,28 @@
     <string name="telescope_dir_sw">الجنوب الغربي</string>
     <string name="telescope_dir_w">الغرب</string>
     <string name="telescope_dir_nw">الشمال الغربي</string>
+
+    <string name="telescope_reconnecting">انقطع الواي فاي لحظة، جارٍ إعادة الاتصال تلقائيًا…</string>
+    <string name="telescope_wifi_settings">فتح إعدادات الواي فاي</string>
+    <string name="telescope_location_finding">جارٍ تحديد موقعك تلقائيًا…</string>
+    <string name="telescope_panel_hide">تصغير لوحة التحكم</string>
+    <string name="telescope_panel_show">إظهار لوحة التحكم</string>
+    <string name="telescope_targets">الأهداف</string>
+    <string name="telescope_targets_title">الأهداف الظاهرة الآن</string>
+    <string name="telescope_go">اذهب إلى</string>
+    <string name="telescope_kind_solar_system">القمر والكواكب</string>
+    <string name="telescope_kind_stars">النجوم اللامعة</string>
+    <string name="telescope_kind_deep_sky">السدم والمجرات والعناقيد</string>
+    <string name="telescope_track">تتبّع</string>
+    <string name="telescope_track_stop">أوقف التتبّع</string>
+    <string name="telescope_speed_fine">دقيق</string>
+    <string name="telescope_speed_medium">متوسط</string>
+    <string name="telescope_speed_fast">سريع</string>
+    <string name="telescope_status_centre">وسّط %1$s بالأسهم، ثم اضغط «تتبّع»</string>
+    <string name="telescope_msg_reconnected">رجع الاتصال بالتلسكوب.</string>
+    <string name="telescope_msg_power_lost">التلسكوب انطفأ واشتغل من جديد، فلازم تعيد المحاذاة.</string>
+    <string name="telescope_msg_centre_then_track">التلسكوب ما يعرف اتجاهه بعد. وسّط الهدف بالأسهم هذه المرة، ثم اضغط «تتبّع».</string>
+    <string name="telescope_msg_sun_refused">للسلامة، التطبيق ما يوجّه التلسكوب إلى الشمس: النظر إليها بدون فلتر يعمي ويتلف الكاميرا.</string>
+    <string name="telescope_msg_tracking_on">بدأ التتبّع المستمر.</string>
+    <string name="telescope_msg_tracking_off">توقف التتبّع.</string>
 </resources>

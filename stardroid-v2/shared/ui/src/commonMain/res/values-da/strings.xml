@@ -167,23 +167,21 @@ Linjelysstyrke: normal, lys eller kraftigste, til skumring, dagslys eller lysfor
     <string name="whats_new_button" translation_description="Map-screen menu item that opens the What's New and Credits screen">Nyheder</string>
     <!-- tm:omitted name="widgets_button" reason="identical_to_source" -->
     <string name="support_button" translation_description="Map-screen menu item that opens the screen listing ways to support Sky Map">Støt</string>
-    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Støt Sky Map</string>
+    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Støt Marsad</string>
     <string name="support_intro" translation_description="Opening paragraph of the Support screen. Sky Map is a free, open-source app.">
-    Sky Map er gratis og open source, og det vil det blive ved med at være. Hvis du er glad for den, er her et par måder, du kan hjælpe på.
+    Marsad er gratis og open source, og det vil det blive ved med at være. Hvis du er glad for den, er her et par måder, du kan hjælpe på.
     </string>
-    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">Giv Sky Map en stjerne på GitHub</string>
+    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">Giv Marsad en stjerne på GitHub</string>
     <string name="support_star_desc" translation_description="Support screen row description: starring helps other people find the app">Det hjælper andre med at finde appen.</string>
     <string name="support_issues_title" translation_description="Support screen row: report a problem or suggest an idea on GitHub">Rapporter et problem eller foreslå en idé</string>
     <string name="support_issues_desc" translation_description="Support screen row description: opens the issue tracker on GitHub">Åbn et emne på GitHub.</string>
-    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Giv Sky Map en bedømmelse</string>
+    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Giv Marsad en bedømmelse</string>
     <string name="support_rate_desc" translation_description="Support screen row description: a store review helps other stargazers find the app">En anmeldelse i butikken hjælper andre stjernekiggere med at finde os.</string>
     <string name="support_share_title" translation_description="Support screen row: share the app with a friend">Fortæl det til en ven</string>
-    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">Del Sky Map med en, der elsker nattehimlen.</string>
-    <string name="support_bmac_title" translation_description="Support screen row: make a small voluntary donation on the Buy Me a Coffee website">Giv os en kop kaffe</string>
-    <string name="support_bmac_desc" translation_description="Support screen row description: donations are optional">Et lille, valgfrit bidrag til dækning af udviklingsomkostningerne.</string>
+    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">Del Marsad med en, der elsker nattehimlen.</string>
     <string name="support_tip_title" translation_description="iOS Support screen row title: leave a one-time voluntary tip for the developer, paid through the App Store">Giv et bidrag</string>
     <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">
-    Et valgfrit engangsbeløb som tak for udviklingen. Sky Map forbliver gratis uanset hvad.
+    Et valgfrit engangsbeløb som tak for udviklingen. Marsad forbliver gratis uanset hvad.
     </string>
     <string name="tip_mercury" translation_description="Name of the smallest tip amount, a planet name used as a button label next to the price. Mercury, the smallest planet">Merkur</string>
     <!-- tm:omitted name="tip_mars" reason="identical_to_source" -->
@@ -192,9 +190,9 @@ Linjelysstyrke: normal, lys eller kraftigste, til skumring, dagslys eller lysfor
     <string name="support_tip_pending" translation_description="Shown when a tip purchase is waiting for approval, for example from a family organizer">Dit bidrag venter på godkendelse. Mange tak!</string>
     <string name="support_tip_failed" translation_description="Shown when a tip purchase did not go through">Købet gennemførte sig ikke. Prøv igen senere.</string>
     <string name="support_privacy_title" translation_description="Support screen row title: opens the privacy policy web page">Privatlivspolitik</string>
-    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Hvad Sky Map indsamler, og hvordan du fravælger det.</string>
+    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Hvad Marsad indsamler, og hvordan du fravælger det.</string>
     <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">
-    Har du prøvet Sky Map? Det er et gratis open source-planetarium til din telefon: %1$s
+    Har du prøvet Marsad? Det er et gratis open source-planetarium til din telefon: %1$s
     </string>
     <string name="support_thanks_html" translation_description="HTML section at the bottom of the Support screen thanking donors and open-source contributors. %1$s is a list of donor names and %2$s a list of contributor names. Please do not change the &lt; and &gt; markup or the placeholders."><![CDATA[<h2>Tak</h2> <h3>Støttere</h3> <p>%1$s</p> <h3>Open source-bidragydere</h3> <p>%2$s</p> <p>Se de seneste bidragydere på <a href="https://github.com/sky-map-team/stardroid/graphs/contributors">GitHub</a>.</p>]]></string>
     <string name="layer_param_disc_size">Skivestørrelse</string>
@@ -322,7 +320,7 @@ Linjelysstyrke: normal, lys eller kraftigste, til skumring, dagslys eller lysfor
     <string name="location_map_content_description" translation_description="Accessibility description of the static map image showing the current location of the user">Kort over din nuværende placering</string>
     <string name="location_permission_dialog_title" translation_description="Title of the dialog that requests location permission from the user. The permission is optional - the app works fully without it - and the title must not imply otherwise">Placering (Valgfri)</string>
     <string name="location_permission_dialog_message" translation_description="Body text of the dialog requesting location permission, explaining why the app uses it, that it is optional, and what happens without it">
-    Sky Map bruger din omtrentlige placering til at vise den korrekte nattehimmel. Denne tilladelse er valgfri — du kan afvise den og i stedet indtaste din placering manuelt, eller beslutte dig senere. Hvis du beslutter dig senere, vil kortet ikke være nøjagtigt, før din placering er indstillet.
+    Marsad bruger din omtrentlige placering til at vise den korrekte nattehimmel. Denne tilladelse er valgfri — du kan afvise den og i stedet indtaste din placering manuelt, eller beslutte dig senere. Hvis du beslutter dig senere, vil kortet ikke være nøjagtigt, før din placering er indstillet.
     </string>
     <string name="location_permission_grant">Giv tilladelse</string>
     <string name="location_permission_enter_manually">Angiv manuelt</string>
@@ -399,7 +397,7 @@ Linjelysstyrke: normal, lys eller kraftigste, til skumring, dagslys eller lysfor
     <string name="warm_welcome_card_distance" translation_description="Distance to the Crab Nebula on the sample info card on the second Warm Welcome slide">6.500 lysår</string>
     <string name="warm_welcome_card_size" translation_description="Size of the Crab Nebula on the sample info card on the second Warm Welcome slide">11 lysår i diameter</string>
     <string name="warm_welcome_slide3_title">Sensorer og kalibrering</string>
-    <string name="warm_welcome_slide3_desc">Sky Map bruger din telefons sensorer til at justere efter stjernerne.</string>
+    <string name="warm_welcome_slide3_desc">Marsad bruger din telefons sensorer til at justere efter stjernerne.</string>
     <string name="warm_welcome_slide3_no_sensors" translation_description="Fallback message on the third Warm Welcome slide when sensors are missing. Please do not change the &lt; and &gt; markup"><![CDATA[Din enhed ser ud til at mangle de nødvendige sensorer til automatisk sporing. Bare rolig – du kan stadig udforske hele kosmos i <b>Manuel tilstand</b>!]]></string>
     <string name="warm_welcome_slide3_compass_calib" translation_description="Compass calibration advice on the third Warm Welcome slide. Please do not change the &lt; and &gt; markup"><![CDATA[For at holde tingene nøjagtige, ryst din telefon i et <b>otte-tal</b> en gang imellem.]]></string>
     <string name="warm_welcome_skip">Spring over</string>
@@ -414,7 +412,7 @@ Linjelysstyrke: normal, lys eller kraftigste, til skumring, dagslys eller lysfor
     <string name="settings_section_sensors" translation_description="Preferences category heading for sensor settings">Sensorer</string>
     <string name="settings_section_other">Øvrigt</string>
     <string name="enable_analytics">Send brugsstatistik</string>
-    <string name="enable_analytics_desc">Forbedre Sky Map ved at sende anonyme data til Google Analytics</string>
+    <string name="enable_analytics_desc">Forbedre Marsad ved at sende anonyme data til Google Analytics</string>
     <string name="settings_diagnostics_summary" translation_description="Summary for the settings row that opens the diagnostics screen, which shows technical sensor, location and performance readouts useful when reporting a problem">Sensor-, placerings- og ydeevnedetaljer</string>
     <string name="settings_section_advanced" translation_description="Preferences category heading for advanced or experimental settings that most people will not need to change">Avanceret</string>
     <string name="settings_renderer" translation_description="Preference title for choosing which graphics engine draws the sky map">Grafikmotor (beta)</string>
@@ -481,7 +479,7 @@ Linjelysstyrke: normal, lys eller kraftigste, til skumring, dagslys eller lysfor
     <string name="diagnostics_button">Diagnostik</string>
     <string name="settings_section_notifications" translation_description="Settings section header for notification preferences">Notifikationer</string>
     <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">
-    Sky Map giver kun besked om sjældne himmelbegivenheder, højst én gang om dagen. Alt er slået fra, indtil du slår det til.
+    Marsad giver kun besked om sjældne himmelbegivenheder, højst én gang om dagen. Alt er slået fra, indtil du slår det til.
     </string>
     <string name="settings_shower_alerts" translation_description="Preference title: notify on the evening a meteor shower reaches its annual peak">Meteorsværmtoppe</string>
     <string name="settings_shower_alerts_summary" translation_description="Explanation of the meteor-shower notification preference">Omkring et dusin om året, om aftenen for toppen</string>
@@ -489,25 +487,25 @@ Linjelysstyrke: normal, lys eller kraftigste, til skumring, dagslys eller lysfor
     <string name="settings_eclipse_alerts_summary" translation_description="Explanation of the lunar-eclipse notification preference">En enkelt advarsel, før en måneformørkelse begynder</string>
     <string name="settings_pass_alerts" translation_description="Preference title: notify shortly before a satellite passes overhead">Satellitpassager</string>
     <string name="settings_pass_alerts_summary" translation_description="Explanation of the satellite-pass notification preference">En enkelt advarsel før nattens bedst synlige passage</string>
-    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Beskeder fra Sky Map</string>
+    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Beskeder fra Marsad</string>
     <string name="settings_announcements_summary" translation_description="Explanation of the announcements preference">
     Sjældne advarsler som et kraftigt nordlys eller en klar planet. Vises som en notifikation, i Sky Tonight-widgetten eller når du åbner appen.
     </string>
     <string name="settings_tonight_digest" translation_description="Preference title: a single evening notification summarizing what\'s visible tonight">Aftenens himmel-oversigt</string>
     <string name="settings_tonight_digest_summary" translation_description="Explanation of the tonight-digest notification preference">Én oversigt efter solnedgang, springes over på stille aftener</string>
-    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Notifikationer er blokeret for Sky Map</string>
+    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Notifikationer er blokeret for Marsad</string>
     <string name="settings_notifications_blocked_action" translation_description="Hint under the blocked-notifications warning; tapping opens the system settings page">Tryk for at tillade dem i systemindstillingerne</string>
     <string name="diagnostics_title">Diagnostik</string>
     <string name="diagnostics_share" translation_description="Accessibility label for the diagnostics screen button that emails these details to the developers">Send til udviklere</string>
-    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Sky Map diagnostikrapport</string>
-    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Sky Map diagnostik. Beskriv venligst problemet over denne linje. ---</string>
+    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Marsad diagnostikrapport</string>
+    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Marsad diagnostik. Beskriv venligst problemet over denne linje. ---</string>
     <string name="diagnostics_section_recent_log" translation_description="Section heading, in the emailed diagnostics report only (not shown on screen), for the app's own recent log lines">Seneste log</string>
     <string name="diagnostics_section_general">Generelt</string>
     <string name="diagnostics_device">Enhed</string>
     <!-- tm:omitted name="diagnostics_phone_format" reason="identical_to_source" -->
     <string name="diagnostics_android_version">Android-version</string>
     <string name="diagnostics_ios_version" translation_description="Row label in the diagnostics screen for the iOS version on an iPhone. iOS is Apple\'s operating system name and stays as is">iOS-version</string>
-    <string name="diagnostics_sky_map_version">Sky Map-version</string>
+    <string name="diagnostics_sky_map_version">Marsad-version</string>
     <!-- tm:omitted name="diagnostics_sky_map_version_format" reason="identical_to_source" -->
     <string name="diagnostics_section_graphics" translation_description="Section heading in the diagnostics screen for graphics/GPU information">Grafik</string>
     <string name="diagnostics_gl_renderer" translation_description="Row label in the diagnostics screen for the name of the graphics processor (GPU) drawing the sky">Gengiver</string>
@@ -590,12 +588,12 @@ Linjelysstyrke: normal, lys eller kraftigste, til skumring, dagslys eller lysfor
     <string name="calibration_accuracy_high">Kalibrering: God</string>
     <string name="calibration_accuracy_no_contact">Kalibrering: Ingen kontakt</string>
     <string name="calibration_do_not_show_again">Vis ikke igen</string>
-    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Din telefons kompassensor rapporterer dårlig kalibrering. Otte-talsbevægelsen (<a href="%s">se en demonstration</a>) får din telefons hardware til at nulstille kompassensoren – Sky Map har ingen kontrol over denne proces.<br/><br/><blockquote><b>Kalibreret betyder ikke nøjagtigt.</b> Otte-talsbevægelsen hjælper med at nulstille sensoren, men den kan ikke fjerne interferens fra nærliggende metalgenstande, bilinstrumentbrætter eller telefonetuier. Hvis kortet stadig er forkert efter kalibrering, er disse eksterne kilder den mest sandsynlige årsag – ikke Sky Map.</blockquote>Flyt dig til et åbent område væk fra metal og prøv igen.]]></string>
-    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Din telefon rapporterer sin kompas kalibreringsstatus som vist ovenfor.<br/><br/>Hvis nødvendigt, udfør otte-talsbevægelsen (<a href="%s">se en demonstration</a>) for at få din telefons hardware til at genkalibrere dens kompassensor.<br/><br/><blockquote><b>Vigtigt:</b> kalibrering hjælper sensoren med at nulstille sig selv internt. Det betyder ikke, at kompasset nødvendigvis er nøjagtigt! Lokal magnetisk interferens (metalgenstande, bilinstrumentbrætter, telefonetuier) kan stadig få din telefons kompas til at sende unøjagtige aflæsninger til Sky Map.</blockquote><b>Hvis kortet ikke viser positioner korrekt, er problemet sandsynligvis din telefon - ikke Sky Map!</b>]]></string>
+    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Din telefons kompassensor rapporterer dårlig kalibrering. Otte-talsbevægelsen (<a href="%s">se en demonstration</a>) får din telefons hardware til at nulstille kompassensoren – Marsad har ingen kontrol over denne proces.<br/><br/><blockquote><b>Kalibreret betyder ikke nøjagtigt.</b> Otte-talsbevægelsen hjælper med at nulstille sensoren, men den kan ikke fjerne interferens fra nærliggende metalgenstande, bilinstrumentbrætter eller telefonetuier. Hvis kortet stadig er forkert efter kalibrering, er disse eksterne kilder den mest sandsynlige årsag – ikke Marsad.</blockquote>Flyt dig til et åbent område væk fra metal og prøv igen.]]></string>
+    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Din telefon rapporterer sin kompas kalibreringsstatus som vist ovenfor.<br/><br/>Hvis nødvendigt, udfør otte-talsbevægelsen (<a href="%s">se en demonstration</a>) for at få din telefons hardware til at genkalibrere dens kompassensor.<br/><br/><blockquote><b>Vigtigt:</b> kalibrering hjælper sensoren med at nulstille sig selv internt. Det betyder ikke, at kompasset nødvendigvis er nøjagtigt! Lokal magnetisk interferens (metalgenstande, bilinstrumentbrætter, telefonetuier) kan stadig få din telefons kompas til at sende unøjagtige aflæsninger til Marsad.</blockquote><b>Hvis kortet ikke viser positioner korrekt, er problemet sandsynligvis din telefon - ikke Marsad!</b>]]></string>
     <string name="calibration_low_accuracy_toast">Din telefons kompas rapporterer lav nøjagtighed</string>
     <string name="calibration_complete_toast" translation_description="Toast shown when the compass reaches high accuracy and the auto-opened calibration screen closes itself">Sensorer har høj nøjagtighed</string>
     <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">
-    Denne enhed har intet kompas eller bevægelsessensorer, så Sky Map kan ikke følge, hvor du peger den hen. Træk kortet manuelt i stedet.
+    Denne enhed har intet kompas eller bevægelsessensorer, så Marsad kan ikke følge, hvor du peger den hen. Træk kortet manuelt i stedet.
     </string>
     <!-- tm:omitted name="no_sensor_warning_dismiss" reason="identical_to_source" -->
     <string name="hud_alignment_reset_message" translation_description="Snackbar confirming the sensor-alignment correction was cleared; shown with an Undo action.">Justering af retning nulstillet</string>
@@ -680,7 +678,7 @@ Linjelysstyrke: normal, lys eller kraftigste, til skumring, dagslys eller lysfor
     <string name="tonight_trailing_pass_peak" translation_description="Small trailing note on a satellite pass row. %1$d is the peak altitude in degrees, %2$.1f is a brightness magnitude.">Maks %1$d°, mag %2$.1f</string>
     <string name="tonight_sheet_title" translation_description="Title of the sheet listing what is worth seeing in tonight\'s sky">I aften</string>
     <string name="tonight_button" translation_description="Map-screen menu item that opens the Tonight sheet: what is worth seeing in tonight\'s sky">I aften</string>
-    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">Fra Sky Map-holdet</string>
+    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">Fra Marsad-holdet</string>
     <string name="tonight_widget_header" translation_description="Small header label on the tonight widget; %1$s is a short date like \'Wed 30 Jul\'">I aften · %1$s</string>
     <string name="tonight_widget_sun_times" translation_description="Header line on the tonight widget; %1$s is the sunset time, %2$s the time the sky becomes fully dark">sol går ned %1$s · mørkt %2$s</string>
     <string name="tonight_widget_sunset_only" translation_description="Header fragment when only the sunset time is known; %1$s is the sunset time">sol går ned %1$s</string>

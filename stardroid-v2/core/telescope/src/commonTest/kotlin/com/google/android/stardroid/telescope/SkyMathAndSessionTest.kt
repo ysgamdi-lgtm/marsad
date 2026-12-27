@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 Penterakt LLC.
+ * Copyright (c) 2026 YSGAMDI@ (Marsad).
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -170,5 +170,84 @@ class SkyMathAndSessionTest {
         val before = fake.rates.getValue(AuxDevice.ALT)
         // Without the hold, the correction term would drive about -0.125 deg/s (-450"/s).
         assertTrue(abs(before) < 30, "alt rate $before")
+    }
+
+    /** Drifts in right ascension at [degPerSec], as the Moon does against the stars. */
+    private class Drifting(
+        val start: Equatorial,
+        val degPerSec: Double,
+    ) : SkyTarget {
+        override fun positionAt(
+            epochMs: Long,
+            site: Site,
+        ) = Equatorial(start.raDeg + (epochMs - EPOCH_BASE) / 1000.0 * degPerSec, start.decDeg)
+    }
+
+    @Test
+    fun trackingFollowsATargetThatMovesAmongTheStars() {
+        val fake = FakeMount()
+        var now = EPOCH_BASE
+        val s = session(fake) { now }
+        val (star, sky) = AlignmentStars.visible(now, site).first()
+        val moon = Drifting(star.position, 0.5 / 3600)
+        fake.pointAt(sky)
+        s.addAlignmentStar("Moon", moon)
+        s.holdCurrentOffset(moon)
+        // An hour of one-second steps, with the mount obeying the rates it is given.
+        repeat(3600) {
+            s.trackStep(moon)
+            val at = fake.encoderDeg()
+            fake.pointAt(
+                AltAz(
+                    at.azDeg + fake.rates.getValue(AuxDevice.AZM) / 3600,
+                    at.altDeg + fake.rates.getValue(AuxDevice.ALT) / 3600,
+                ),
+            )
+            now += 1000
+        }
+        near(s.offsetFrom(moon)!! * 60, 0.0, 0.5)
+        // Following the stars instead would have left it half a degree behind.
+        assertTrue(s.offsetFrom(star.position)!! > 0.3)
+    }
+
+    @Test
+    fun aNewLinkKeepsTheAlignmentAndTheHandNudge() {
+        val fake = FakeMount()
+        val before = session(fake) { epoch }
+        val (star, sky) = AlignmentStars.visible(epoch, site).first()
+        fake.pointAt(sky)
+        before.addAlignmentStar(star.nameEn, star.position)
+        fake.pointAt(AltAz(sky.azDeg, sky.altDeg + 0.5))
+        before.holdCurrentOffset(star.position)
+        before.closeLink()
+
+        val after = session(fake) { epoch }
+        after.resumeFrom(before)
+        assertTrue(after.model is MountModel.Offset)
+        after.trackStep(star.position)
+        assertTrue(abs(fake.rates.getValue(AuxDevice.ALT)) < 30, "nudge lost")
+    }
+
+    @Test
+    fun aPowerCycleIsToldFromAWiFiDrop() {
+        val pointing = AltAz(120.0, 45.0)
+        assertTrue(TelescopeSession.lostPower(pointing, AltAz(0.0, 0.0)))
+        assertTrue(!TelescopeSession.lostPower(pointing, AltAz(121.0, 44.0)))
+        // Never moved since power-on: nothing to lose, so nothing to report.
+        assertTrue(!TelescopeSession.lostPower(AltAz(0.0, 0.0), AltAz(0.0, 0.0)))
+    }
+
+    @Test
+    fun showpiecesHaveUniqueIdsAndRealPositions() {
+        val all = ShowpieceTargets.stars + ShowpieceTargets.deepSky
+        assertTrue(all.map { it.id }.toSet().size == all.size)
+        for (target in all) {
+            val at = target.sky.positionAt(epoch, site)
+            assertTrue(at.raDeg in 0.0..360.0 && at.decDeg in -90.0..90.0, target.id)
+        }
+    }
+
+    private companion object {
+        const val EPOCH_BASE = 1_798_000_000_000L
     }
 }

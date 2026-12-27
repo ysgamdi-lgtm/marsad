@@ -17,4 +17,4 @@ internal actual val whatsNewContentResource: StringResource = Res.string.whats_n
 
 internal actual val betaHelpTextShown: Boolean = true
 
-internal actual val iosAnnouncementShown: Boolean = true
+internal actual val iosAnnouncementShown: Boolean = false

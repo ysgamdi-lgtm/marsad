@@ -137,20 +137,18 @@
     <string name="whats_new_button" translation_description="Map-screen menu item that opens the What's New and Credits screen">最新消息</string>
     <string name="widgets_button" translation_description="Map-screen menu item that opens the list of home-screen widgets the app offers">小工具</string>
     <string name="support_button" translation_description="Map-screen menu item that opens the screen listing ways to support Sky Map">支持</string>
-    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">支持 Sky Map</string>
-    <string name="support_intro" translation_description="Opening paragraph of the Support screen. Sky Map is a free, open-source app.">Sky Map 是免費且開源的，未來也將持續如此。如果您喜歡它，可以透過以下幾種方式來提供協助。</string>
-    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">在 GitHub 上為 Sky Map 給予星星</string>
+    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">支持 Marsad</string>
+    <string name="support_intro" translation_description="Opening paragraph of the Support screen. Sky Map is a free, open-source app.">Marsad 是免費且開源的，未來也將持續如此。如果您喜歡它，可以透過以下幾種方式來提供協助。</string>
+    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">在 GitHub 上為 Marsad 給予星星</string>
     <string name="support_star_desc" translation_description="Support screen row description: starring helps other people find the app">這有助於其他人找到這個應用程式。</string>
     <string name="support_issues_title" translation_description="Support screen row: report a problem or suggest an idea on GitHub">回報問題或提出建議</string>
     <string name="support_issues_desc" translation_description="Support screen row description: opens the issue tracker on GitHub">在 GitHub 上開立 Issue。</string>
-    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">評分 Sky Map</string>
+    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">評分 Marsad</string>
     <string name="support_rate_desc" translation_description="Support screen row description: a store review helps other stargazers find the app">在商店留下評價有助於其他觀星者找到我們。</string>
     <string name="support_share_title" translation_description="Support screen row: share the app with a friend">告訴朋友</string>
-    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">將 Sky Map 分享給喜愛夜空的人。</string>
-    <string name="support_bmac_title" translation_description="Support screen row: make a small voluntary donation on the Buy Me a Coffee website">請我們喝杯咖啡</string>
-    <string name="support_bmac_desc" translation_description="Support screen row description: donations are optional">一筆小額且自願的小費，用於補貼開發成本。</string>
+    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">將 Marsad 分享給喜愛夜空的人。</string>
     <string name="support_tip_title" translation_description="iOS Support screen row title: leave a one-time voluntary tip for the developer, paid through the App Store">贊助我們</string>
-    <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">一次性且非強制的感謝贊助，用於分擔開發成本。無論是否贊助，Sky Map 始終免費。</string>
+    <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">一次性且非強制的感謝贊助，用於分擔開發成本。無論是否贊助，Marsad 始終免費。</string>
     <string name="tip_mercury" translation_description="Name of the smallest tip amount, a planet name used as a button label next to the price. Mercury, the smallest planet">水星</string>
     <string name="tip_mars" translation_description="Name of the middle tip amount, a planet name used as a button label next to the price. Mars">火星</string>
     <string name="tip_jupiter" translation_description="Name of the largest tip amount, a planet name used as a button label next to the price. Jupiter, the biggest planet">木星</string>
@@ -158,8 +156,8 @@
     <string name="support_tip_pending" translation_description="Shown when a tip purchase is waiting for approval, for example from a family organizer">你的贊助正在等待批准。謝謝你！</string>
     <string name="support_tip_failed" translation_description="Shown when a tip purchase did not go through">購買未成功。請稍後再試。</string>
     <string name="support_privacy_title" translation_description="Support screen row title: opens the privacy policy web page">隱私權政策</string>
-    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Sky Map 收集哪些資料以及如何退出。</string>
-    <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">你用過 Sky Map 嗎？這是專為你的手機打造的免費開源天文館：%1$s</string>
+    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Marsad 收集哪些資料以及如何退出。</string>
+    <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">你用過 Marsad 嗎？這是專為你的手機打造的免費開源天文館：%1$s</string>
     <string name="support_thanks_html" translation_description="HTML section at the bottom of the Support screen thanking donors and open-source contributors. %1$s is a list of donor names and %2$s a list of contributor names. Please do not change the &lt; and &gt; markup or the placeholders."><![CDATA[<h2>謝謝你</h2> <h3>支持者</h3> <p>%1$s</p> <h3>開源貢獻者</h3> <p>%2$s</p> <p>請至 <a href="https://github.com/sky-map-team/stardroid/graphs/contributors">GitHub</a> 查看最新貢獻者。</p>]]></string>
     <string name="layer_param_disc_size">盤面大小</string>
     <string name="layer_param_disc_size_true">真實比例</string>
@@ -278,7 +276,7 @@
     <string name="location_map_content_description" translation_description="Accessibility description of the static map image showing the current location of the user">您目前位置的地圖</string>
     <string name="location_permission_dialog_title" translation_description="Title of the dialog that requests location permission from the user. The permission is optional - the app works fully without it - and the title must not imply otherwise">位置 (選用)</string>
     <string name="location_permission_dialog_message" translation_description="Body text of the dialog requesting location permission, explaining why the app uses it, that it is optional, and what happens without it">
-    Sky Map 使用您的約略位置來顯示正確的夜空。此權限為選用 — 您可以拒絕並手動輸入您的位置，或稍後再決定。如果您稍後再決定，地圖將不會準確，直到您的位置已設定。
+    Marsad 使用您的約略位置來顯示正確的夜空。此權限為選用 — 您可以拒絕並手動輸入您的位置，或稍後再決定。如果您稍後再決定，地圖將不會準確，直到您的位置已設定。
     </string>
     <string name="location_permission_grant">授予權限</string>
     <string name="location_permission_enter_manually">手動輸入</string>
@@ -343,7 +341,7 @@
     <string name="warm_welcome_card_distance" translation_description="Distance to the Crab Nebula on the sample info card on the second Warm Welcome slide">6,500 光年</string>
     <string name="warm_welcome_card_size" translation_description="Size of the Crab Nebula on the sample info card on the second Warm Welcome slide">11 光年寬</string>
     <string name="warm_welcome_slide3_title">感應器與校準</string>
-    <string name="warm_welcome_slide3_desc">Sky Map 使用您手機的感測器來與星星對齊。</string>
+    <string name="warm_welcome_slide3_desc">Marsad 使用您手機的感測器來與星星對齊。</string>
     <string name="warm_welcome_slide3_no_sensors" translation_description="Fallback message on the third Warm Welcome slide when sensors are missing. Please do not change the &lt; and &gt; markup"><![CDATA[您的裝置似乎缺少自動追蹤所需的感應器。別擔心—您仍然可以在<b>手動模式</b>中探索整個宇宙！]]></string>
     <string name="warm_welcome_slide3_compass_calib" translation_description="Compass calibration advice on the third Warm Welcome slide. Please do not change the &lt; and &gt; markup"><![CDATA[為了保持準確，請偶爾將手機快速地畫個<b>8字形</b>。]]></string>
     <string name="warm_welcome_skip">略過</string>
@@ -410,30 +408,30 @@
     <string name="settings_view_direction_telescope" translation_description="View direction option that shows the sky as pointed at by the long edge of the phone">指向模式</string>
     <string name="diagnostics_button">診斷</string>
     <string name="settings_section_notifications" translation_description="Settings section header for notification preferences">通知</string>
-    <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">Sky Map 只會在罕見的天文事件發生時發出通知，每天最多一次。所有通知預設為關閉，直到您開啟為止。</string>
+    <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">Marsad 只會在罕見的天文事件發生時發出通知，每天最多一次。所有通知預設為關閉，直到您開啟為止。</string>
     <string name="settings_shower_alerts" translation_description="Preference title: notify on the evening a meteor shower reaches its annual peak">流星雨極大期</string>
     <string name="settings_shower_alerts_summary" translation_description="Explanation of the meteor-shower notification preference">每年約十幾次，在極大期當晚發送</string>
     <string name="settings_eclipse_alerts" translation_description="Preference title: notify shortly before a lunar eclipse begins">月食</string>
     <string name="settings_eclipse_alerts_summary" translation_description="Explanation of the lunar-eclipse notification preference">在月食開始前發送單一提醒</string>
     <string name="settings_pass_alerts" translation_description="Preference title: notify shortly before a satellite passes overhead">人造衛星過境</string>
     <string name="settings_pass_alerts_summary" translation_description="Explanation of the satellite-pass notification preference">在當晚最佳可見過境前發送單一提醒</string>
-    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">來自 Sky Map 的訊息</string>
+    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">來自 Marsad 的訊息</string>
     <string name="settings_announcements_summary" translation_description="Explanation of the announcements preference">罕見的天象通知，例如強烈的極光或明亮的行星。會以通知、「今夜星空」小工具或在您開啟應用程式時顯示。</string>
     <string name="settings_tonight_digest" translation_description="Preference title: a single evening notification summarizing what\'s visible tonight">今晚星空摘要</string>
     <string name="settings_tonight_digest_summary" translation_description="Explanation of the tonight-digest notification preference">日落後發送一份摘要，在平靜的夜晚會跳過</string>
-    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Sky Map 的通知已被封鎖</string>
+    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Marsad 的通知已被封鎖</string>
     <string name="settings_notifications_blocked_action" translation_description="Hint under the blocked-notifications warning; tapping opens the system settings page">輕觸以在系統設定中允許</string>
     <string name="diagnostics_title">診斷</string>
     <string name="diagnostics_share" translation_description="Accessibility label for the diagnostics screen button that emails these details to the developers">傳送給開發人員</string>
-    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Sky Map 診斷報告</string>
-    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Sky Map 診斷。請在此行上方描述問題。---</string>
+    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Marsad 診斷報告</string>
+    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Marsad 診斷。請在此行上方描述問題。---</string>
     <string name="diagnostics_section_recent_log" translation_description="Section heading, in the emailed diagnostics report only (not shown on screen), for the app's own recent log lines">近期記錄</string>
     <string name="diagnostics_section_general">一般</string>
     <string name="diagnostics_device">裝置</string>
     <!-- tm:omitted name="diagnostics_phone_format" reason="identical_to_source" -->
     <string name="diagnostics_android_version">Android 版本</string>
     <string name="diagnostics_ios_version" translation_description="Row label in the diagnostics screen for the iOS version on an iPhone. iOS is Apple\'s operating system name and stays as is">iOS 版本</string>
-    <string name="diagnostics_sky_map_version">Sky Map 版本</string>
+    <string name="diagnostics_sky_map_version">Marsad 版本</string>
     <!-- tm:omitted name="diagnostics_sky_map_version_format" reason="identical_to_source" -->
     <string name="diagnostics_section_graphics" translation_description="Section heading in the diagnostics screen for graphics/GPU information">圖形</string>
     <string name="diagnostics_gl_renderer" translation_description="Row label in the diagnostics screen for the name of the graphics processor (GPU) drawing the sky">渲染器</string>
@@ -502,7 +500,6 @@
     <!-- tm:omitted name="support_email" reason="identical_to_source" -->
     <string name="gallery_title" translation_description="Title of the screen showing a gallery of photographs of celestial objects. Not the user\'s own photos - these are catalog images from sources such as NASA and ESA.">星空圖庫</string>
     <string name="gallery_back" translation_description="Content description for the back arrow leaving the gallery screen">返回</string>
-    <string name="app_name">星空圖</string>
     <!-- tm:omitted name="splash_version" reason="identical_to_source" -->
     <string name="splash_dismiss" translation_description="Accessibility label for the action that dismisses the launch splash when it is tapped">關閉</string>
     <string name="snackbar_action_open" translation_description="Snackbar action button that opens the screen the snackbar refers to, e.g. the compass calibration screen">開啟</string>
@@ -516,11 +513,11 @@
     <string name="calibration_accuracy_high">校準：良好</string>
     <string name="calibration_accuracy_no_contact">校準：未接觸</string>
     <string name="calibration_do_not_show_again">不要再顯示這個訊息</string>
-    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[您的手機指南針感測器回報校準不良。畫8字形動作 (<a href="%s">觀看示範</a>) 會提示您手機的硬體重設其指南針感測器 — Sky Map 無法控制此程序。<br/><br/><blockquote><b>已校準不代表準確。</b>畫8字形手勢有助於重設感測器，但無法消除附近金屬物體、汽車儀表板或手機殼的干擾。如果校準後地圖仍然不準確，最可能的原因是這些外部來源 — 而非 Sky Map。</blockquote>請移至遠離金屬的開放區域，然後再試一次。]]></string>
-    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[您的手機正在回報其指南針校準狀態，如上方所示。<br/><br/>如有必要，請執行「8字形」動作（<a href="%s">觀看示範</a>），以提示您手機的硬體重新校準其指南針感測器。<br/><br/><blockquote><b>重要提示：</b>校準有助於感測器內部重置。這並不表示指南針一定準確！局部磁場干擾（金屬物體、汽車儀表板、手機殼）仍然可能導致您手機的指南針向 Sky Map 發送不準確的讀數。</blockquote><b>如果地圖未正確顯示位置，問題很可能出在您的手機上，而不是 Sky Map！</b>]]></string>
+    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[您的手機指南針感測器回報校準不良。畫8字形動作 (<a href="%s">觀看示範</a>) 會提示您手機的硬體重設其指南針感測器 — Marsad 無法控制此程序。<br/><br/><blockquote><b>已校準不代表準確。</b>畫8字形手勢有助於重設感測器，但無法消除附近金屬物體、汽車儀表板或手機殼的干擾。如果校準後地圖仍然不準確，最可能的原因是這些外部來源 — 而非 Marsad。</blockquote>請移至遠離金屬的開放區域，然後再試一次。]]></string>
+    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[您的手機正在回報其指南針校準狀態，如上方所示。<br/><br/>如有必要，請執行「8字形」動作（<a href="%s">觀看示範</a>），以提示您手機的硬體重新校準其指南針感測器。<br/><br/><blockquote><b>重要提示：</b>校準有助於感測器內部重置。這並不表示指南針一定準確！局部磁場干擾（金屬物體、汽車儀表板、手機殼）仍然可能導致您手機的指南針向 Marsad 發送不準確的讀數。</blockquote><b>如果地圖未正確顯示位置，問題很可能出在您的手機上，而不是 Marsad！</b>]]></string>
     <string name="calibration_low_accuracy_toast">手機指南針精準度過低</string>
     <string name="calibration_complete_toast" translation_description="Toast shown when the compass reaches high accuracy and the auto-opened calibration screen closes itself">感測器精準度高</string>
-    <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">這個裝置沒有指南針或動作感應器，所以 Sky Map 無法跟隨您指向的方向。請改為手動拖曳地圖。</string>
+    <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">這個裝置沒有指南針或動作感應器，所以 Marsad 無法跟隨您指向的方向。請改為手動拖曳地圖。</string>
     <string name="no_sensor_warning_dismiss">確定</string>
     <string name="hud_alignment_reset_message" translation_description="Snackbar confirming the sensor-alignment correction was cleared; shown with an Undo action.">校準修正已重設</string>
     <string name="ar_auto_mode_snackbar" translation_description="Snackbar shown when turning on through-camera mode switched the map from manual dragging back to automatic sensor pointing.">相機檢視已開啟自動模式</string>
@@ -600,7 +597,7 @@
     <string name="tonight_trailing_pass_peak" translation_description="Small trailing note on a satellite pass row. %1$d is the peak altitude in degrees, %2$.1f is a brightness magnitude.">最高 %1$d°，視星等 %2$.1f</string>
     <string name="tonight_sheet_title" translation_description="Title of the sheet listing what is worth seeing in tonight\'s sky">今晚星空</string>
     <string name="tonight_button" translation_description="Map-screen menu item that opens the Tonight sheet: what is worth seeing in tonight\'s sky">今晚星空</string>
-    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">來自 Sky Map 團隊</string>
+    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">來自 Marsad 團隊</string>
     <string name="tonight_widget_header" translation_description="Small header label on the tonight widget; %1$s is a short date like \'Wed 30 Jul\'">今晚 · %1$s</string>
     <string name="tonight_widget_sun_times" translation_description="Header line on the tonight widget; %1$s is the sunset time, %2$s the time the sky becomes fully dark">日落 %1$s · 天黑 %2$s</string>
     <string name="tonight_widget_sunset_only" translation_description="Header fragment when only the sunset time is known; %1$s is the sunset time">日落 %1$s</string>

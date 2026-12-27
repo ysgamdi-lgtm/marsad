@@ -15,10 +15,10 @@
 
     <string name="help_intro" translation_description="Help section: introduction and quick start. Please do not change the markup"><![CDATA[
 <h2>Introdución e guía de inicio rápido</h2>
-<p>Sostén o teléfono e mira a través del coma se fose unha xanela ao espazo. Sky Map usa os sensores do teléfono para rastrexar onde estás mirando e actualizar o mapa estelar en tempo real.</p>
-<blockquote>Non todos os teléfonos son capaces de executar Sky Map! Consulta a sección de requisitos de hardware a continuación.</blockquote>
+<p>Sostén o teléfono e mira a través del coma se fose unha xanela ao espazo. Marsad usa os sensores do teléfono para rastrexar onde estás mirando e actualizar o mapa estelar en tempo real.</p>
+<blockquote>Non todos os teléfonos son capaces de executar Marsad! Consulta a sección de requisitos de hardware a continuación.</blockquote>
 <h3>Se é a túa primeira vez:</h3>
-<p>1. Permitir o acceso á localización cando se lle solicite: Sky Map necesita a túa localización aproximada para debuxar o ceo correcto para a túa posición.<br/>
+<p>1. Permitir o acceso á localización cando se lle solicite: Marsad necesita a túa localización aproximada para debuxar o ceo correcto para a túa posición.<br/>
 2. Apunta o teléfono ao ceo en calquera dirección.<br/>
 3. O mapa moverase para coincidir coa dirección na que esteas mirando.</p>
     ]]></string>
@@ -27,7 +27,7 @@
 <h2>Navegación polo ceo</h2>
 Toca a pantalla para que aparezan os controis e a pantalla frontal (arriba á dereita).
 <h3>Modo automático</h3>
-<p>No modo automático (predeterminado), Sky Map usa os sensores de compás, acelerómetro e xiroscopio do teu teléfono para mostrar o que hai na dirección na que apunta o teu teléfono. Simplemente move o teléfono e o mapa seguirache.</p>
+<p>No modo automático (predeterminado), Marsad usa os sensores de compás, acelerómetro e xiroscopio do teu teléfono para mostrar o que hai na dirección na que apunta o teu teléfono. Simplemente move o teléfono e o mapa seguirache.</p>
 <p>Usa o xesto de dous dedos para achegar ou afastar o zoom.</p>
 <h3>Modo manual</h3>
 <p>Cos controis visibles, toca o botón <b>man</b> (abaixo á dereita) para cambiar ao modo manual. Neste modo podes:</p>
@@ -92,7 +92,7 @@ Na práctica, os obxectos que están directamente enriba aínda poden estar escu
 • <b>Coordenadas</b> — ascensión recta e declinación, por exemplo, \"5h 55m, 7° 24\'\" (podes usar un \'o\'para o símbolo de grao)</p>
 <p><b>No modo automático:</b> Despois de seleccionar un resultado, o Mapa do ceo mostra un círculo de orientación e unha frecha direccional. Segue a frecha xirando o teléfono: o círculo cambia de cor a medida que o obxecto entra no teu campo de visión. Toca <b>Cancelar</b> (ou preme Atrás) para saír da busca.</p>
 <p><b>No modo manual:</b> o mapa simplemente salta para enfocar o obxecto.</p>
-<blockquote>Podes buscar obxectos que non mostra Sky Map, como Europa, unha das lúas de Xúpiter. Neste caso, a busca levarate ao obxecto principal (Xupiter).</blockquote>
+<blockquote>Podes buscar obxectos que non mostra Marsad, como Europa, unha das lúas de Xúpiter. Neste caso, a busca levarate ao obxecto principal (Xupiter).</blockquote>
     ]]></string>
 
     <string name="help_time_travel" translation_description="Help section: the time travel feature. Please do not change the markup"><![CDATA[
@@ -139,22 +139,22 @@ Usa o botón <b>Buscar</b> para localizar ese obxecto no ceo.</p>
 <br/>
 <p>Se o acceso á localización non está dispoñible ou prefires configuralo manualmente, toca o botón <b>Introducir a localización manualmente</b> e introduce un <b>nome de lugar</b> ou unha <b>latitude e lonxitude</b> en graos.</p>
 <blockquote>É necesario acceso a Internet para descodificar os nomes dos lugares.</blockquote>
-<p>Se previamente denegaches o permiso de localización de Sky Map, pode que teñas que volvelo activar en <a href="skymap://app-settings"><b>Configuración da aplicación → Permisos</b></a> no teu dispositivo.</p>
-<blockquote>Se non concedes acceso, Sky Map asumirá que estás en (0, 90): o Polo Norte!</blockquote>
+<p>Se previamente denegaches o permiso de localización de Marsad, pode que teñas que volvelo activar en <a href="skymap://app-settings"><b>Configuración da aplicación → Permisos</b></a> no teu dispositivo.</p>
+<blockquote>Se non concedes acceso, Marsad asumirá que estás en (0, 90): o Polo Norte!</blockquote>
     ]]></string>
 
     <string name="help_diagnostics" translation_description="Help section: the diagnostics page. Please do not change the markup"><![CDATA[
     <h2>Diagnóstico</h2>
-    <p>Esta páxina enumera varios datos sobre o teu teléfono e Sky Map que poden ser útiles para a resolución de problemas. Atopao en <a href="skymap://diagnostics"><b>Configuración → Diagnóstico</b></a>.</p>
+    <p>Esta páxina enumera varios datos sobre o teu teléfono e Marsad que poden ser útiles para a resolución de problemas. Atopao en <a href="skymap://diagnostics"><b>Configuración → Diagnóstico</b></a>.</p>
     <br/>
-    <p>Ao informar dun problema, toca o botón de compartir na parte superior da páxina para enviarnos estes detalles por correo electrónico a <a href="mailto:skymapdevs@gmail.com">skymapdevs@gmail.com</a>. Podes ler e editar o informe antes de envialo.</p>
+    <p>Ao informar dun problema, toca o botón de compartir na parte superior da páxina para enviarnos estes detalles por correo electrónico a <a href="https://github.com/ysgamdi-lgtm/marsad/issues">GitHub</a>. Podes ler e editar o informe antes de envialo.</p>
     ]]></string>
 
     <string name="help_calibrate" translation_description="Help section: the calibrate page. Please do not change the markup"><![CDATA[
     <h2>Calibrar</h2>
-    De cando en vez, debes calibrar a brúxula do teu teléfono; <a href="skymap://calibrate">esta páxina</a> móstrache como. Sky Map tamén che notificará se a túa brúxula precisa calibración.
+    De cando en vez, debes calibrar a brúxula do teu teléfono; <a href="skymap://calibrate">esta páxina</a> móstrache como. Marsad tamén che notificará se a túa brúxula precisa calibración.
     <blockquote><b>IMPORTANTE:</b> Un compás calibrado NON significa un compás <b>preciso</b>.
-    Todo o que fai a calibración é restablecer o compás internamente. Pode seguir sendo imprecisa debido a interferencias magnéticas próximas ou simplemente a soporte físico defectuoso. Case todos os problemas de precisión débense ao soporte físico do teléfono e <b>non teñen nada que ver con Sky Map</b>. Todo o que fai Sky Map é dicirche o que lle está a dicir o teu teléfono.</blockquote>
+    Todo o que fai a calibración é restablecer o compás internamente. Pode seguir sendo imprecisa debido a interferencias magnéticas próximas ou simplemente a soporte físico defectuoso. Case todos os problemas de precisión débense ao soporte físico do teléfono e <b>non teñen nada que ver con Marsad</b>. Todo o que fai Marsad é dicirche o que lle está a dicir o teu teléfono.</blockquote>
     <br/>
     <p>Consulta a <a href="skymap://help#troubleshooting">sección de resolución de problemas</a> a continuación para obter máis axuda.</p>
     ]]></string>
@@ -165,7 +165,7 @@ Usa o botón <b>Buscar</b> para localizar ese obxecto no ceo.</p>
 
     <string name="help_hardware" translation_description="Help section: hardware and sensor requirements. Please do not change the markup"><![CDATA[
 <h2>Requisitos de soporte físico</h2>
-<p>É posible que non todos os dispositivos sexan totalmente compatibles con Sky Map!</p>
+<p>É posible que non todos os dispositivos sexan totalmente compatibles con Marsad!</p>
  <br/>
  <p>Como mínimo, precisas un teléfono con:</p>
 <p>• Un sensor de campo magnético (tamén coñecido como compás): para saber a que dirección estás mirando<br/>
@@ -173,11 +173,11 @@ Usa o botón <b>Buscar</b> para localizar ese obxecto no ceo.</p>
 <p>Idealmente, tamén:</p>
 <p>• Un xiroscopio: isto suavizará o movemento e o fará menos brusco</p>
 <blockquote><b>Os compás dos teléfonos son notoriamente pouco fiables.</b>
-Se o mapa do ceo ten un aspecto incorrecto, case sempre é un problema de hardware co compás do teu teléfono, non un erro en Sky Map. Sky Map le exactamente o que informa o sensor do teu teléfono; non ten forma de corrixir automaticamente unha lectura incorrecta ou distorsionada. Consulta a solución de problemas a continuación.</blockquote>
+Se o mapa do ceo ten un aspecto incorrecto, case sempre é un problema de hardware co compás do teu teléfono, non un erro en Marsad. Marsad le exactamente o que informa o sensor do teu teléfono; non ten forma de corrixir automaticamente unha lectura incorrecta ou distorsionada. Consulta a solución de problemas a continuación.</blockquote>
 <h3>Como sei que sensores ten o meu teléfono?</h3>
 <p>Abrir <a href="skymap://diagnostics"><b>Configuración → Diagnóstico</b></a> — calquera sensor que o teu teléfono non teña marcarase como faltante. Tamén te informarían durante <a href="skymap://tutorial">o titorial</a>.</p>
 <h3>Que pasa se o meu dispositivo non ten os sensores precisos?</h3>
-<p>Sky Map volverá ao modo manual. Aínda podes explorar o ceo, pero sen os sensores, ningunha aplicación pode mostrarche a túa dirección.</p>
+<p>Marsad volverá ao modo manual. Aínda podes explorar o ceo, pero sen os sensores, ningunha aplicación pode mostrarche a túa dirección.</p>
     ]]></string>
 
     <string name="help_troubleshooting" translation_description="Help section: troubleshooting a map that does not move or points the wrong way. Please do not change the markup"><![CDATA[
@@ -187,8 +187,8 @@ Se o mapa do ceo ten un aspecto incorrecto, case sempre é un problema de hardwa
 • Consulta a <a href="skymap://diagnostics">páxina de diagnóstico</a> para confirmar que o teu dispositivo ten compás e acelerómetro<br/>
 • Proba o xesto de calibración en forma de oito: move lentamente o teléfono facendo un oito grande e suave</p>
 <h3>O mapa apunta na dirección incorrecta ou é impreciso</h3>
-<p>Sky Map necesita tres cousas para mostrar o ceo correctamente: a dirección á que apunta o teléfono, a túa localización e a hora actual. Se o mapa parece incorrecto, é probable que un destes elementos sexa incorrecto.</p>
-<p>• <b>Compás (causa máis común):</b> Este é un problema de soporte físico do teu teléfono — non un erro do Sky Map. O xesto de calibración en forma de oito indica ao teu teléfono que restableza o sensor do compás internamente, pero <i>un compás calibrado non é necesariamente preciso</i>. Se estás preto dun obxecto metálico, do taboleiro dun coche ou dunha funda magnética para teléfono, o mapa pode ser incorrecto mesmo despois da calibración. Móvete a unha zona aberta e repite o xesto en forma de oito.<br/>
+<p>Marsad necesita tres cousas para mostrar o ceo correctamente: a dirección á que apunta o teléfono, a túa localización e a hora actual. Se o mapa parece incorrecto, é probable que un destes elementos sexa incorrecto.</p>
+<p>• <b>Compás (causa máis común):</b> Este é un problema de soporte físico do teu teléfono — non un erro do Marsad. O xesto de calibración en forma de oito indica ao teu teléfono que restableza o sensor do compás internamente, pero <i>un compás calibrado non é necesariamente preciso</i>. Se estás preto dun obxecto metálico, do taboleiro dun coche ou dunha funda magnética para teléfono, o mapa pode ser incorrecto mesmo despois da calibración. Móvete a unha zona aberta e repite o xesto en forma de oito.<br/>
 • <b>Localización:</b> Concede permiso de localización a través da <a href="skymap://app-settings"><b>Configuración da aplicación → Permisos</b></a>. Consulta a páxina de Diagnóstico (<b>Configuración → Diagnóstico</b>) para confirmar as túas coordenadas. Un sinal revelador dunha localización incorrecta é que Polaris apareza directamente enriba.<br/>
 • <b>Hora:</b> Menos común, pero un fuso horario incorrecto despraza todo o ceo. Consulta a páxina de Diagnóstico (<b>Configuración → Diagnóstico</b>) para confirmar que a hora e o fuso horario do teu dispositivo sexan correctos.</p>
 <h3>O mapa treme</h3>
@@ -197,7 +197,7 @@ Se o mapa do ceo ten un aspecto incorrecto, case sempre é un problema de hardwa
 • Axusta a <b>Velocidade do sensor</b> e o <b>Amortecemento</b> en <b>Configuración → Configuración do sensor (expertos)</b>
 (móstrase cando <b>Usar sensores herdados</b> está activado)</p>
 <p>Para obter detalles completos sobre a solución de problemas, consulta a guía en liña de <a href="https://ts.stardroid.app">troubleshooting</a>.</p>
-<p>Se aínda estás atascado, envíanos un correo electrónico a <a href="mailto:skymapdevs@gmail.com">skymapdevs@gmail.com</a> — Unha captura de pantalla da túa páxina de Diagnóstico é moi útil.</p>
+<p>Se aínda estás atascado, envíanos un correo electrónico a <a href="https://github.com/ysgamdi-lgtm/marsad/issues">GitHub</a> — Unha captura de pantalla da túa páxina de Diagnóstico é moi útil.</p>
     ]]></string>
 
     <string name="help_pointer_mode" translation_description="Help section: pointer mode for telescope users. Please do not change the markup"><![CDATA[

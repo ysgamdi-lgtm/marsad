@@ -105,7 +105,7 @@
     </string>
     <string name="layer_help_hud" translation_description="Long-press explanation of the pointing readout toggle.">Informasi arah penunjuk ponsel Anda: arah kompas dan ketinggiannya.</string>
     <string name="layer_help_camera" translation_description="Long-press explanation of the through-camera toggle.">
-    Menampilkan kamera langsung di balik Sky Map sehingga langit yang digambarkan melapisi langit yang asli. Membutuhkan sensor gerak.
+    Menampilkan kamera langsung di balik Marsad sehingga langit yang digambarkan melapisi langit yang asli. Membutuhkan sensor gerak.
     </string>
     <string name="layer_help_options_solar_system" translation_description="Long-press note listing what can be customized on the solar system layer.">
     Ukuran piringan: seberapa besar Matahari, Bulan, dan planet digambarkan.
@@ -167,23 +167,21 @@ Kecerahan garis: normal, terang, atau sangat terang, untuk langit senja, siang h
     <string name="whats_new_button" translation_description="Map-screen menu item that opens the What's New and Credits screen">Apa yang baru</string>
     <string name="widgets_button" translation_description="Map-screen menu item that opens the list of home-screen widgets the app offers">Widget</string>
     <string name="support_button" translation_description="Map-screen menu item that opens the screen listing ways to support Sky Map">Dukungan</string>
-    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Dukung Sky Map</string>
+    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Dukung Marsad</string>
     <string name="support_intro" translation_description="Opening paragraph of the Support screen. Sky Map is a free, open-source app.">
-    Sky Map bersifat gratis dan sumber terbuka, dan akan tetap seperti itu. Jika Anda menyukainya, berikut adalah beberapa cara untuk membantu.
+    Marsad bersifat gratis dan sumber terbuka, dan akan tetap seperti itu. Jika Anda menyukainya, berikut adalah beberapa cara untuk membantu.
     </string>
-    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">Beri bintang Sky Map di GitHub</string>
+    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">Beri bintang Marsad di GitHub</string>
     <string name="support_star_desc" translation_description="Support screen row description: starring helps other people find the app">Ini membantu orang lain menemukan aplikasi ini.</string>
     <string name="support_issues_title" translation_description="Support screen row: report a problem or suggest an idea on GitHub">Laporkan masalah atau sarankan ide</string>
     <string name="support_issues_desc" translation_description="Support screen row description: opens the issue tracker on GitHub">Buka isu di GitHub.</string>
-    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Beri Nilai Sky Map</string>
+    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Beri Nilai Marsad</string>
     <string name="support_rate_desc" translation_description="Support screen row description: a store review helps other stargazers find the app">Ulasan di toko aplikasi membantu pengamat bintang lain menemukan kami.</string>
     <string name="support_share_title" translation_description="Support screen row: share the app with a friend">Beritahu teman</string>
-    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">Bagikan Sky Map dengan seseorang yang menyukai langit malam.</string>
-    <string name="support_bmac_title" translation_description="Support screen row: make a small voluntary donation on the Buy Me a Coffee website">Belikan kami kopi</string>
-    <string name="support_bmac_desc" translation_description="Support screen row description: donations are optional">Donasi opsional kecil untuk biaya pengembangan.</string>
+    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">Bagikan Marsad dengan seseorang yang menyukai langit malam.</string>
     <string name="support_tip_title" translation_description="iOS Support screen row title: leave a one-time voluntary tip for the developer, paid through the App Store">Beri dukungan</string>
     <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">
-    Dukungan opsional satu kali untuk membantu biaya pengembangan. Sky Map tetap gratis bagaimanapun juga.
+    Dukungan opsional satu kali untuk membantu biaya pengembangan. Marsad tetap gratis bagaimanapun juga.
     </string>
     <string name="tip_mercury" translation_description="Name of the smallest tip amount, a planet name used as a button label next to the price. Mercury, the smallest planet">Merkurius</string>
     <!-- tm:omitted name="tip_mars" reason="identical_to_source" -->
@@ -192,9 +190,9 @@ Kecerahan garis: normal, terang, atau sangat terang, untuk langit senja, siang h
     <string name="support_tip_pending" translation_description="Shown when a tip purchase is waiting for approval, for example from a family organizer">Dukungan Anda sedang menunggu persetujuan. Terima kasih!</string>
     <string name="support_tip_failed" translation_description="Shown when a tip purchase did not go through">Pembelian tidak berhasil. Silakan coba lagi nanti.</string>
     <string name="support_privacy_title" translation_description="Support screen row title: opens the privacy policy web page">Kebijakan privasi</string>
-    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Data yang dikumpulkan oleh Sky Map, dan cara menyapih pengumpulan data.</string>
+    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Data yang dikumpulkan oleh Marsad, dan cara menyapih pengumpulan data.</string>
     <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">
-    Pernah mencoba Sky Map? Aplikasi ini adalah planetarium sumber terbuka gratis untuk ponsel Anda: %1$s
+    Pernah mencoba Marsad? Aplikasi ini adalah planetarium sumber terbuka gratis untuk ponsel Anda: %1$s
     </string>
     <string name="support_thanks_html" translation_description="HTML section at the bottom of the Support screen thanking donors and open-source contributors. %1$s is a list of donor names and %2$s a list of contributor names. Please do not change the &lt; and &gt; markup or the placeholders."><![CDATA[<h2>Terima kasih</h2> <h3>Pendukung</h3> <p>%1$s</p> <h3>Kontributor sumber terbuka</h3> <p>%2$s</p> <p>Lihat kontributor terbaru di <a href="https://github.com/sky-map-team/stardroid/graphs/contributors">GitHub</a>.</p>]]></string>
     <string name="layer_param_disc_size">Ukuran cakram</string>
@@ -320,7 +318,7 @@ Kecerahan garis: normal, terang, atau sangat terang, untuk langit senja, siang h
     <string name="location_map_content_description" translation_description="Accessibility description of the static map image showing the current location of the user">Peta lokasi Anda saat ini</string>
     <string name="location_permission_dialog_title" translation_description="Title of the dialog that requests location permission from the user. The permission is optional - the app works fully without it - and the title must not imply otherwise">Lokasi (Opsional)</string>
     <string name="location_permission_dialog_message" translation_description="Body text of the dialog requesting location permission, explaining why the app uses it, that it is optional, and what happens without it">
-    Sky Map menggunakan perkiraan lokasi Anda untuk menampilkan langit malam yang benar. Izin ini opsional — Anda dapat menolaknya dan memasukkan lokasi Anda secara manual, atau memutuskan nanti. Jika Anda memutuskan nanti, peta tidak akan akurat sampai lokasi Anda telah diatur.
+    Marsad menggunakan perkiraan lokasi Anda untuk menampilkan langit malam yang benar. Izin ini opsional — Anda dapat menolaknya dan memasukkan lokasi Anda secara manual, atau memutuskan nanti. Jika Anda memutuskan nanti, peta tidak akan akurat sampai lokasi Anda telah diatur.
     </string>
     <string name="location_permission_grant">Berikan Izin</string>
     <string name="location_permission_enter_manually">Masukkan Secara Manual</string>
@@ -398,7 +396,7 @@ Kecerahan garis: normal, terang, atau sangat terang, untuk langit senja, siang h
     <string name="warm_welcome_card_size" translation_description="Size of the Crab Nebula on the sample info card on the second Warm Welcome slide">Lebar 11 tahun cahaya</string>
     <string name="warm_welcome_slide3_title">Sensor &amp; Kalibrasi</string>
     <string name="warm_welcome_slide3_desc">
-    Sky Map menggunakan sensor ponsel Anda untuk menyelaraskan dengan bintang-bintang.
+    Marsad menggunakan sensor ponsel Anda untuk menyelaraskan dengan bintang-bintang.
     </string>
     <string name="warm_welcome_slide3_no_sensors" translation_description="Fallback message on the third Warm Welcome slide when sensors are missing. Please do not change the &lt; and &gt; markup"><![CDATA[Perangkat Anda tampaknya tidak memiliki sensor yang diperlukan untuk pelacakan otomatis. Jangan khawatir—Anda masih bisa menjelajahi seluruh kosmos dalam <b>Mode Manual</b>!]]></string>
     <string name="warm_welcome_slide3_compass_calib" translation_description="Compass calibration advice on the third Warm Welcome slide. Please do not change the &lt; and &gt; markup"><![CDATA[Agar tetap akurat, goyangkan ponsel Anda dengan cepat membentuk <b>angka 8</b> sesekali.]]></string>
@@ -414,7 +412,7 @@ Kecerahan garis: normal, terang, atau sangat terang, untuk langit senja, siang h
     <string name="settings_section_sensors" translation_description="Preferences category heading for sensor settings">Sensor</string>
     <string name="settings_section_other">Lainnya</string>
     <string name="enable_analytics">Kirim statistik penggunaan</string>
-    <string name="enable_analytics_desc">Tingkatkan Sky Map dengan mengirim data anonim ke Google Analytics</string>
+    <string name="enable_analytics_desc">Tingkatkan Marsad dengan mengirim data anonim ke Google Analytics</string>
     <string name="settings_diagnostics_summary" translation_description="Summary for the settings row that opens the diagnostics screen, which shows technical sensor, location and performance readouts useful when reporting a problem">Detail sensor, lokasi, dan kinerja</string>
     <string name="settings_section_advanced" translation_description="Preferences category heading for advanced or experimental settings that most people will not need to change">Lanjutan</string>
     <string name="settings_renderer" translation_description="Preference title for choosing which graphics engine draws the sky map">Mesin grafis (beta)</string>
@@ -481,7 +479,7 @@ Kecerahan garis: normal, terang, atau sangat terang, untuk langit senja, siang h
     <string name="diagnostics_button">Diagnostik</string>
     <string name="settings_section_notifications" translation_description="Settings section header for notification preferences">Notifikasi</string>
     <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">
-    Sky Map hanya memberi notifikasi tentang peristiwa langit langka, paling banyak sekali sehari. Semuanya mati sampai Anda menyalakannya.
+    Marsad hanya memberi notifikasi tentang peristiwa langit langka, paling banyak sekali sehari. Semuanya mati sampai Anda menyalakannya.
     </string>
     <string name="settings_shower_alerts" translation_description="Preference title: notify on the evening a meteor shower reaches its annual peak">Puncak hujan meteor</string>
     <string name="settings_shower_alerts_summary" translation_description="Explanation of the meteor-shower notification preference">Sekitar selusin setahun, pada malam puncak</string>
@@ -489,25 +487,25 @@ Kecerahan garis: normal, terang, atau sangat terang, untuk langit senja, siang h
     <string name="settings_eclipse_alerts_summary" translation_description="Explanation of the lunar-eclipse notification preference">Satu peringatan sebelum gerhana bulan dimulai</string>
     <string name="settings_pass_alerts" translation_description="Preference title: notify shortly before a satellite passes overhead">Lintasan satelit</string>
     <string name="settings_pass_alerts_summary" translation_description="Explanation of the satellite-pass notification preference">Satu peringatan sebelum lintasan terbaik yang terlihat malam ini</string>
-    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Pesan dari Sky Map</string>
+    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Pesan dari Marsad</string>
     <string name="settings_announcements_summary" translation_description="Explanation of the announcements preference">
     Pemberitahuan langka seperti kemunculan aurora kuat atau planet terang. Ditampilkan sebagai notifikasi, di widget Langit Malam Ini, atau saat Anda membuka aplikasi.
     </string>
     <string name="settings_tonight_digest" translation_description="Preference title: a single evening notification summarizing what\'s visible tonight">Ringkasan langit malam ini</string>
     <string name="settings_tonight_digest_summary" translation_description="Explanation of the tonight-digest notification preference">Satu ringkasan setelah matahari terbenam, dilewati pada malam yang tenang</string>
-    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Notifikasi diblokir untuk Sky Map</string>
+    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Notifikasi diblokir untuk Marsad</string>
     <string name="settings_notifications_blocked_action" translation_description="Hint under the blocked-notifications warning; tapping opens the system settings page">Ketuk untuk mengizinkan di pengaturan sistem</string>
     <string name="diagnostics_title">Diagnostik</string>
     <string name="diagnostics_share" translation_description="Accessibility label for the diagnostics screen button that emails these details to the developers">Kirim ke pengembang</string>
-    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Laporan diagnostik Sky Map</string>
-    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Diagnostik Sky Map. Harap jelaskan masalah di atas garis ini. ---</string>
+    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Laporan diagnostik Marsad</string>
+    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Diagnostik Marsad. Harap jelaskan masalah di atas garis ini. ---</string>
     <string name="diagnostics_section_recent_log" translation_description="Section heading, in the emailed diagnostics report only (not shown on screen), for the app's own recent log lines">Log Terbaru</string>
     <string name="diagnostics_section_general">Umum</string>
     <string name="diagnostics_device">Perangkat</string>
     <!-- tm:omitted name="diagnostics_phone_format" reason="identical_to_source" -->
     <string name="diagnostics_android_version">Versi Android</string>
     <string name="diagnostics_ios_version" translation_description="Row label in the diagnostics screen for the iOS version on an iPhone. iOS is Apple\'s operating system name and stays as is">Versi iOS</string>
-    <string name="diagnostics_sky_map_version">Versi Sky Map</string>
+    <string name="diagnostics_sky_map_version">Versi Marsad</string>
     <!-- tm:omitted name="diagnostics_sky_map_version_format" reason="identical_to_source" -->
     <string name="diagnostics_section_graphics" translation_description="Section heading in the diagnostics screen for graphics/GPU information">Grafis</string>
     <string name="diagnostics_gl_renderer" translation_description="Row label in the diagnostics screen for the name of the graphics processor (GPU) drawing the sky">Perender</string>
@@ -590,12 +588,12 @@ Kecerahan garis: normal, terang, atau sangat terang, untuk langit senja, siang h
     <string name="calibration_accuracy_high">Kalibrasi: Baik</string>
     <string name="calibration_accuracy_no_contact">Kalibrasi: Tidak ada kontak</string>
     <string name="calibration_do_not_show_again">Jangan tampilkan lagi</string>
-    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Sensor kompas ponsel Anda melaporkan kalibrasi yang buruk. Gerakan angka-8 (<a href="%s">tonton demonstrasinya</a>) akan meminta perangkat keras ponsel Anda untuk mengatur ulang sensor kompasnya — Sky Map tidak memiliki kendali atas proses ini.<br/><br/><blockquote><b>Terkalibrasi bukan berarti akurat.</b> Gerakan angka-8 membantu mengatur ulang sensor, tetapi tidak dapat menghilangkan gangguan dari benda logam di dekatnya, dasbor mobil, atau casing ponsel. Jika peta masih tidak akurat setelah kalibrasi, sumber eksternal tersebut adalah penyebab yang paling mungkin — bukan Sky Map.</blockquote>Pindah ke area terbuka yang jauh dari logam dan coba lagi.]]></string>
-    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Ponsel Anda melaporkan status kalibrasi kompasnya seperti yang ditunjukkan di atas.<br/><br/>Jika perlu, lakukan gerakan angka-8 (<a href="%s">tonton demonstrasi</a>) untuk meminta perangkat keras ponsel Anda mengkalibrasi ulang sensor kompasnya.<br/><br/><blockquote><b>Penting:</b> kalibrasi membantu sensor mengatur ulang dirinya secara internal. Ini tidak berarti kompas pasti akurat! Interferensi magnetik lokal (benda logam, dasbor mobil, casing ponsel) masih dapat menyebabkan kompas ponsel Anda mengirimkan pembacaan yang tidak akurat ke Sky Map.</blockquote><b>Jika peta tidak menampilkan posisi dengan benar, masalahnya kemungkinan besar ada pada ponsel Anda - bukan Sky Map!</b>]]></string>
+    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Sensor kompas ponsel Anda melaporkan kalibrasi yang buruk. Gerakan angka-8 (<a href="%s">tonton demonstrasinya</a>) akan meminta perangkat keras ponsel Anda untuk mengatur ulang sensor kompasnya — Marsad tidak memiliki kendali atas proses ini.<br/><br/><blockquote><b>Terkalibrasi bukan berarti akurat.</b> Gerakan angka-8 membantu mengatur ulang sensor, tetapi tidak dapat menghilangkan gangguan dari benda logam di dekatnya, dasbor mobil, atau casing ponsel. Jika peta masih tidak akurat setelah kalibrasi, sumber eksternal tersebut adalah penyebab yang paling mungkin — bukan Marsad.</blockquote>Pindah ke area terbuka yang jauh dari logam dan coba lagi.]]></string>
+    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Ponsel Anda melaporkan status kalibrasi kompasnya seperti yang ditunjukkan di atas.<br/><br/>Jika perlu, lakukan gerakan angka-8 (<a href="%s">tonton demonstrasi</a>) untuk meminta perangkat keras ponsel Anda mengkalibrasi ulang sensor kompasnya.<br/><br/><blockquote><b>Penting:</b> kalibrasi membantu sensor mengatur ulang dirinya secara internal. Ini tidak berarti kompas pasti akurat! Interferensi magnetik lokal (benda logam, dasbor mobil, casing ponsel) masih dapat menyebabkan kompas ponsel Anda mengirimkan pembacaan yang tidak akurat ke Marsad.</blockquote><b>Jika peta tidak menampilkan posisi dengan benar, masalahnya kemungkinan besar ada pada ponsel Anda - bukan Marsad!</b>]]></string>
     <string name="calibration_low_accuracy_toast">Kompas ponsel Anda melaporkan akurasi rendah</string>
     <string name="calibration_complete_toast" translation_description="Toast shown when the compass reaches high accuracy and the auto-opened calibration screen closes itself">Sensor memiliki akurasi tinggi</string>
     <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">
-    Perangkat ini tidak memiliki kompas atau sensor gerak, sehingga Sky Map tidak dapat mengikuti arah yang Anda tunjuk. Seret peta secara manual saja.
+    Perangkat ini tidak memiliki kompas atau sensor gerak, sehingga Marsad tidak dapat mengikuti arah yang Anda tunjuk. Seret peta secara manual saja.
     </string>
     <string name="no_sensor_warning_dismiss" translation_description="Button that dismisses the missing-sensors warning dialog.">OKE</string>
     <string name="hud_alignment_reset_message" translation_description="Snackbar confirming the sensor-alignment correction was cleared; shown with an Undo action.">Koreksi penyelarasan disetel ulang</string>
@@ -682,7 +680,7 @@ Kecerahan garis: normal, terang, atau sangat terang, untuk langit senja, siang h
     <string name="tonight_trailing_pass_peak" translation_description="Small trailing note on a satellite pass row. %1$d is the peak altitude in degrees, %2$.1f is a brightness magnitude.">Puncak %1$d°, mag %2$.1f</string>
     <string name="tonight_sheet_title" translation_description="Title of the sheet listing what is worth seeing in tonight\'s sky">Malam Ini</string>
     <string name="tonight_button" translation_description="Map-screen menu item that opens the Tonight sheet: what is worth seeing in tonight\'s sky">Malam Ini</string>
-    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">Dari tim Sky Map</string>
+    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">Dari tim Marsad</string>
     <string name="tonight_widget_header" translation_description="Small header label on the tonight widget; %1$s is a short date like \'Wed 30 Jul\'">Malam ini · %1$s</string>
     <string name="tonight_widget_sun_times" translation_description="Header line on the tonight widget; %1$s is the sunset time, %2$s the time the sky becomes fully dark">matahari terbenam %1$s · gelap %2$s</string>
     <string name="tonight_widget_sunset_only" translation_description="Header fragment when only the sunset time is known; %1$s is the sunset time">matahari terbenam %1$s</string>

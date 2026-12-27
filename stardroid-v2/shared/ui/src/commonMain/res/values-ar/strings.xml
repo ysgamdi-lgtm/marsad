@@ -161,7 +161,7 @@
     <string name="support_intro" translation_description="Opening paragraph of the Support screen. مرصد السماء is a free, open-source app.">
     تطبيق مرصد السماء مجاني ومفتوح المصدر، وسيظل كذلك. إذا أعجبك، فإليك بعض الطرق للمساعدة.
     </string>
-    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">أعجب بـ مرصد السماء على GitHub</string>
+    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">امنح مرصد السماء نجمة على GitHub</string>
     <string name="support_star_desc" translation_description="Support screen row description: starring helps other people find the app">هذا يساعد الآخرين في العثور على التطبيق.</string>
     <string name="support_issues_title" translation_description="Support screen row: report a problem or suggest an idea on GitHub">الإبلاغ عن مشكلة أو اقتراح فكرة</string>
     <string name="support_issues_desc" translation_description="Support screen row description: opens the issue tracker on GitHub">فتح مشكلة على GitHub.</string>
@@ -169,8 +169,8 @@
     <string name="support_rate_desc" translation_description="Support screen row description: a store review helps other stargazers find the app">تساعد المراجعة في المتجر رصاد النجوم الآخرين في العثور علينا.</string>
     <string name="support_share_title" translation_description="Support screen row: share the app with a friend">أخبر صديقاً</string>
     <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">شارك مرصد السماء مع شخص يحب سماء الليل.</string>
-    <string name="support_bmac_title" translation_description="Support screen row: make a small voluntary donation on the Buy Me a Coffee website">اشتري لنا قهوة</string>
-    <string name="support_bmac_desc" translation_description="Support screen row description: donations are optional">إغفاءة صغيرة اختيارية للمساهمة في تكاليف التطوير.</string>
+    <string name="support_bmac_title" translation_description="Support screen row: make a small voluntary donation on the Buy Me a Coffee website">ادعم مطوري Sky Map الأصليين</string>
+    <string name="support_bmac_desc" translation_description="Support screen row description: donations are optional">مرصد السماء مبني على عملهم. دعم اختياري يذهب إليهم مباشرة، وليس لمرصد السماء.</string>
     <string name="support_tip_title" translation_description="iOS Support screen row title: leave a one-time voluntary tip for the developer, paid through the App Store">ترك إغراء</string>
     <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">
     إكرامية اختيارية لمرة واحدة لدعم تكلفة التطوير. يظل تطبيق مرصد السماء مجانياً في كلتا الحالتين.
@@ -183,7 +183,7 @@
     <string name="support_tip_failed" translation_description="Shown when a tip purchase did not go through">لم تتم عملية الشراء بنجاح. يُرجى المحاولة مرة أخرى لاحقاً.</string>
     <string name="support_privacy_title" translation_description="Support screen row title: opens the privacy policy web page">سياسة الخصوصية</string>
     <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data مرصد السماء collects and how to opt out">البيانات التي يجمعها مرصد السماء، وكيفية إلغاء الاشتراك.</string>
-    <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">هل جربت مرصد السماء؟ إنه تطبيق قبلي مجاني ومفتوح المصدر لهاتفك: %1$s</string>
+    <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">هل جربت مرصد السماء؟ تطبيق عربي مجاني ومفتوح المصدر لخريطة السماء والتحكم بالتلسكوب: %1$s</string>
     <string name="support_thanks_html" translation_description="HTML section at the bottom of the Support screen thanking donors and open-source contributors. %1$s is a list of donor names and %2$s a list of contributor names. Please do not change the &lt; and &gt; markup or the placeholders."><![CDATA[<h2>شكراً لك</h2> <h3>الداعمون</h3> <p>%1$s</p> <h3>مساهمو المصادر المفتوحة</h3> <p>%2$s</p> <p>تعرف على أحدث المساهمين على <a href="https://github.com/sky-map-team/stardroid/graphs/contributors">GitHub</a>.</p>]]></string>
     <string name="layer_param_disc_size">حجم القرص</string>
     <string name="layer_param_disc_size_true">المقياس الحقيقي</string>
@@ -684,6 +684,16 @@
     <string name="west">غرب</string>
     <string name="ecliptic">مسير الشمس</string>
     <string name="telescope_button">التلسكوب</string>
+    <string name="telescope_battery">نسبة البطارية</string>
+    <string name="telescope_battery_percent">نحو %1$d%%\u200F</string>
+    <string name="telescope_battery_connect_first">اتصل بالتلسكوب حتى تظهر</string>
+    <string name="telescope_battery_reading">جارٍ القراءة…</string>
+    <string name="telescope_battery_silent">التلسكوب ما أرسل حالة بطاريته</string>
+    <string name="telescope_battery_good">جيدة، تقدر تكمل</string>
+    <string name="telescope_battery_medium">متوسطة، جهّز مصدر طاقة</string>
+    <string name="telescope_battery_low">منخفضة، اشبكه بمصدر طاقة</string>
+    <string name="telescope_battery_charging">يشحن الآن</string>
+    <string name="telescope_battery_full">مشحونة بالكامل وموصولة بالكهرباء</string>
     <string name="object_info_point_telescope">وجّه التلسكوب إلى هنا</string>
     <string name="widgets_explainer_intro">لتطبيق مرصد السماء أدوات للشاشة الرئيسية وشاشة القفل. نظام iOS لا يسمح للتطبيقات بإضافتها نيابةً عنك، لذا تضيفها بنفسك.</string>
     <string name="widgets_explainer_moon_title">القمر والشمس</string>

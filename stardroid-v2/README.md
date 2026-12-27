@@ -1,3 +1,5 @@
+> This is the original Sky Map v2 developer documentation, kept for reference. For Marsad, see the [main README](../README.md).
+
 # Sky Map v2
 
 The ground-up Kotlin rewrite of [Sky Map](../README.md) — the real-time planetarium that shows

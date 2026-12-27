@@ -128,7 +128,7 @@ class HttpUrlConnectionCelesTrakClientTest {
         client.fetch(SatelliteTarget.ISS)
 
         assertThat(sent)
-            .isEqualTo("SkyMap/2.4.0 (Android; +https://github.com/sky-map-team/stardroid)")
+            .isEqualTo("Marsad/2.4.0 (Android; +https://github.com/ysgamdi-lgtm/marsad)")
     }
 
     @Test

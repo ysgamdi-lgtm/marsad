@@ -187,7 +187,7 @@
     <string name="location_map_unavailable" translation_description="Message shown in the map area of the location sheet when the static map image cannot be loaded">Mapa non dispoñible</string>
     <string name="location_map_content_description" translation_description="Accessibility description of the static map image showing the current location of the user">Mapa da túa localización actual</string>
     <string name="location_permission_dialog_title" translation_description="Title of the dialog that requests location permission from the user. The permission is optional - the app works fully without it - and the title must not imply otherwise">Localización (Opcional)</string>
-    <string name="location_permission_dialog_message" translation_description="Body text of the dialog requesting location permission, explaining why the app uses it, that it is optional, and what happens without it">Sky Map precisa a túa localización aproximada para mostrar o ceo nocturno correcto. Podes outorgar o permiso, introducir a túa localización manualmente ou decidilo despois. Se o decides logo, o mapa non será preciso ata que establezas a túa localización.</string>
+    <string name="location_permission_dialog_message" translation_description="Body text of the dialog requesting location permission, explaining why the app uses it, that it is optional, and what happens without it">Marsad precisa a túa localización aproximada para mostrar o ceo nocturno correcto. Podes outorgar o permiso, introducir a túa localización manualmente ou decidilo despois. Se o decides logo, o mapa non será preciso ata que establezas a túa localización.</string>
     <string name="location_permission_grant" translation_description="Button in the location permission dialog to grant location access">Outorgar permiso</string>
     <string name="location_permission_enter_manually" translation_description="Button in the location permission dialog to enter location by hand instead of granting permission">Introducir manualmente</string>
     <string name="location_permission_later" translation_description="Button in the location permission dialog to defer the decision">Despois</string>
@@ -240,7 +240,7 @@
     <string name="warm_welcome_card_distance" translation_description="Distance to the Crab Nebula on the sample info card on the second Warm Welcome slide">6.500 anos luz</string>
     <string name="warm_welcome_card_size" translation_description="Size of the Crab Nebula on the sample info card on the second Warm Welcome slide">11 anos luz de diámetro</string>
     <string name="warm_welcome_slide3_title" translation_description="Title for the third slide of the Warm Welcome onboarding">Sensores &amp; calibración</string>
-    <string name="warm_welcome_slide3_desc" translation_description="Description for the third slide of the Warm Welcome onboarding">Sky Map utiliza os sensores do teu teléfono para aliñarse coas estrelas.</string>
+    <string name="warm_welcome_slide3_desc" translation_description="Description for the third slide of the Warm Welcome onboarding">Marsad utiliza os sensores do teu teléfono para aliñarse coas estrelas.</string>
     <string name="warm_welcome_slide3_no_sensors" translation_description="Fallback message on the third Warm Welcome slide when sensors are missing. Please do not change the &lt; and &gt; markup"><![CDATA[O teu dispositivo parece carecer dos sensores necesarios para o seguimento automático. Non te preocupes—aínda podes explorar todo o cosmos en <b>Modo Manual</b>!]]></string>
     <string name="warm_welcome_slide3_compass_calib" translation_description="Compass calibration advice on the third Warm Welcome slide. Please do not change the &lt; and &gt; markup"><![CDATA[Para maior precisión, axita o teu teléfono en <b>forma de oito</b> de cando en vez.]]></string>
     <string name="warm_welcome_skip" translation_description="Button to skip the Warm Welcome onboarding">Omitir</string>
@@ -255,7 +255,7 @@
     <string name="settings_section_sensors" translation_description="Preferences category heading for sensor settings, intended for advanced/expert users">Axustes do sensor (expertos)</string>
     <string name="settings_section_other" translation_description="Preferences category heading for miscellaneous settings such as the usage statistics opt-out">Outros</string>
     <string name="enable_analytics" translation_description="Preference label to opt in to sending anonymous usage statistics">Enviar estatísticas de uso</string>
-    <string name="enable_analytics_desc" translation_description="Description/summary for the usage statistics preference">Mellora Sky Map enviando datos anónimos a Google Analytics</string>
+    <string name="enable_analytics_desc" translation_description="Description/summary for the usage statistics preference">Mellora Marsad enviando datos anónimos a Google Analytics</string>
     <string name="settings_diagnostics_summary" translation_description="Summary for the settings row that opens the diagnostics screen, which shows technical sensor, location and performance readouts useful when reporting a problem">Detalles de sensor, localización e rendemento</string>
     <string name="settings_tap_to_identify" translation_description="Preference title for showing info cards when tapping objects">Amosar info ao tocar</string>
     <string name="settings_tap_to_identify_summary" translation_description="Preference summary for the tap info feature">Toca obxectos celestes para aprender sobre eles</string>
@@ -287,23 +287,23 @@
     <string name="settings_view_direction_telescope" translation_description="View direction option that shows the sky as pointed at by the long edge of the phone">Modo punteiro</string>
     <string name="diagnostics_button" translation_description="Map-screen button that opens the diagnostics screen">Diagnósticos</string>
     <string name="settings_section_notifications" translation_description="Settings section header for notification preferences">Notificacións</string>
-    <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">Sky Map só notifica sobre eventos celestes raros, como máximo unha vez ao día. Todo está desactivado ata que o actives.</string>
+    <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">Marsad só notifica sobre eventos celestes raros, como máximo unha vez ao día. Todo está desactivado ata que o actives.</string>
     <string name="settings_shower_alerts" translation_description="Preference title: notify on the evening a meteor shower reaches its annual peak">Picos de choiva de meteoros</string>
     <string name="settings_shower_alerts_summary" translation_description="Explanation of the meteor-shower notification preference">Aproximadamente unha ducia ao ano, na noite do pico</string>
     <string name="settings_tonight_digest" translation_description="Preference title: a single evening notification summarizing what\'s visible tonight">Resumo do ceo desta noite</string>
     <string name="settings_tonight_digest_summary" translation_description="Explanation of the tonight-digest notification preference">Un resumo vesperal, omitido en noites tranquilas</string>
-    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">As notificacións están bloqueadas para Sky Map</string>
+    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">As notificacións están bloqueadas para Marsad</string>
     <string name="settings_notifications_blocked_action" translation_description="Hint under the blocked-notifications warning; tapping opens the system settings page">Toca para permitilos na configuración do sistema</string>
     <string name="diagnostics_title" translation_description="Title bar text for the diagnostics screen">Diagnósticos</string>
     <string name="diagnostics_share" translation_description="Accessibility label for the diagnostics screen button that emails these details to the developers">Enviar aos desenvolvedores</string>
-    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Informe de diagnóstico de Sky Map</string>
-    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Diagnóstico de Sky Map. Por favor, describa o problema enriba desta liña. ---</string>
+    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Informe de diagnóstico de Marsad</string>
+    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Diagnóstico de Marsad. Por favor, describa o problema enriba desta liña. ---</string>
     <string name="diagnostics_section_recent_log" translation_description="Section heading, in the emailed diagnostics report only (not shown on screen), for the app's own recent log lines">Rexistro recente</string>
     <string name="diagnostics_section_general" translation_description="Section heading in the diagnostics screen for general device information">Xeral</string>
     <string name="diagnostics_device" translation_description="Row label in the diagnostics screen for the device model name">Dispositivo</string>
     <string name="diagnostics_phone_format" translation_description="Format for phone info in diagnostics: model (hardware) language. %1$s is model, %2$s is hardware, %3$s is language">%1$s (%2$s) %3$s</string>
     <string name="diagnostics_android_version" translation_description="Row label in the diagnostics screen for the Android OS version">Versión de Android</string>
-    <string name="diagnostics_sky_map_version" translation_description="Row label in the diagnostics screen for the Sky Map app version">Versión de Sky Map</string>
+    <string name="diagnostics_sky_map_version" translation_description="Row label in the diagnostics screen for the Sky Map app version">Versión de Marsad</string>
     <string name="diagnostics_sky_map_version_format" translation_description="Format for the Sky Map version row in diagnostics: version name (version code) [build flavor]. %1$s is version name, %2$d is version code, %3$s is the build flavor label (e.g. Gms or F-Droid)" translatable="false">%1$s (%2$d) [%3$s]</string>
     <string name="diagnostics_section_graphics" translation_description="Section heading in the diagnostics screen for graphics/GPU information">Gráficos</string>
     <string name="diagnostics_gl_renderer" translation_description="Row label in the diagnostics screen for the name of the graphics processor (GPU) drawing the sky">Renderizador</string>
@@ -351,7 +351,6 @@
     <string name="support_email" translation_description="The developers\' contact email address" translatable="false">skymapdevs@gmail.com</string>
     <string name="gallery_title" translation_description="Title of the screen showing a gallery of photographs of celestial objects. Not the user\'s own photos - these are catalog images from sources such as NASA and ESA.">Galería do ceo</string>
     <string name="gallery_back" translation_description="Content description for the back arrow leaving the gallery screen">Atrás</string>
-    <string name="app_name" translation_description="The application name, shown under the launcher icon and in the app switcher.">Sky Map</string>
     <string name="splash_version" translation_description="Version line under the app name on the launch splash. %1$s is the app version name, e.g. 1.2.3">v%1$s</string>
     <string name="splash_dismiss" translation_description="Accessibility label for the action that dismisses the launch splash when it is tapped">Descartar</string>
     <string name="snackbar_action_open" translation_description="Snackbar action button that opens the screen the snackbar refers to, e.g. the compass calibration screen">Abrir</string>
@@ -367,8 +366,8 @@
     <string name="calibration_do_not_show_again" translation_description="Checkbox label in the compass calibration screen to suppress future automatic appearances">Non volver amosar</string>
     <string name="calibration_what_to_do"
         translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[
-O sensor de compás do teu teléfono está informando dunha calibración deficiente. O movemento en forma de oito (<a href="%s">ver unha demostración</a>) solicita ao soporte físico do teu teléfono que reinicie o seu sensor de compás — Sky Map non ten control sobre este proceso.<br/><br/>
-<blockquote><b>Calibrado non significa preciso.</b> O xesto en forma de oito axuda a reiniciar o sensor, pero non pode eliminar a interferencia de obxectos metálicos próximos, taboleiros de automóbiles ou fundas de teléfono. Se o mapa segue desorientado despois de calibrar, esas fontes externas son a causa máis probable — non Sky Map.</blockquote>
+O sensor de compás do teu teléfono está informando dunha calibración deficiente. O movemento en forma de oito (<a href="%s">ver unha demostración</a>) solicita ao soporte físico do teu teléfono que reinicie o seu sensor de compás — Marsad non ten control sobre este proceso.<br/><br/>
+<blockquote><b>Calibrado non significa preciso.</b> O xesto en forma de oito axuda a reiniciar o sensor, pero non pode eliminar a interferencia de obxectos metálicos próximos, taboleiros de automóbiles ou fundas de teléfono. Se o mapa segue desorientado despois de calibrar, esas fontes externas son a causa máis probable — non Marsad.</blockquote>
 Móvete a unha área aberta lonxe de obxectos metálicos e téntao de novo.
     ]]></string>
     <string name="calibration_what_to_do_user"
@@ -376,12 +375,12 @@ Móvete a unha área aberta lonxe de obxectos metálicos e téntao de novo.
 O teu teléfono está informando do seu estado de calibración do compás como se amosa arriba.<br/><br/>
 Se é necesario, realiza o movemento en forma de oito (<a href="%s">ver unha demostración</a>) para co soporte físico do teu teléfono recalibre o seu sensor de compás.<br/><br/>
 <blockquote><b>Importante:</b> a calibración axuda ao sensor a reiniciarse internamente. Non significa co compás sexa necesariamente preciso!
-A interferencia magnética local (obxectos metálicos, salpicadeiros de coches, fundas de teléfono) aínda pode facer co compás do teu teléfono envíe lecturas imprecisas a Sky Map.</blockquote>
-<b>Se o mapa non mostra as posicións correctamente, o problema é probablemente o teu teléfono, non Sky Map!</b>
+A interferencia magnética local (obxectos metálicos, salpicadeiros de coches, fundas de teléfono) aínda pode facer co compás do teu teléfono envíe lecturas imprecisas a Marsad.</blockquote>
+<b>Se o mapa non mostra as posicións correctamente, o problema é probablemente o teu teléfono, non Marsad!</b>
     ]]></string>
     <string name="calibration_low_accuracy_toast" translation_description="Brief toast shown when compass accuracy is low and the user has disabled the calibration screen">O compás do teu teléfono está reportando baixa precisión</string>
     <string name="calibration_complete_toast" translation_description="Toast shown when the compass reaches high accuracy and the auto-opened calibration screen closes itself">Sensores con alta precisión</string>
-    <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">Este dispositivo non ten compás nin sensores de movemento, polo que Sky Map non pode seguir cara onde o apuntas. Arrastra o mapa á man no seu lugar.</string>
+    <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">Este dispositivo non ten compás nin sensores de movemento, polo que Marsad non pode seguir cara onde o apuntas. Arrastra o mapa á man no seu lugar.</string>
     <string name="no_sensor_warning_dismiss" translation_description="Button that dismisses the missing-sensors warning dialog.">Aceptar</string>
     <string name="hud_alignment_reset_message" translation_description="Snackbar confirming the sensor-alignment correction was cleared; shown with an Undo action.">Corrección de aliñamento restabelecida</string>
     <string name="ar_auto_mode_snackbar" translation_description="Snackbar shown when turning on through-camera mode switched the map from manual dragging back to automatic sensor pointing.">Modo automático activado para a vista de cámara</string>

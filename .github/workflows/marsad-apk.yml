@@ -1,15 +1,16 @@
 name: Build Marsad APK
 
-# Builds the Arabic telescope edition (fdroid flavor: no Google services, no analytics) and
-# publishes the APK as a downloadable artifact. Tag a commit `v*` to also attach it to a release.
+# Tests and builds every push (fdroid flavor: no Google services, no analytics). The APK here has a
+# throwaway debug signature, so it is an artifact for developers only. The APKs people install
+# are signed with Marsad's own key by stardroid-v2/tools/marsad/release.py and added to Releases by hand.
 on:
   push:
     branches: [ main, master ]
-    tags: [ 'v*' ]
+  pull_request:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   apk:
@@ -41,14 +42,3 @@ jobs:
         with:
           name: marsad-apk
           path: stardroid-v2/out/marsad.apk
-      # Every build on main becomes a public release, so the APK can be downloaded straight
-      # to a phone from the repository's Releases page (artifacts need a GitHub login).
-      - name: Publish release
-        if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || format('build-{0}', github.run_number) }}
-          name: مرصد السماء — نسخة ${{ github.run_number }}
-          body: ملف التطبيق marsad.apk جاهز للتثبيت على أندرويد.
-          make_latest: true
-          files: stardroid-v2/out/marsad.apk

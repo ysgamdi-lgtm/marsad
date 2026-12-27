@@ -107,7 +107,7 @@
     </string>
     <string name="layer_help_hud" translation_description="Long-press explanation of the pointing readout toggle.">Darlleniad o ble mae eich ffôn yn pwyntio: cyfeiriad ei gwmpawd a\'i uchder.</string>
     <string name="layer_help_camera" translation_description="Long-press explanation of the through-camera toggle.">
-    Dangos y camera fyw y tu ôl i Sky Map fel bod y awyr wedi\'i ddwyn yn gorgyffwrdd â\'r un go iawn. Mae angen synwyryddion symudiad.
+    Dangos y camera fyw y tu ôl i Marsad fel bod y awyr wedi\'i ddwyn yn gorgyffwrdd â\'r un go iawn. Mae angen synwyryddion symudiad.
     </string>
     <string name="layer_help_options_solar_system" translation_description="Long-press note listing what can be customized on the solar system layer.">
     Maint y ddisg: pa mor fawr y mae\'r Haul, y Lleuad a\'r planedau\'n cael eu darlunio.\nRhybuddion eclips: hysbysiad cyn eclips lleuad.
@@ -164,23 +164,21 @@ Disgleirdeb llinellau: arferol, llachar neu fwyaf llachar, ar gyfer awyr cyfnos,
     <string name="whats_new_button" translation_description="Map-screen menu item that opens the What's New and Credits screen">Beth sy\'n newydd</string>
     <string name="widgets_button" translation_description="Map-screen menu item that opens the list of home-screen widgets the app offers">Teclynnau</string>
     <string name="support_button" translation_description="Map-screen menu item that opens the screen listing ways to support Sky Map">Cefnogi</string>
-    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Cefnogi Sky Map</string>
+    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Cefnogi Marsad</string>
     <string name="support_intro" translation_description="Opening paragraph of the Support screen. Sky Map is a free, open-source app.">
-    Mae Sky Map yn rhad ac am ddim ac yn ffynhonnell agored, a bydd yn parhau felly. Os ydych chi\'n mwynhau ei ddefnyddio, dyma rai ffyrdd i helpu.
+    Mae Marsad yn rhad ac am ddim ac yn ffynhonnell agored, a bydd yn parhau felly. Os ydych chi\'n mwynhau ei ddefnyddio, dyma rai ffyrdd i helpu.
     </string>
-    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">Rhoi seren i Sky Map ar GitHub</string>
+    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">Rhoi seren i Marsad ar GitHub</string>
     <string name="support_star_desc" translation_description="Support screen row description: starring helps other people find the app">Mae\'n helpu pobl eraill i ddod o hyd i\'r ap.</string>
     <string name="support_issues_title" translation_description="Support screen row: report a problem or suggest an idea on GitHub">Adrodd am broblem neu awgrymu syniad</string>
     <string name="support_issues_desc" translation_description="Support screen row description: opens the issue tracker on GitHub">Agor mater ar GitHub.</string>
-    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Graddio Sky Map</string>
+    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Graddio Marsad</string>
     <string name="support_rate_desc" translation_description="Support screen row description: a store review helps other stargazers find the app">Mae adolygiad ar y siop yn helpu sêr-wyr eraill i\'n dilyn.</string>
     <string name="support_share_title" translation_description="Support screen row: share the app with a friend">Dweud wrth ffrind</string>
-    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">Rhannu Sky Map â rhywun sy\'n caru awyr y nos.</string>
-    <string name="support_bmac_title" translation_description="Support screen row: make a small voluntary donation on the Buy Me a Coffee website">Prynu paned i ni</string>
-    <string name="support_bmac_desc" translation_description="Support screen row description: donations are optional">Tip bach, dewisol tuag at gost datblygu.</string>
+    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">Rhannu Marsad â rhywun sy\'n caru awyr y nos.</string>
     <string name="support_tip_title" translation_description="iOS Support screen row title: leave a one-time voluntary tip for the developer, paid through the App Store">Gadael tipyn</string>
     <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">
-    Rhodd un-tro, ddewisol tuag at gost datblygu. Bydd Sky Map yn parhau i fod yn rhad ac am ddim beth bynnag.
+    Rhodd un-tro, ddewisol tuag at gost datblygu. Bydd Marsad yn parhau i fod yn rhad ac am ddim beth bynnag.
     </string>
     <string name="tip_mercury" translation_description="Name of the smallest tip amount, a planet name used as a button label next to the price. Mercury, the smallest planet">Merw</string>
     <string name="tip_mars" translation_description="Name of the middle tip amount, a planet name used as a button label next to the price. Mars">Mawrth</string>
@@ -189,9 +187,9 @@ Disgleirdeb llinellau: arferol, llachar neu fwyaf llachar, ar gyfer awyr cyfnos,
     <string name="support_tip_pending" translation_description="Shown when a tip purchase is waiting for approval, for example from a family organizer">Mae eich tipyn yn aros am gymeradwyaeth. Diolch!</string>
     <string name="support_tip_failed" translation_description="Shown when a tip purchase did not go through">Ni aeth y pryniant drwodd. Rhowch gynnig arall arni yn nes ymlaen.</string>
     <string name="support_privacy_title" translation_description="Support screen row title: opens the privacy policy web page">Polisi preifatrwydd</string>
-    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Yr hyn y mae Sky Map yn ei gasglu, a sut i optio allan.</string>
+    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Yr hyn y mae Marsad yn ei gasglu, a sut i optio allan.</string>
     <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">
-    Wedi rhoi cynnig ar Sky Map? Mae yn blanedariwm rhad ac am ddim, ffynhonnell agored ar gyfer eich ffôn: %1$s
+    Wedi rhoi cynnig ar Marsad? Mae yn blanedariwm rhad ac am ddim, ffynhonnell agored ar gyfer eich ffôn: %1$s
     </string>
     <string name="support_thanks_html" translation_description="HTML section at the bottom of the Support screen thanking donors and open-source contributors. %1$s is a list of donor names and %2$s a list of contributor names. Please do not change the &lt; and &gt; markup or the placeholders."><![CDATA[<h2>Diolch</h2> <h3>Noddwyr</h3> <p>%1$s</p> <h3>Cyfrinwyr ffynhonnell agored</h3> <p>%2$s</p> <p>Gweler y cyfrinwyr diweddaraf ar <a href="https://github.com/sky-map-team/stardroid/graphs/contributors">GitHub</a>.</p>]]></string>
     <string name="layer_param_disc_size">Maint disg</string>
@@ -317,7 +315,7 @@ Disgleirdeb llinellau: arferol, llachar neu fwyaf llachar, ar gyfer awyr cyfnos,
     <string name="location_map_content_description" translation_description="Accessibility description of the static map image showing the current location of the user">Map o\'ch lleoliad presennol</string>
     <string name="location_permission_dialog_title" translation_description="Title of the dialog that requests location permission from the user. The permission is optional - the app works fully without it - and the title must not imply otherwise">Lleoliad (Dewisol)</string>
     <string name="location_permission_dialog_message" translation_description="Body text of the dialog requesting location permission, explaining why the app uses it, that it is optional, and what happens without it">
-    Mae Sky Map yn defnyddio eich lleoliad bras i ddangos yr awyr nos gywir. Mae&#13;
+    Mae Marsad yn defnyddio eich lleoliad bras i ddangos yr awyr nos gywir. Mae&#13;
 &#13;
 yr hawl hon yn ddewisol — gallwch ei gwrthod a nodi eich lleoliad â llaw yn lle hynny, neu benderfynu&#13;
 &#13;
@@ -400,7 +398,7 @@ cael ei osod.
     <string name="warm_welcome_card_distance" translation_description="Distance to the Crab Nebula on the sample info card on the second Warm Welcome slide">6,500 blynyddoedd golau</string>
     <string name="warm_welcome_card_size" translation_description="Size of the Crab Nebula on the sample info card on the second Warm Welcome slide">11 blynyddoedd golau ar draws</string>
     <string name="warm_welcome_slide3_title">Synwyryddion &amp; Calibriad</string>
-    <string name="warm_welcome_slide3_desc">Mae Sky Map yn defnyddio synwyryddion eich ffôn i alinio gyda\'r sêr.</string>
+    <string name="warm_welcome_slide3_desc">Mae Marsad yn defnyddio synwyryddion eich ffôn i alinio gyda\'r sêr.</string>
     <string name="warm_welcome_slide3_no_sensors" translation_description="Fallback message on the third Warm Welcome slide when sensors are missing. Please do not change the &lt; and &gt; markup"><![CDATA[Mae\'n ymddangos bod eich dyfais yn colli\'r synwyryddion angenrheidiol sydd eu hangen ar gyfer olrhain awtomatig. Peidiwch â phoeni—gallwch chi ddal i archwilio\'r holl gosmws yn <b>Modd Llaw</b>!]]></string>
     <string name="warm_welcome_slide3_compass_calib" translation_description="Compass calibration advice on the third Warm Welcome slide. Please do not change the &lt; and &gt; markup"><![CDATA[I gadw pethau\'n gywir, chwifioch eich ffôn yn gyflym mewn <b>ffigur-8</b> bob hyn a hyn.]]></string>
     <string name="warm_welcome_skip">Hepgor</string>
@@ -415,7 +413,7 @@ cael ei osod.
     <string name="settings_section_sensors" translation_description="Preferences category heading for sensor settings">Synwyryddion</string>
     <string name="settings_section_other">Arall</string>
     <string name="enable_analytics">Anfon ystadegau defnydd</string>
-    <string name="enable_analytics_desc">Helpa wella Sky Map wrth anfon data anhysbys</string>
+    <string name="enable_analytics_desc">Helpa wella Marsad wrth anfon data anhysbys</string>
     <string name="settings_diagnostics_summary" translation_description="Summary for the settings row that opens the diagnostics screen, which shows technical sensor, location and performance readouts useful when reporting a problem">Manylion synhwyrydd, lleoliad a pherfformiad</string>
     <string name="settings_section_advanced" translation_description="Preferences category heading for advanced or experimental settings that most people will not need to change">Uwch</string>
     <string name="settings_renderer" translation_description="Preference title for choosing which graphics engine draws the sky map">Peiriant graffeg (beta)</string>
@@ -482,7 +480,7 @@ cael ei osod.
     <string name="diagnostics_button">Diagnosteg</string>
     <string name="settings_section_notifications" translation_description="Settings section header for notification preferences">Hysbysiadau</string>
     <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">
-    Dim ond am ddigwyddiadau awyr prin y mae Sky Map yn hysbysu, dim mwy nag unwaith y dydd. Mae popeth i ffwrdd nes i chi ei droi ymlaen.
+    Dim ond am ddigwyddiadau awyr prin y mae Marsad yn hysbysu, dim mwy nag unwaith y dydd. Mae popeth i ffwrdd nes i chi ei droi ymlaen.
     </string>
     <string name="settings_shower_alerts" translation_description="Preference title: notify on the evening a meteor shower reaches its annual peak">Uchafbwyntiau cawodydd meteorig</string>
     <string name="settings_shower_alerts_summary" translation_description="Explanation of the meteor-shower notification preference">Tua dwsin y flwyddyn, ar noson yr uchafbwynt</string>
@@ -490,25 +488,25 @@ cael ei osod.
     <string name="settings_eclipse_alerts_summary" translation_description="Explanation of the lunar-eclipse notification preference">Un rhybudd cyn i weddnewidiad lleuad ddechrau</string>
     <string name="settings_pass_alerts" translation_description="Preference title: notify shortly before a satellite passes overhead">Pasau lloerennau</string>
     <string name="settings_pass_alerts_summary" translation_description="Explanation of the satellite-pass notification preference">Un rhybudd cyn y pas amlycaf o\'r nos</string>
-    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Negeseuon o Sky Map</string>
+    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Negeseuon o Marsad</string>
     <string name="settings_announcements_summary" translation_description="Explanation of the announcements preference">
     Hysbysebion prin megis aurora gref neu blaned ddisglair. Fe\'u thesgir fel hysbysiad, yn teclyn Sky Tonight, neu pan fyddwch yn agor yr ap.
     </string>
     <string name="settings_tonight_digest" translation_description="Preference title: a single evening notification summarizing what\'s visible tonight">Crynodeb awyr heno</string>
     <string name="settings_tonight_digest_summary" translation_description="Explanation of the tonight-digest notification preference">Un crynodeb ar ôl machlud haul, wedi\u0027i hepgor ar nosweithiau tawel</string>
-    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Mae hysbysiadau wedi\u0027u blocio ar gyfer Sky Map</string>
+    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Mae hysbysiadau wedi\u0027u blocio ar gyfer Marsad</string>
     <string name="settings_notifications_blocked_action" translation_description="Hint under the blocked-notifications warning; tapping opens the system settings page">Tapiwch i\u0027w caniatáu yn y gosodiadau system</string>
     <string name="diagnostics_title">Diagnosteg</string>
     <string name="diagnostics_share" translation_description="Accessibility label for the diagnostics screen button that emails these details to the developers">Anfon at ddatblygwyr</string>
-    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Adroddiad diagnosteg Sky Map</string>
-    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Diagnosteg Sky Map. Disgrifiwch y broblem uwchben y llinell hon. ---</string>
+    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Adroddiad diagnosteg Marsad</string>
+    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Diagnosteg Marsad. Disgrifiwch y broblem uwchben y llinell hon. ---</string>
     <string name="diagnostics_section_recent_log" translation_description="Section heading, in the emailed diagnostics report only (not shown on screen), for the app's own recent log lines">Log Diweddar</string>
     <string name="diagnostics_section_general">Cyffredinol</string>
     <string name="diagnostics_device">Dyfais</string>
     <!-- tm:omitted name="diagnostics_phone_format" reason="identical_to_source" -->
     <string name="diagnostics_android_version">Fersiwn Android</string>
     <string name="diagnostics_ios_version" translation_description="Row label in the diagnostics screen for the iOS version on an iPhone. iOS is Apple\'s operating system name and stays as is">Fersiwn iOS</string>
-    <string name="diagnostics_sky_map_version">Fersiwn Sky Map</string>
+    <string name="diagnostics_sky_map_version">Fersiwn Marsad</string>
     <!-- tm:omitted name="diagnostics_sky_map_version_format" reason="identical_to_source" -->
     <string name="diagnostics_section_graphics" translation_description="Section heading in the diagnostics screen for graphics/GPU information">Graffeg</string>
     <string name="diagnostics_gl_renderer" translation_description="Row label in the diagnostics screen for the name of the graphics processor (GPU) drawing the sky">Rendrwr</string>
@@ -591,12 +589,12 @@ cael ei osod.
     <string name="calibration_accuracy_high">Calibradu: Da</string>
     <string name="calibration_accuracy_no_contact">Calibradu: Dim cyswllt</string>
     <string name="calibration_do_not_show_again">Peidio â dangos hyn eto</string>
-    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Mae synhwyrydd cwmpawd eich ffôn yn adrodd am galibro gwael. Mae symudiad y ffigwr-8 (<a href="%s">gwyliwch arddangosiad</a>) yn annog caledwedd eich ffôn i ailosod ei synhwyrydd cwmpawd — nid oes gan Sky Map unrhyw reolaeth dros y broses hon.<br/><br/><blockquote><b>Nid yw wedi\'i galibro yn golygu ei fod yn gywir.</b> Mae ystum y ffigwr-8 yn helpu i ailosod y synhwyrydd, ond ni all dynnu ymyrraeth oddi wrth wrthrychau metel cyfagos, dangosfyrddau ceir, neu gasys ffôn. Os yw\'r map yn dal i fod i ffwrdd ar ôl calibro, y ffynonellau allanol hynny yw\'r achos mwyaf tebygol — nid Sky Map.</blockquote>Symudwch i ardal agored i ffwrdd o fetel a rhowch gynnig arall arni.]]></string>
-    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Mae eich ffôn yn adrodd ei statws graddnodi cwmpawd fel y dangosir uchod.<br/><br/>Os oes angen, perfformiwch y symudiad ffigwr-8 (<a href="%s">gwyliwch arddangosiad</a>) i annog caledwedd eich ffôn i ail-raddnodi ei synhwyrydd cwmpawd.<br/><br/><blockquote><b>Pwysig:</b> mae graddnodi yn helpu\'r synhwyrydd i ailosod ei hun yn fewnol. Nid yw\'n golygu bod y cwmpawd o reidrwydd yn gywir! Gall ymyrraeth magnetig leol (gwrthrychau metel, dangosfyrddau ceir, casys ffôn) dal i achosi i gwmpawd eich ffôn anfon darlleniadau anghywir i Sky Map.</blockquote><b>Os nad yw\'r map yn dangos safleoedd yn gywir mae\'r broblem yn debygol o fod yn eich ffôn chi - nid Sky Map!</b>]]></string>
+    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Mae synhwyrydd cwmpawd eich ffôn yn adrodd am galibro gwael. Mae symudiad y ffigwr-8 (<a href="%s">gwyliwch arddangosiad</a>) yn annog caledwedd eich ffôn i ailosod ei synhwyrydd cwmpawd — nid oes gan Marsad unrhyw reolaeth dros y broses hon.<br/><br/><blockquote><b>Nid yw wedi\'i galibro yn golygu ei fod yn gywir.</b> Mae ystum y ffigwr-8 yn helpu i ailosod y synhwyrydd, ond ni all dynnu ymyrraeth oddi wrth wrthrychau metel cyfagos, dangosfyrddau ceir, neu gasys ffôn. Os yw\'r map yn dal i fod i ffwrdd ar ôl calibro, y ffynonellau allanol hynny yw\'r achos mwyaf tebygol — nid Marsad.</blockquote>Symudwch i ardal agored i ffwrdd o fetel a rhowch gynnig arall arni.]]></string>
+    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Mae eich ffôn yn adrodd ei statws graddnodi cwmpawd fel y dangosir uchod.<br/><br/>Os oes angen, perfformiwch y symudiad ffigwr-8 (<a href="%s">gwyliwch arddangosiad</a>) i annog caledwedd eich ffôn i ail-raddnodi ei synhwyrydd cwmpawd.<br/><br/><blockquote><b>Pwysig:</b> mae graddnodi yn helpu\'r synhwyrydd i ailosod ei hun yn fewnol. Nid yw\'n golygu bod y cwmpawd o reidrwydd yn gywir! Gall ymyrraeth magnetig leol (gwrthrychau metel, dangosfyrddau ceir, casys ffôn) dal i achosi i gwmpawd eich ffôn anfon darlleniadau anghywir i Marsad.</blockquote><b>Os nad yw\'r map yn dangos safleoedd yn gywir mae\'r broblem yn debygol o fod yn eich ffôn chi - nid Marsad!</b>]]></string>
     <string name="calibration_low_accuracy_toast">Mae cwmpawd eich ffôn yn adrodd cywirdeb isel</string>
     <string name="calibration_complete_toast" translation_description="Toast shown when the compass reaches high accuracy and the auto-opened calibration screen closes itself">Cywirdeb uchel i synwyryddion</string>
     <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">
-    Nid oes gan y ddyfais hon unrhyw gwmpawd neu synwyryddion cynnig, felly ni all Sky Map ddilyn lle rydych chi\u0027n ei bwyntio. Llusgwch y map â llaw yn lle hynny.
+    Nid oes gan y ddyfais hon unrhyw gwmpawd neu synwyryddion cynnig, felly ni all Marsad ddilyn lle rydych chi\u0027n ei bwyntio. Llusgwch y map â llaw yn lle hynny.
     </string>
     <string name="no_sensor_warning_dismiss">Iawn</string>
     <string name="hud_alignment_reset_message" translation_description="Snackbar confirming the sensor-alignment correction was cleared; shown with an Undo action.">Cywiriad aliniad wedi\'i ailosod</string>
@@ -683,7 +681,7 @@ cael ei osod.
     <string name="tonight_trailing_pass_peak" translation_description="Small trailing note on a satellite pass row. %1$d is the peak altitude in degrees, %2$.1f is a brightness magnitude.">Uchafbwynt %1$d°, mag %2$.1f</string>
     <string name="tonight_sheet_title" translation_description="Title of the sheet listing what is worth seeing in tonight\'s sky">Heno</string>
     <string name="tonight_button" translation_description="Map-screen menu item that opens the Tonight sheet: what is worth seeing in tonight\'s sky">Heno</string>
-    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">Gan dîm Sky Map</string>
+    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">Gan dîm Marsad</string>
     <string name="tonight_widget_header" translation_description="Small header label on the tonight widget; %1$s is a short date like \'Wed 30 Jul\'">Heno · %1$s</string>
     <string name="tonight_widget_sun_times" translation_description="Header line on the tonight widget; %1$s is the sunset time, %2$s the time the sky becomes fully dark">haul yn machlud %1$s · tywyll %2$s</string>
     <string name="tonight_widget_sunset_only" translation_description="Header fragment when only the sunset time is known; %1$s is the sunset time">haul yn machlud %1$s</string>

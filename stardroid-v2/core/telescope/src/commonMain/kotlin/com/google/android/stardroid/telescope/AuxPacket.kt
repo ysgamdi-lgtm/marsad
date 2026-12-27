@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 Penterakt LLC.
+ * Copyright (c) 2026 YSGAMDI@ (Marsad).
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -38,6 +38,9 @@ object AuxCommand {
     const val MC_MOVE_POS = 0x24
     const val MC_MOVE_NEG = 0x25
     const val GET_VER = 0xFE
+
+    /** To [AuxDevice.BATTERY]: power state, level and voltage. */
+    const val BAT_GET_VOLTAGE = 0x10
 }
 
 /**

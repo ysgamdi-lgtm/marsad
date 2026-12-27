@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 Penterakt LLC.
+ * Copyright (c) 2026 YSGAMDI@ (Marsad).
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -26,6 +26,7 @@ interface AuxTransport {
     fun close()
 }
 
+/** The mount did not answer a command, even when asked again: the link is as good as gone. */
 class AuxTimeoutException(message: String) : Exception(message)
 
 /** The two motor axes of an alt-azimuth mount. */
@@ -41,20 +42,33 @@ enum class Axis(val device: Int) {
 class AuxMount(
     private val transport: AuxTransport,
     private val replyTimeoutMs: Int = 1500,
+    private val attempts: Int = 2,
     private val clockMs: () -> Long,
 ) {
     private val parser = AuxStreamParser()
     private val readBuffer = ByteArray(512)
 
-    /** Sends [packet] and returns the motor's reply to it (same command, back to us). */
+    /**
+     * Sends [packet] and returns the motor's reply to it (same command, back to us). A reply lost
+     * on the way is asked for again: every command here sets or reads an absolute value, so
+     * repeating one is harmless.
+     */
     fun request(packet: AuxPacket): AuxPacket {
+        repeat(attempts) {
+            requestOnce(packet, replyTimeoutMs)?.let { return it }
+        }
+        throw AuxTimeoutException("No reply to $packet")
+    }
+
+    private fun requestOnce(
+        packet: AuxPacket,
+        timeoutMs: Int,
+    ): AuxPacket? {
         transport.write(packet.encode())
-        val deadline = clockMs() + replyTimeoutMs
+        val deadline = clockMs() + timeoutMs
         while (true) {
             val remaining = (deadline - clockMs()).toInt()
-            if (remaining <= 0) {
-                throw AuxTimeoutException("No reply to $packet")
-            }
+            if (remaining <= 0) return null
             val n = transport.read(readBuffer, remaining)
             if (n <= 0) continue
             for (reply in parser.feed(readBuffer, n)) {
@@ -129,6 +143,15 @@ class AuxMount(
         request(AuxPacket(AuxDevice.APP, axis.device, cmd, AuxPacket.bytesOf(units, 3)))
     }
 
+    /**
+     * The battery's state, or `null` if nothing sensible comes back. Only some mounts have a
+     * battery controller, so silence here says nothing about the link; it is asked once, briefly.
+     */
+    fun battery(): BatteryStatus? {
+        val question = AuxPacket(AuxDevice.APP, AuxDevice.BATTERY, AuxCommand.BAT_GET_VOLTAGE)
+        return requestOnce(question, BATTERY_TIMEOUT_MS)?.let { BatteryStatus.parse(it.data) }
+    }
+
     fun stopAll() {
         for (axis in Axis.entries) {
             runCatching { setRate(axis, 0.0) }
@@ -140,6 +163,7 @@ class AuxMount(
 
     companion object {
         const val STEPS_PER_REV = 16_777_216
+        private const val BATTERY_TIMEOUT_MS = 700
 
         fun stepsToDeg(steps: Int): Double = (steps.toDouble() / STEPS_PER_REV) * 360.0
 

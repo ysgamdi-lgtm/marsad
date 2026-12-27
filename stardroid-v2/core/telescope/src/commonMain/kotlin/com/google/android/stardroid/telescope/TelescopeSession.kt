@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 Penterakt LLC.
+ * Copyright (c) 2026 YSGAMDI@ (Marsad).
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -17,6 +17,9 @@ class TargetNotReachableException(val reason: Reason) : Exception(reason.name) {
 }
 
 class CancelledException : Exception("cancelled")
+
+/** The mount answers, but has not reached the target in any reasonable time. */
+class SlewTimeoutException : Exception("slew did not finish")
 
 /**
  * A connected alt-az GoTo mount plus its alignment: everything the UI asks for, as blocking calls.
@@ -49,6 +52,9 @@ class TelescopeSession(
 
     fun firmware(): String = mount.version(Axis.AZM)
 
+    /** `null` when the mount has no battery to report on, or did not answer this time. */
+    fun battery(): BatteryStatus? = mount.battery()
+
     fun encoder(): AltAz = AltAz(mount.positionDeg(Axis.AZM), wrap180(mount.positionDeg(Axis.ALT)))
 
     /** Where the telescope points, as J2000 RA/Dec; `null` before any alignment star. */
@@ -59,7 +65,12 @@ class TelescopeSession(
     }
 
     /** Apparent alt-az of [target] right now. */
-    fun skyPosition(target: Equatorial): AltAz = SkyMath.apparentAltAz(target, clockMs(), site)
+    fun skyPosition(target: SkyTarget): AltAz = skyPosition(target, clockMs())
+
+    private fun skyPosition(
+        target: SkyTarget,
+        epochMs: Long,
+    ): AltAz = SkyMath.apparentAltAz(target.positionAt(epochMs, site), epochMs, site)
 
     /**
      * Adds an alignment star: the user has centred [target] in the eyepiece. Returns the new
@@ -67,7 +78,7 @@ class TelescopeSession(
      */
     fun addAlignmentStar(
         name: String,
-        target: Equatorial,
+        target: SkyTarget,
     ): MountModel {
         stopTracking()
         val point = AlignmentPoint(name, skyPosition(target), encoder())
@@ -91,12 +102,24 @@ class TelescopeSession(
     }
 
     /**
+     * Carries on from [previous] after the link dropped and came back: same alignment, same hand
+     * nudge. The mount keeps its encoders while it has power, so both still hold.
+     */
+    fun resumeFrom(previous: TelescopeSession) {
+        site = previous.site
+        points.clear()
+        points += previous.points
+        model = previous.model
+        trackOffset = previous.trackOffset
+    }
+
+    /**
      * Slews to [target] and leaves the mount tracking it via [trackStep]. A fast slew gets
      * close, then a slow one lands on where the target has moved to in the meantime.
      * [requireAlignment] is relaxed for alignment stars, which only need the rough model.
      */
     fun goTo(
-        target: Equatorial,
+        target: SkyTarget,
         requireAlignment: Boolean = true,
         cancelled: () -> Boolean = { false },
     ) {
@@ -138,7 +161,7 @@ class TelescopeSession(
                 throw CancelledException()
             }
             if (mount.isSlewDone(Axis.AZM) && mount.isSlewDone(Axis.ALT)) return
-            if (clockMs() > deadline) throw AuxTimeoutException("slew did not finish")
+            if (clockMs() > deadline) throw SlewTimeoutException()
             sleepMs(POLL_MS)
         }
     }
@@ -147,7 +170,7 @@ class TelescopeSession(
      * One tracking update for [target]: drives both axes at the rates that follow it, plus a
      * small correction toward where it should be now. Call about once a second.
      */
-    fun trackStep(target: Equatorial) {
+    fun trackStep(target: SkyTarget) {
         val now = clockMs()
         val here = encoderTarget(target, now)
         val later = encoderTarget(target, now + RATE_DT_MS)
@@ -162,7 +185,7 @@ class TelescopeSession(
     }
 
     /** Keeps tracking [target] from where the scope now points (after a hand correction). */
-    fun holdCurrentOffset(target: Equatorial) {
+    fun holdCurrentOffset(target: SkyTarget) {
         val modelled = model.skyToEncoder(skyPosition(target))
         val current = encoder()
         trackOffset =
@@ -171,10 +194,10 @@ class TelescopeSession(
 
     /** Where the encoders should read for [target] at [epochMs], with the hand nudge. */
     private fun encoderTarget(
-        target: Equatorial,
+        target: SkyTarget,
         epochMs: Long,
     ): AltAz {
-        val e = model.skyToEncoder(SkyMath.apparentAltAz(target, epochMs, site))
+        val e = model.skyToEncoder(skyPosition(target, epochMs))
         return AltAz(wrap360(e.azDeg + trackOffset.azDeg), e.altDeg + trackOffset.altDeg)
     }
 
@@ -197,15 +220,19 @@ class TelescopeSession(
 
     fun abort() = mount.stopAll()
 
+    /** Stops the motors and hangs up. */
     fun close() {
         runCatching { abort() }
         mount.close()
     }
 
+    /** Hangs up only: for a link that is already dead, or a mount that should keep tracking. */
+    fun closeLink() = mount.close()
+
     /** Angular distance from [target] to where the scope points, degrees; `null` if unknown. */
-    fun offsetFrom(target: Equatorial): Double? {
+    fun offsetFrom(target: SkyTarget): Double? {
         val p = pointing() ?: return null
-        return SkyMath.separationDeg(p.toVector(), target.toVector())
+        return SkyMath.separationDeg(p.toVector(), target.positionAt(clockMs(), site).toVector())
     }
 
     companion object {
@@ -220,6 +247,18 @@ class TelescopeSession(
         // Corrections above this are a slew, not tracking.
         private const val MAX_CORR = 0.25
         private const val MAX_RATE_ARCSEC = 3.0 * 3600
+
+        /**
+         * Whether the mount lost power while we were away: its encoders restart from zero, which
+         * makes any earlier alignment meaningless.
+         */
+        fun lostPower(
+            before: AltAz,
+            after: AltAz,
+        ): Boolean {
+            val zero = AltAz(0.0, 0.0)
+            return near(after, zero, 0.02) && !near(before, zero, 0.5)
+        }
 
         /** True if [a] and [b] are within [toleranceDeg] in both axes. */
         fun near(

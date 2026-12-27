@@ -1,5 +1,21 @@
 # NOTICE
 
+**Marsad: Sky Observatory (مرصد السماء)**, a modified version of Sky Map v2
+
+- Marsad's additions and changes: Copyright © 2026 YSGAMDI@
+- Based on Sky Map v2 at commit `5a02730` of
+  [sky-map-team/stardroid](https://github.com/sky-map-team/stardroid),
+  Copyright © 2026 Penterakt LLC and the Sky Map contributors
+
+Modified since December 2026. The main changes: the Arabic-first interface, Celestron telescope control over
+WiFi (`core/telescope` and the app's `telescope` package), the telescope battery, a new name,
+icon and artwork, and removal of Sky Map's reserved brand assets. Everything stays under GPLv3.
+Marsad is not affiliated with or endorsed by Penterakt LLC, Sky Map or Celestron.
+
+The original Sky Map notice follows.
+
+---
+
 Sky Map v2
 
 Copyright © 2026 Penterakt LLC and the Sky Map contributors.

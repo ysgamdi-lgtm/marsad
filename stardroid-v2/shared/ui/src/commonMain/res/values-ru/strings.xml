@@ -147,20 +147,18 @@
     <string name="support_button">Поддержать</string>
 
     <!-- Экран поддержки проекта -->
-    <string name="support_screen_title">Поддержать Sky Map</string>
-    <string name="support_intro">Sky Map — бесплатное приложение с открытым исходным кодом, и таким оно останется. Если оно вам нравится, вот несколько способов помочь.</string>
-    <string name="support_star_title">Поставить звезду Sky Map на GitHub</string>
+    <string name="support_screen_title">Поддержать Marsad</string>
+    <string name="support_intro">Marsad — бесплатное приложение с открытым исходным кодом, и таким оно останется. Если оно вам нравится, вот несколько способов помочь.</string>
+    <string name="support_star_title">Поставить звезду Marsad на GitHub</string>
     <string name="support_star_desc">Это помогает другим людям найти приложение.</string>
     <string name="support_issues_title">Сообщить о проблеме или предложить идею</string>
     <string name="support_issues_desc">Создать задачу (issue) на GitHub.</string>
-    <string name="support_rate_title">Оценить Sky Map</string>
+    <string name="support_rate_title">Оценить Marsad</string>
     <string name="support_rate_desc">Отзыв в магазине приложений помогает другим любителям неба нас найти.</string>
     <string name="support_share_title">Рассказать другу</string>
-    <string name="support_share_desc">Поделитесь Sky Map с тем, кто любит ночное небо.</string>
-    <string name="support_bmac_title">Купить нам кофе</string>
-    <string name="support_bmac_desc">Небольшой добровольный вклад в расходы на разработку.</string>
+    <string name="support_share_desc">Поделитесь Marsad с тем, кто любит ночное небо.</string>
     <string name="support_tip_title">Оставить чаевые</string>
-    <string name="support_tip_desc">Разовая добровольная благодарность в счёт расходов на разработку. Sky Map остаётся бесплатным в любом случае.</string>
+    <string name="support_tip_desc">Разовая добровольная благодарность в счёт расходов на разработку. Marsad остаётся бесплатным в любом случае.</string>
     <string name="tip_mercury">Меркурий</string>
     <string name="tip_mars">Марс</string>
     <string name="tip_jupiter">Юпитер</string>
@@ -168,8 +166,8 @@
     <string name="support_tip_pending">Ваши чаевые ждут подтверждения. Спасибо!</string>
     <string name="support_tip_failed">Покупка не прошла. Попробуйте позже.</string>
     <string name="support_privacy_title">Политика конфиденциальности</string>
-    <string name="support_privacy_desc">Что собирает Sky Map и как от этого отказаться.</string>
-    <string name="support_share_message">Вы пробовали Sky Map? Это бесплатный планетарий с открытым исходным кодом для вашего телефона: %1$s</string>
+    <string name="support_privacy_desc">Что собирает Marsad и как от этого отказаться.</string>
+    <string name="support_share_message">Вы пробовали Marsad? Это бесплатный планетарий с открытым исходным кодом для вашего телефона: %1$s</string>
     <string name="support_thanks_html"><![CDATA[
 <h2>Спасибо</h2>
 <h3>Нас поддержали</h3>
@@ -305,7 +303,7 @@
     <string name="location_map_unavailable">Карта недоступна</string>
     <string name="location_map_content_description">Карта вашего текущего местоположения</string>
     <string name="location_permission_dialog_title">Местоположение (необязательно)</string>
-    <string name="location_permission_dialog_message">Sky Map использует ваше приблизительное местоположение, чтобы показывать правильное ночное небо. Это разрешение необязательно: можно отказаться и ввести местоположение вручную или решить позже. Если решить позже, карта будет неточной, пока местоположение не задано.</string>
+    <string name="location_permission_dialog_message">Marsad использует ваше приблизительное местоположение, чтобы показывать правильное ночное небо. Это разрешение необязательно: можно отказаться и ввести местоположение вручную или решить позже. Если решить позже, карта будет неточной, пока местоположение не задано.</string>
     <string name="location_permission_grant">Разрешить</string>
     <string name="location_permission_enter_manually">Ввести вручную</string>
     <string name="location_permission_later">Позже</string>
@@ -372,7 +370,7 @@
     <string name="warm_welcome_card_distance">6500 световых лет</string>
     <string name="warm_welcome_card_size">11 световых лет в поперечнике</string>
     <string name="warm_welcome_slide3_title">Датчики и калибровка</string>
-    <string name="warm_welcome_slide3_desc">Sky Map использует датчики вашего телефона, чтобы совместить карту со звёздами.</string>
+    <string name="warm_welcome_slide3_desc">Marsad использует датчики вашего телефона, чтобы совместить карту со звёздами.</string>
     <string name="warm_welcome_slide3_no_sensors"><![CDATA[Похоже, на вашем устройстве нет датчиков, необходимых для автоматического слежения. Не беда — вы можете исследовать весь космос в <b>ручном режиме</b>!]]></string>
     <string name="warm_welcome_slide3_compass_calib"><![CDATA[Чтобы всё оставалось точным, время от времени «рисуйте» телефоном в воздухе <b>восьмёрку</b>.]]></string>
     <string name="warm_welcome_skip">Пропустить</string>
@@ -389,7 +387,7 @@
     <string name="settings_section_sensors">Датчики</string>
     <string name="settings_section_other">Прочее</string>
     <string name="enable_analytics">Отправлять статистику использования</string>
-    <string name="enable_analytics_desc">Помогите сделать Sky Map лучше: отправляйте анонимные данные в Google Analytics</string>
+    <string name="enable_analytics_desc">Помогите сделать Marsad лучше: отправляйте анонимные данные в Google Analytics</string>
     <string name="settings_diagnostics_summary">Данные датчиков, местоположения и производительности</string>
     <string name="settings_section_advanced">Расширенные</string>
     <string name="settings_renderer">Графический движок (бета)</string>
@@ -443,32 +441,32 @@
 
     <!-- Уведомления -->
     <string name="settings_section_notifications">Уведомления</string>
-    <string name="settings_notifications_intro">Sky Map уведомляет только о редких небесных событиях, не чаще раза в день. Всё выключено, пока вы сами не включите.</string>
+    <string name="settings_notifications_intro">Marsad уведомляет только о редких небесных событиях, не чаще раза в день. Всё выключено, пока вы сами не включите.</string>
     <string name="settings_shower_alerts">Максимумы метеорных потоков</string>
     <string name="settings_shower_alerts_summary">Около десятка раз в год, вечером в день максимума</string>
     <string name="settings_eclipse_alerts">Лунные затмения</string>
     <string name="settings_eclipse_alerts_summary">Одно уведомление перед началом лунного затмения</string>
     <string name="settings_pass_alerts">Пролёты спутников</string>
     <string name="settings_pass_alerts_summary">Одно уведомление перед лучшим видимым пролётом за ночь</string>
-    <string name="settings_announcements">Сообщения от Sky Map</string>
+    <string name="settings_announcements">Сообщения от Marsad</string>
     <string name="settings_announcements_summary">Редкие предупреждения — например, о сильном полярном сиянии или яркой планете. Показываются как уведомление, в виджете «Небо сегодня» или при открытии приложения.</string>
     <string name="settings_tonight_digest">Обзор неба на сегодня</string>
     <string name="settings_tonight_digest_summary">Одна сводка после заката; в спокойные ночи пропускается</string>
-    <string name="settings_notifications_blocked">Уведомления для Sky Map заблокированы</string>
+    <string name="settings_notifications_blocked">Уведомления для Marsad заблокированы</string>
     <string name="settings_notifications_blocked_action">Нажмите, чтобы разрешить их в настройках системы</string>
 
     <!-- Диагностика -->
     <string name="diagnostics_title">Диагностика</string>
     <string name="diagnostics_share">Отправить разработчикам</string>
-    <string name="diagnostics_share_subject">Отчёт диагностики Sky Map</string>
-    <string name="diagnostics_report_header">--- Диагностика Sky Map. Опишите проблему выше этой строки. ---</string>
+    <string name="diagnostics_share_subject">Отчёт диагностики Marsad</string>
+    <string name="diagnostics_report_header">--- Диагностика Marsad. Опишите проблему выше этой строки. ---</string>
     <string name="diagnostics_section_recent_log">Свежий журнал</string>
     <string name="diagnostics_section_general">Общие</string>
     <string name="diagnostics_device">Устройство</string>
     <string name="diagnostics_phone_format">%1$s (%2$s) %3$s</string>
     <string name="diagnostics_android_version">Версия Android</string>
     <string name="diagnostics_ios_version">Версия iOS</string>
-    <string name="diagnostics_sky_map_version">Версия Sky Map</string>
+    <string name="diagnostics_sky_map_version">Версия Marsad</string>
     <string name="diagnostics_section_graphics">Графика</string>
     <string name="diagnostics_gl_renderer">Рендерер</string>
     <string name="diagnostics_gl_version">OpenGL</string>
@@ -536,7 +534,6 @@
     <!-- Галерея, заставка, общие кнопки -->
     <string name="gallery_title">Галерея неба</string>
     <string name="gallery_back">Назад</string>
-    <string name="app_name">Карта звёздного неба</string>
     <string name="splash_version">v%1$s</string>
     <string name="splash_dismiss">Закрыть</string>
     <string name="snackbar_action_open">Открыть</string>
@@ -554,22 +551,22 @@
     <string name="calibration_do_not_show_again">Больше не показывать</string>
     <string name="calibration_what_to_do"><![CDATA[
 Датчик компаса вашего телефона сообщает о плохой калибровке. Движение «восьмёркой» (<a href="%s">посмотрите демонстрацию</a>) побуждает аппаратную часть телефона
-сбросить показания датчика компаса — Sky Map не управляет этим процессом.<br/><br/>
+сбросить показания датчика компаса — Marsad не управляет этим процессом.<br/><br/>
 <blockquote><b>Откалиброван — не значит точен.</b> Жест «восьмёркой» помогает сбросить датчик, но не может устранить помехи от находящихся рядом металлических предметов,
-панелей автомобиля или чехлов телефона. Если после калибровки карта всё равно врёт, вероятнее всего дело в этих внешних источниках, а не в Sky Map.</blockquote>
+панелей автомобиля или чехлов телефона. Если после калибровки карта всё равно врёт, вероятнее всего дело в этих внешних источниках, а не в Marsad.</blockquote>
 Отойдите на открытое место подальше от металла и попробуйте снова.
 ]]></string>
     <string name="calibration_what_to_do_user"><![CDATA[
 Ваш телефон сообщает состояние калибровки компаса, показанное выше.<br/><br/>
 При необходимости выполните движение «восьмёркой» (<a href="%s">посмотрите демонстрацию</a>), чтобы побудить аппаратную часть телефона перекалибровать датчик компаса.<br/><br/>
 <blockquote><b>Важно:</b> калибровка помогает датчику сброситься изнутри. Это не значит, что компас обязательно точен!
-Местные магнитные помехи (металлические предметы, панели автомобиля, чехлы телефона) всё равно могут приводить к тому, что компас телефона передаёт в Sky Map
+Местные магнитные помехи (металлические предметы, панели автомобиля, чехлы телефона) всё равно могут приводить к тому, что компас телефона передаёт в Marsad
 неточные показания.</blockquote>
-<b>Если карта показывает положения неправильно, проблема, скорее всего, в телефоне, а не в Sky Map!</b>
+<b>Если карта показывает положения неправильно, проблема, скорее всего, в телефоне, а не в Marsad!</b>
 ]]></string>
     <string name="calibration_low_accuracy_toast">Компас вашего телефона сообщает о низкой точности</string>
     <string name="calibration_complete_toast">Датчики вышли на высокую точность</string>
-    <string name="no_sensor_warning">На этом устройстве нет компаса и датчиков движения, поэтому Sky Map не может следовать за тем, куда вы его направляете. Перетаскивайте карту вручную.</string>
+    <string name="no_sensor_warning">На этом устройстве нет компаса и датчиков движения, поэтому Marsad не может следовать за тем, куда вы его направляете. Перетаскивайте карту вручную.</string>
     <string name="no_sensor_warning_dismiss">ОК</string>
 
     <!-- Всплывающие сообщения -->

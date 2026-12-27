@@ -28,18 +28,7 @@
 # work and undermines the notices around it. When unsure, do not put it in [arr].
 
 
-[arr]
-# Brand identity. Original Penterakt LLC artwork, All Rights Reserved.
-# These are the files a clone would have to copy to pass itself off as Sky Map, and the
-# basis for a store takedown when one does.
-
-# The iOS app icon: the same launcher artwork, flattened to an opaque 1024x1024 PNG.
-ios/SkyMap/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png
-
-# iOS version-banner portrait. iOS names its releases independently of Android, so it has its
-# own file, not assets/splash/splash.png. A photograph (Izzie, 2.1.0; GDC before that), copyright Penterakt LLC;
-# All Rights Reserved.
-ios/SkyMap/Resources/splash/splash.png
+# Marsad ships no [arr] files: Sky Map's reserved brand artwork (Penterakt LLC) was removed.
 
 [gpl]
 # Functional UI artwork drawn for Sky Map and released under GPLv3 with the source.

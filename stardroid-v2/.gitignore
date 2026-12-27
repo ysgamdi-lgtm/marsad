@@ -41,3 +41,6 @@ GoogleService-Info*.plist
 # Fastlane's Bundler install (bundle config + vendored gems)
 /.bundle/
 /vendor/
+
+# Signed APKs (tools/marsad/release.py)
+/dist/

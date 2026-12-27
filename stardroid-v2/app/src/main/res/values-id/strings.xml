@@ -28,8 +28,8 @@
 
     <!-- Through-camera (AR) mode (camera-ar-mode.md, D64). -->
     <string name="share_chooser_title" translation_description="Title of the system share sheet when sharing a captured sky image.">Bagikan langit ini</string>
-    <string name="share_invitation" translation_description="Short invitation stamped on the footer of shared sky images, above the store link.">Alam semesta dalam genggaman Anda — dapatkan Sky Map gratis</string>
-    <string name="share_text" translation_description="Text accompanying a shared sky image in apps that accept both an image and text. %1$s is the app-store link.">Alam semesta dalam genggaman Anda — dapatkan Sky Map gratis: %1$s</string>
+    <string name="share_invitation" translation_description="Short invitation stamped on the footer of shared sky images, above the store link.">Alam semesta dalam genggaman Anda — dapatkan Marsad gratis</string>
+    <string name="share_text" translation_description="Text accompanying a shared sky image in apps that accept both an image and text. %1$s is the app-store link.">Alam semesta dalam genggaman Anda — dapatkan Marsad gratis: %1$s</string>
     <!-- tm:omitted name="share_store_link" reason="identical_to_source" -->
     <string name="share_layout_overlay" translation_description="Caption of the share-layout choice that draws the star map over the camera photo, as seen on screen.">Hamparan</string>
     <string name="share_layout_side_by_side" translation_description="Caption of the share-layout choice that puts the camera photo and the star map next to each other.">Berdampingan</string>
@@ -80,7 +80,7 @@
     <string name="moon_widget_promo_add" translation_description="Button that adds the moon-phase widget to the home screen via the system dialog">Tambahkan widget</string>
     <string name="moon_widget_pin_unsupported_title" translation_description="Title of the fallback dialog when the launcher cannot add widgets directly">Tambahkan widget dari layar utama Anda</string>
     <string name="moon_widget_pin_unsupported_body" translation_description="Body of the fallback dialog explaining how to add the widget manually">
-    Peluncur Anda tidak mendukung penambahan widget dari aplikasi. Sentuh dan tahan layar beranda Anda, pilih Widget, lalu temukan Sky Map.
+    Peluncur Anda tidak mendukung penambahan widget dari aplikasi. Sentuh dan tahan layar beranda Anda, pilih Widget, lalu temukan Marsad.
     </string>
     <string name="moon_widget_pin_unsupported_ok" translation_description="Confirmation button of the manual widget-adding instructions dialog">Mengerti</string>
     <string name="moon_widget_preview_illumination" translation_description="Representative illumination line shown in the widget picker\'s preview of the moon-phase widget">83% teriluminasi</string>
@@ -101,7 +101,7 @@
     <string name="countdown_widget_preview_name" translation_description="Representative event name shown in the widget picker\'s preview of the countdown widget">Puncak Perseid</string>
 
     <!-- Sky-event notifications (D77). -->
-    <string name="channel_announcements_name" translation_description="Notification channel name for occasional messages from the Sky Map team">Pesan dari Sky Map</string>
+    <string name="channel_announcements_name" translation_description="Notification channel name for occasional messages from the Sky Map team">Pesan dari Marsad</string>
     <string name="channel_announcements_description" translation_description="Notification channel description for occasional messages from the Sky Map team">Informasi penting jarang tentang peristiwa langit penting</string>
     <string name="channel_showers_name" translation_description="Name of the meteor-shower notification channel, shown in the system\'s notification settings">Puncak hujan meteor</string>
     <string name="channel_showers_description" translation_description="Description of the meteor-shower notification channel in the system\'s notification settings">Sekitar selusin setahun, pada malam puncak</string>

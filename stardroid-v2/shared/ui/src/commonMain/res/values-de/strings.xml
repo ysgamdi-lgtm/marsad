@@ -109,7 +109,7 @@
     </string>
     <string name="layer_help_hud" translation_description="Long-press explanation of the pointing readout toggle.">Eine Anzeige, wohin dein Handy zeigt: Kompassrichtung und Höhe.</string>
     <string name="layer_help_camera" translation_description="Long-press explanation of the through-camera toggle.">
-    Zeigt das Live-Kamerabild hinter Sky Map, sodass die eingezeichnete Himmelskarte über die reale Welt gelegt wird. Erfordert Bewegungssensoren.
+    Zeigt das Live-Kamerabild hinter Marsad, sodass die eingezeichnete Himmelskarte über die reale Welt gelegt wird. Erfordert Bewegungssensoren.
     </string>
     <string name="layer_help_options_solar_system" translation_description="Long-press note listing what can be customized on the solar system layer.">
     Scheibengröße: wie groß Sonne, Mond und Planeten gezeichnet werden.
@@ -171,23 +171,21 @@ Linienhelligkeit: normal, hell oder am hellsten für Dämmerung, Tageslicht oder
     <string name="whats_new_button" translation_description="Map-screen menu item that opens the What's New and Credits screen">Was ist neu</string>
     <!-- tm:omitted name="widgets_button" reason="identical_to_source" -->
     <string name="support_button" translation_description="Map-screen menu item that opens the screen listing ways to support Sky Map">Unterstützen</string>
-    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Sky Map unterstützen</string>
+    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Marsad unterstützen</string>
     <string name="support_intro" translation_description="Opening paragraph of the Support screen. Sky Map is a free, open-source app.">
-    Sky Map ist kostenlos und Open Source, und das wird auch so bleiben. Wenn es dir gefällt, gibt es hier einige Möglichkeiten zu helfen.
+    Marsad ist kostenlos und Open Source, und das wird auch so bleiben. Wenn es dir gefällt, gibt es hier einige Möglichkeiten zu helfen.
     </string>
-    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">Gib Sky Map einen Stern auf GitHub</string>
+    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">Gib Marsad einen Stern auf GitHub</string>
     <string name="support_star_desc" translation_description="Support screen row description: starring helps other people find the app">Das hilft anderen dabei, die App zu finden.</string>
     <string name="support_issues_title" translation_description="Support screen row: report a problem or suggest an idea on GitHub">Problem melden oder Idee vorschlagen</string>
     <string name="support_issues_desc" translation_description="Support screen row description: opens the issue tracker on GitHub">Öffne ein Ticket auf GitHub.</string>
-    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Sky Map bewerten</string>
+    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Marsad bewerten</string>
     <string name="support_rate_desc" translation_description="Support screen row description: a store review helps other stargazers find the app">Eine Bewertung im Store hilft anderen Sternenfreunden, uns zu finden.</string>
     <string name="support_share_title" translation_description="Support screen row: share the app with a friend">Freunden weiterempfehlen</string>
-    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">Teile Sky Map mit jemandem, der den Nachthimmel liebt.</string>
-    <string name="support_bmac_title" translation_description="Support screen row: make a small voluntary donation on the Buy Me a Coffee website">Spendier uns einen Kaffee</string>
-    <string name="support_bmac_desc" translation_description="Support screen row description: donations are optional">Ein kleiner, optionaler Beitrag für die Entwicklungskosten.</string>
+    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">Teile Marsad mit jemandem, der den Nachthimmel liebt.</string>
     <string name="support_tip_title" translation_description="iOS Support screen row title: leave a one-time voluntary tip for the developer, paid through the App Store">Trinkgeld geben</string>
     <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">
-    Ein einmaliges, freiwilliges Dankeschön für die Entwicklungskosten. Sky Map bleibt so oder so kostenlos.
+    Ein einmaliges, freiwilliges Dankeschön für die Entwicklungskosten. Marsad bleibt so oder so kostenlos.
     </string>
     <string name="tip_mercury" translation_description="Name of the smallest tip amount, a planet name used as a button label next to the price. Mercury, the smallest planet">Merkur</string>
     <!-- tm:omitted name="tip_mars" reason="identical_to_source" -->
@@ -196,9 +194,9 @@ Linienhelligkeit: normal, hell oder am hellsten für Dämmerung, Tageslicht oder
     <string name="support_tip_pending" translation_description="Shown when a tip purchase is waiting for approval, for example from a family organizer">Dein Trinkgeld wartet auf Freigabe. Vielen Dank!</string>
     <string name="support_tip_failed" translation_description="Shown when a tip purchase did not go through">Der Kauf wurde nicht abgeschlossen. Bitte versuche es später noch einmal.</string>
     <string name="support_privacy_title" translation_description="Support screen row title: opens the privacy policy web page">Datenschutzbestimmungen</string>
-    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Was Sky Map sammelt und wie du widersprechen kannst.</string>
+    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Was Marsad sammelt und wie du widersprechen kannst.</string>
     <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">
-    Hast du Sky Map ausprobiert? Es ist ein kostenloses Open-Source-Planetarium für dein Handy: %1$s
+    Hast du Marsad ausprobiert? Es ist ein kostenloses Open-Source-Planetarium für dein Handy: %1$s
     </string>
     <string name="support_thanks_html" translation_description="HTML section at the bottom of the Support screen thanking donors and open-source contributors. %1$s is a list of donor names and %2$s a list of contributor names. Please do not change the &lt; and &gt; markup or the placeholders."><![CDATA[<h2>Danke</h2> <h3>Unterstützer</h3> <p>%1$s</p> <h3>Open-Source-Mitwirkende</h3> <p>%2$s</p> <p>Die neuesten Mitwirkenden findest du auf <a href="https://github.com/sky-map-team/stardroid/graphs/contributors">GitHub</a>.</p>]]></string>
     <string name="layer_param_disc_size">Scheibengröße</string>
@@ -328,7 +326,7 @@ Linienhelligkeit: normal, hell oder am hellsten für Dämmerung, Tageslicht oder
     <string name="location_map_content_description" translation_description="Accessibility description of the static map image showing the current location of the user">Karte deines aktuellen Standorts</string>
     <string name="location_permission_dialog_title" translation_description="Title of the dialog that requests location permission from the user. The permission is optional - the app works fully without it - and the title must not imply otherwise">Standort (Optional)</string>
     <string name="location_permission_dialog_message" translation_description="Body text of the dialog requesting location permission, explaining why the app uses it, that it is optional, and what happens without it">
-    Sky Map verwendet deinen ungefähren Standort, um den korrekten Nachthimmel anzuzeigen. Diese Berechtigung ist optional – du kannst sie ablehnen und deinen Standort stattdessen manuell eingeben oder später entscheiden. Wenn du später entscheidest, ist die Karte nicht genau, bis dein Standort festgelegt wurde.
+    Marsad verwendet deinen ungefähren Standort, um den korrekten Nachthimmel anzuzeigen. Diese Berechtigung ist optional – du kannst sie ablehnen und deinen Standort stattdessen manuell eingeben oder später entscheiden. Wenn du später entscheidest, ist die Karte nicht genau, bis dein Standort festgelegt wurde.
     </string>
     <string name="location_permission_grant">Berechtigung erteilen</string>
     <string name="location_permission_enter_manually">Manuell eingeben</string>
@@ -405,7 +403,7 @@ Linienhelligkeit: normal, hell oder am hellsten für Dämmerung, Tageslicht oder
     <string name="warm_welcome_card_distance" translation_description="Distance to the Crab Nebula on the sample info card on the second Warm Welcome slide">6.500 Lichtjahre</string>
     <string name="warm_welcome_card_size" translation_description="Size of the Crab Nebula on the sample info card on the second Warm Welcome slide">11 Lichtjahre im Durchmesser</string>
     <string name="warm_welcome_slide3_title">Sensoren &amp; Kalibrierung</string>
-    <string name="warm_welcome_slide3_desc">Sky Map nutzt die Sensoren deines Telefons, um sich an den Sternen auszurichten.</string>
+    <string name="warm_welcome_slide3_desc">Marsad nutzt die Sensoren deines Telefons, um sich an den Sternen auszurichten.</string>
     <string name="warm_welcome_slide3_no_sensors" translation_description="Fallback message on the third Warm Welcome slide when sensors are missing. Please do not change the &lt; and &gt; markup"><![CDATA[Dein Handy scheint die benötigten Sensoren für die automatische Nachführung zu vermissen. Keine Sorge – du kannst den gesamten Kosmos trotzdem im <b>manuellen Modus</b> erkunden!]]></string>
     <string name="warm_welcome_slide3_compass_calib" translation_description="Compass calibration advice on the third Warm Welcome slide. Please do not change the &lt; and &gt; markup"><![CDATA[Damit es genau bleibt, bewege dein Handy ab und zu kurz in einer <b>Achter</b>-Form.]]></string>
     <string name="warm_welcome_skip">Überspringen</string>
@@ -420,7 +418,7 @@ Linienhelligkeit: normal, hell oder am hellsten für Dämmerung, Tageslicht oder
     <string name="settings_section_sensors" translation_description="Preferences category heading for sensor settings">Sensoren</string>
     <string name="settings_section_other">Sonstiges</string>
     <string name="enable_analytics">Nutzungsstatistiken senden</string>
-    <string name="enable_analytics_desc">Sky Map durch das Übermitteln anonymer Daten an Google Analytics verbessern</string>
+    <string name="enable_analytics_desc">Marsad durch das Übermitteln anonymer Daten an Google Analytics verbessern</string>
     <string name="settings_diagnostics_summary" translation_description="Summary for the settings row that opens the diagnostics screen, which shows technical sensor, location and performance readouts useful when reporting a problem">Sensor-, Standort- und Leistungsdetails</string>
     <string name="settings_section_advanced" translation_description="Preferences category heading for advanced or experimental settings that most people will not need to change">Erweitert</string>
     <string name="settings_renderer" translation_description="Preference title for choosing which graphics engine draws the sky map">Grafik-Engine (Beta)</string>
@@ -491,7 +489,7 @@ Linienhelligkeit: normal, hell oder am hellsten für Dämmerung, Tageslicht oder
     <string name="diagnostics_button">Diagnose</string>
     <string name="settings_section_notifications" translation_description="Settings section header for notification preferences">Benachrichtigungen</string>
     <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">
-    Sky Map benachrichtigt nur über seltene Himmelsereignisse, maximal einmal täglich. Alles ist deaktiviert, bis du es einschaltest.
+    Marsad benachrichtigt nur über seltene Himmelsereignisse, maximal einmal täglich. Alles ist deaktiviert, bis du es einschaltest.
     </string>
     <string name="settings_shower_alerts" translation_description="Preference title: notify on the evening a meteor shower reaches its annual peak">Meteorschauer-Höhepunkte</string>
     <string name="settings_shower_alerts_summary" translation_description="Explanation of the meteor-shower notification preference">Etwa ein Dutzend pro Jahr, am Abend des Höhepunktes</string>
@@ -499,25 +497,25 @@ Linienhelligkeit: normal, hell oder am hellsten für Dämmerung, Tageslicht oder
     <string name="settings_eclipse_alerts_summary" translation_description="Explanation of the lunar-eclipse notification preference">Eine Benachrichtigung vor Beginn einer Mondfinsternis</string>
     <string name="settings_pass_alerts" translation_description="Preference title: notify shortly before a satellite passes overhead">Satellitenüberflüge</string>
     <string name="settings_pass_alerts_summary" translation_description="Explanation of the satellite-pass notification preference">Eine Benachrichtigung vor dem besten sichtbaren Überflug der Nacht</string>
-    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Nachrichten von Sky Map</string>
+    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Nachrichten von Marsad</string>
     <string name="settings_announcements_summary" translation_description="Explanation of the announcements preference">
     Seltene Hinweise wie starke Polarlichter oder helle Planeten. Werden als Benachrichtigung, im „Heute am Nachthimmel“-Widget oder beim Öffnen der App angezeigt.
     </string>
     <string name="settings_tonight_digest" translation_description="Preference title: a single evening notification summarizing what\'s visible tonight">Himmelsübersicht für heute Nacht</string>
     <string name="settings_tonight_digest_summary" translation_description="Explanation of the tonight-digest notification preference">Eine Zusammenfassung nach Sonnenuntergang, wird in ruhigen Nächten übersprungen</string>
-    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Benachrichtigungen sind für Sky Map blockiert</string>
+    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Benachrichtigungen sind für Marsad blockiert</string>
     <string name="settings_notifications_blocked_action" translation_description="Hint under the blocked-notifications warning; tapping opens the system settings page">Tippe, um sie in den Systemeinstellungen zuzulassen</string>
     <string name="diagnostics_title">Diagnose</string>
     <string name="diagnostics_share" translation_description="Accessibility label for the diagnostics screen button that emails these details to the developers">An Entwickler senden</string>
-    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Sky Map Diagnosebericht</string>
-    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Sky Map Diagnose. Bitte beschreibe das Problem oberhalb dieser Zeile. ---</string>
+    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Marsad Diagnosebericht</string>
+    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Marsad Diagnose. Bitte beschreibe das Problem oberhalb dieser Zeile. ---</string>
     <string name="diagnostics_section_recent_log" translation_description="Section heading, in the emailed diagnostics report only (not shown on screen), for the app's own recent log lines">Aktuelles Protokoll</string>
     <string name="diagnostics_section_general">Allgemein</string>
     <string name="diagnostics_device">Gerät</string>
     <!-- tm:omitted name="diagnostics_phone_format" reason="identical_to_source" -->
     <string name="diagnostics_android_version">Android Version</string>
     <string name="diagnostics_ios_version" translation_description="Row label in the diagnostics screen for the iOS version on an iPhone. iOS is Apple\'s operating system name and stays as is">iOS-Version</string>
-    <string name="diagnostics_sky_map_version">Sky Map Version</string>
+    <string name="diagnostics_sky_map_version">Marsad Version</string>
     <!-- tm:omitted name="diagnostics_sky_map_version_format" reason="identical_to_source" -->
     <string name="diagnostics_section_graphics" translation_description="Section heading in the diagnostics screen for graphics/GPU information">Grafik</string>
     <!-- tm:omitted name="diagnostics_gl_renderer" reason="identical_to_source" -->
@@ -600,12 +598,12 @@ Linienhelligkeit: normal, hell oder am hellsten für Dämmerung, Tageslicht oder
     <string name="calibration_accuracy_high">Kalibrierung: Gut</string>
     <string name="calibration_accuracy_no_contact">Kalibrierung: Kein Kontakt</string>
     <string name="calibration_do_not_show_again">Diese Meldung nicht mehr anzeigen</string>
-    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Der Kompasssensor deines Handys meldet eine schlechte Kalibrierung. Die Acht-Bewegung (<a href="%s">siehe Demonstration</a>) veranlasst die Hardware deines Handys, den Kompasssensor zurückzusetzen – Sky Map hat keine Kontrolle über diesen Vorgang.<br/><br/><blockquote><b>Kalibriert bedeutet nicht genau.</b> Die Acht-Geste hilft, den Sensor zurückzusetzen, kann aber Störungen durch nahegelegene Metallobjekte, Autoarmaturenbretter oder Handyhüllen nicht beseitigen. Wenn die Karte nach der Kalibrierung immer noch ungenau ist, sind diese externen Quellen die wahrscheinlichste Ursache – nicht Sky Map.</blockquote>Begib dich in einen offenen Bereich abseits von Metall und versuche es erneut.]]></string>
-    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Dein Handy meldet den oben angezeigten Kompass-Kalibrierungsstatus.<br/><br/>Führe bei Bedarf die Acht-Bewegung aus (<a href="%s">siehe Demonstration</a>), um die Hardware deines Handys zur Neukalibrierung des Kompasssensors aufzufordern.<br/><br/><blockquote><b>Wichtig:</b> Die Kalibrierung hilft dem Sensor, sich intern zurückzusetzen. Das bedeutet nicht, dass der Kompass unbedingt genau ist! Lokale magnetische Interferenzen (Metallobjekte, Autoarmaturenbretter, Handyhüllen) können weiterhin dazu führen, dass der Kompass deines Handys ungenaue Messwerte an Sky Map sendet.</blockquote><b>Wenn die Karte die Positionen nicht korrekt anzeigt, liegt das Problem wahrscheinlich bei deinem Handy – nicht bei Sky Map!</b>]]></string>
+    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Der Kompasssensor deines Handys meldet eine schlechte Kalibrierung. Die Acht-Bewegung (<a href="%s">siehe Demonstration</a>) veranlasst die Hardware deines Handys, den Kompasssensor zurückzusetzen – Marsad hat keine Kontrolle über diesen Vorgang.<br/><br/><blockquote><b>Kalibriert bedeutet nicht genau.</b> Die Acht-Geste hilft, den Sensor zurückzusetzen, kann aber Störungen durch nahegelegene Metallobjekte, Autoarmaturenbretter oder Handyhüllen nicht beseitigen. Wenn die Karte nach der Kalibrierung immer noch ungenau ist, sind diese externen Quellen die wahrscheinlichste Ursache – nicht Marsad.</blockquote>Begib dich in einen offenen Bereich abseits von Metall und versuche es erneut.]]></string>
+    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[Dein Handy meldet den oben angezeigten Kompass-Kalibrierungsstatus.<br/><br/>Führe bei Bedarf die Acht-Bewegung aus (<a href="%s">siehe Demonstration</a>), um die Hardware deines Handys zur Neukalibrierung des Kompasssensors aufzufordern.<br/><br/><blockquote><b>Wichtig:</b> Die Kalibrierung hilft dem Sensor, sich intern zurückzusetzen. Das bedeutet nicht, dass der Kompass unbedingt genau ist! Lokale magnetische Interferenzen (Metallobjekte, Autoarmaturenbretter, Handyhüllen) können weiterhin dazu führen, dass der Kompass deines Handys ungenaue Messwerte an Marsad sendet.</blockquote><b>Wenn die Karte die Positionen nicht korrekt anzeigt, liegt das Problem wahrscheinlich bei deinem Handy – nicht bei Marsad!</b>]]></string>
     <string name="calibration_low_accuracy_toast">Der Kompass Ihres Telefons meldet geringe Genauigkeit</string>
     <string name="calibration_complete_toast" translation_description="Toast shown when the compass reaches high accuracy and the auto-opened calibration screen closes itself">Sensoren haben hohe Genauigkeit</string>
     <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">
-    Dieses Handy hat keine Kompass- oder Bewegungssensoren, deshalb kann Sky Map nicht folgen, wohin du es zeigst. Ziehe die Karte stattdessen manuell.
+    Dieses Handy hat keine Kompass- oder Bewegungssensoren, deshalb kann Marsad nicht folgen, wohin du es zeigst. Ziehe die Karte stattdessen manuell.
     </string>
     <!-- tm:omitted name="no_sensor_warning_dismiss" reason="identical_to_source" -->
     <string name="hud_alignment_reset_message" translation_description="Snackbar confirming the sensor-alignment correction was cleared; shown with an Undo action.">Ausrichtungskorrektur zurückgesetzt</string>
@@ -694,7 +692,7 @@ Linienhelligkeit: normal, hell oder am hellsten für Dämmerung, Tageslicht oder
     <string name="tonight_trailing_pass_peak" translation_description="Small trailing note on a satellite pass row. %1$d is the peak altitude in degrees, %2$.1f is a brightness magnitude.">Max. %1$d°, Größe %2$.1f</string>
     <string name="tonight_sheet_title" translation_description="Title of the sheet listing what is worth seeing in tonight\'s sky">Heute Abend</string>
     <string name="tonight_button" translation_description="Map-screen menu item that opens the Tonight sheet: what is worth seeing in tonight\'s sky">Heute Abend</string>
-    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">Vom Sky Map-Team</string>
+    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">Vom Marsad-Team</string>
     <string name="tonight_widget_header" translation_description="Small header label on the tonight widget; %1$s is a short date like \'Wed 30 Jul\'">Heute Nacht · %1$s</string>
     <string name="tonight_widget_sun_times" translation_description="Header line on the tonight widget; %1$s is the sunset time, %2$s the time the sky becomes fully dark">Sonne unter %1$s · dunkel %2$s</string>
     <string name="tonight_widget_sunset_only" translation_description="Header fragment when only the sunset time is known; %1$s is the sunset time">Sonne unter %1$s</string>

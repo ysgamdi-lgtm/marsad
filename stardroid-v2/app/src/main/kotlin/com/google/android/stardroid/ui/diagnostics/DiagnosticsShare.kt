@@ -44,12 +44,15 @@ object DiagnosticsShare {
         body: String,
     ) {
         val address = context.getString(R.string.support_email)
-        val mail = Intent(Intent.ACTION_SENDTO, mailtoUri(address, subject, body))
-        try {
-            context.startActivity(mail)
-            return
-        } catch (_: ActivityNotFoundException) {
-            // No mail client — fall through to the general share sheet.
+        // Marsad publishes no address, so its reports go straight to the share sheet.
+        if (address.isNotBlank()) {
+            val mail = Intent(Intent.ACTION_SENDTO, mailtoUri(address, subject, body))
+            try {
+                context.startActivity(mail)
+                return
+            } catch (_: ActivityNotFoundException) {
+                // No mail client — fall through to the general share sheet.
+            }
         }
         val share =
             Intent(Intent.ACTION_SEND).apply {

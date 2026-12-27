@@ -141,13 +141,21 @@ fun ObjectInfoCard(
         onDismissRequest = onDismiss,
         title = { Text(info.name) },
         text = {
-            // A connected, aligned telescope adds a one-tap GoTo above the card's content.
+            // A connected telescope adds a one-tap GoTo above the card's content.
             val telescopeGoTo = LocalTelescopeHooks.current?.goTo
             val position = info.position
             Column(Modifier.verticalScroll(rememberScrollState())) {
                 if (telescopeGoTo != null && position != null) {
                     FilledTonalButton(
-                        onClick = { telescopeGoTo(info.name, position.raDeg, position.decDeg) },
+                        onClick = {
+                            onDismiss()
+                            telescopeGoTo(
+                                info.id.value,
+                                info.name,
+                                position.raDeg,
+                                position.decDeg,
+                            )
+                        },
                         modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp),
                     ) {
                         Text(stringResource(Res.string.object_info_point_telescope))

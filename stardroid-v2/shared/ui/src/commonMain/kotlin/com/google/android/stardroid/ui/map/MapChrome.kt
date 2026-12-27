@@ -127,6 +127,7 @@ import com.google.android.stardroid.ui.resources.Res
 import com.google.android.stardroid.ui.resources.calibration_button
 import com.google.android.stardroid.ui.resources.gallery_button
 import com.google.android.stardroid.ui.resources.help_button
+import com.google.android.stardroid.ui.resources.ic_battery
 import com.google.android.stardroid.ui.resources.ic_calibrate
 import com.google.android.stardroid.ui.resources.ic_compass
 import com.google.android.stardroid.ui.resources.ic_gallery
@@ -242,6 +243,16 @@ import com.google.android.stardroid.ui.resources.show_layers
 import com.google.android.stardroid.ui.resources.support_button
 import com.google.android.stardroid.ui.resources.switch_to_auto
 import com.google.android.stardroid.ui.resources.switch_to_manual
+import com.google.android.stardroid.ui.resources.telescope_battery
+import com.google.android.stardroid.ui.resources.telescope_battery_charging
+import com.google.android.stardroid.ui.resources.telescope_battery_connect_first
+import com.google.android.stardroid.ui.resources.telescope_battery_full
+import com.google.android.stardroid.ui.resources.telescope_battery_good
+import com.google.android.stardroid.ui.resources.telescope_battery_low
+import com.google.android.stardroid.ui.resources.telescope_battery_medium
+import com.google.android.stardroid.ui.resources.telescope_battery_percent
+import com.google.android.stardroid.ui.resources.telescope_battery_reading
+import com.google.android.stardroid.ui.resources.telescope_battery_silent
 import com.google.android.stardroid.ui.resources.telescope_button
 import com.google.android.stardroid.ui.resources.time_travel_button
 import com.google.android.stardroid.ui.resources.tonight_button
@@ -249,6 +260,8 @@ import com.google.android.stardroid.ui.resources.tutorial_button
 import com.google.android.stardroid.ui.resources.whats_new_button
 import com.google.android.stardroid.ui.resources.widgets_button
 import com.google.android.stardroid.ui.telescope.LocalTelescopeHooks
+import com.google.android.stardroid.ui.telescope.TelescopeBattery
+import com.google.android.stardroid.ui.telescope.TelescopeBatteryState
 import com.google.android.stardroid.ui.theme.statusColors
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
@@ -1023,7 +1036,7 @@ private fun ActionCluster(
 
 /** Android's ORIENTATION_LANDSCAPE, for a window that fills the screen: wider than tall. */
 @Composable
-internal fun isLandscapeWindow(): Boolean =
+fun isLandscapeWindow(): Boolean =
     LocalWindowInfo.current.containerSize.let { it.width > it.height }
 
 internal val SHUTTER_SIZE: Dp = 56.dp
@@ -1124,6 +1137,10 @@ fun OverflowSheet(
                     onDismiss()
                     telescope.openTelescope()
                 }
+                TelescopeBatteryRow(telescope.battery) {
+                    onDismiss()
+                    telescope.openTelescope()
+                }
                 OverflowDivider()
             }
             // Three groups: what to look at tonight; learning and supporting the app; configuration.
@@ -1141,6 +1158,65 @@ fun OverflowSheet(
                 OverflowRow(Res.drawable.ic_widgets, Res.string.widgets_button, onOpenWidgets)
             }
             OverflowRow(Res.drawable.ic_calibrate, Res.string.calibration_button, onOpenCalibration)
+        }
+    }
+}
+
+/** The telescope's charge at a glance: whether to carry on or plug it in. */
+@Composable
+private fun TelescopeBatteryRow(
+    battery: TelescopeBattery,
+    onClick: () -> Unit,
+) {
+    val note =
+        when (battery.state) {
+            TelescopeBatteryState.DISCONNECTED -> Res.string.telescope_battery_connect_first
+            TelescopeBatteryState.READING -> Res.string.telescope_battery_reading
+            TelescopeBatteryState.SILENT -> Res.string.telescope_battery_silent
+            TelescopeBatteryState.GOOD -> Res.string.telescope_battery_good
+            TelescopeBatteryState.MEDIUM -> Res.string.telescope_battery_medium
+            TelescopeBatteryState.LOW -> Res.string.telescope_battery_low
+            TelescopeBatteryState.CHARGING -> Res.string.telescope_battery_charging
+            TelescopeBatteryState.FULL -> Res.string.telescope_battery_full
+        }
+    val low = battery.state == TelescopeBatteryState.LOW
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(16.dp),
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .clip(CircleShape)
+                .clickable(onClick = onClick)
+                .padding(horizontal = 12.dp, vertical = 8.dp),
+    ) {
+        Icon(
+            painterResource(Res.drawable.ic_battery),
+            contentDescription = null,
+            tint =
+                if (low) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.primary,
+        )
+        Column(Modifier.weight(1f)) {
+            Text(
+                stringResource(Res.string.telescope_battery),
+                style = MaterialTheme.typography.bodyLarge,
+            )
+            Text(
+                stringResource(note),
+                style = MaterialTheme.typography.bodySmall,
+                color =
+                    if (low) {
+                        MaterialTheme.colorScheme.error
+                    } else {
+                        MaterialTheme.colorScheme.onSurfaceVariant
+                    },
+            )
+        }
+        battery.percent?.let {
+            Text(
+                formattedStringResource(Res.string.telescope_battery_percent, it),
+                style = MaterialTheme.typography.titleMedium,
+            )
         }
     }
 }

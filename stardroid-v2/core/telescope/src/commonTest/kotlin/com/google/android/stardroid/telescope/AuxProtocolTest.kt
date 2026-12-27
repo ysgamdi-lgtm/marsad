@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 Penterakt LLC.
+ * Copyright (c) 2026 YSGAMDI@ (Marsad).
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -68,7 +68,11 @@ class AuxProtocolTest {
     fun mountSkipsEchoAndChatterToFindReply() {
         val fake = FakeMount()
         var t = 0L
-        val mount = AuxMount(fake) { t += 10; t }
+        val mount =
+            AuxMount(fake) {
+                t += 10
+                t
+            }
         fake.pointAt(AltAz(200.0, 35.0))
         assertTrue(abs(mount.positionDeg(Axis.AZM) - 200.0) < 1e-4)
         assertTrue(abs(wrap180(mount.positionDeg(Axis.ALT)) - 35.0) < 1e-4)
@@ -79,7 +83,11 @@ class AuxProtocolTest {
     fun ratesUseTheSignedGuideCommands() {
         val fake = FakeMount()
         var t = 0L
-        val mount = AuxMount(fake) { t += 10; t }
+        val mount =
+            AuxMount(fake) {
+                t += 10
+                t
+            }
         mount.setRate(Axis.AZM, -15.04)
         mount.setRate(Axis.ALT, 7.5)
         assertTrue(abs(fake.rates.getValue(AuxDevice.AZM) + 15.04) < 0.001)
@@ -92,7 +100,20 @@ class AuxProtocolTest {
     fun timesOutWhenTheMountIsSilent() {
         val fake = FakeMount().apply { silent = true }
         var t = 0L
-        val mount = AuxMount(fake, replyTimeoutMs = 500) { t += 100; t }
+        val mount =
+            AuxMount(fake, replyTimeoutMs = 500) {
+                t += 100
+                t
+            }
         assertFailsWith<AuxTimeoutException> { mount.positionDeg(Axis.AZM) }
+    }
+
+    @Test
+    fun aLostReplyIsAskedForAgain() {
+        var now = 0L
+        val fake = FakeMount().apply { dropReplies = 1 }
+        val mount = AuxMount(fake, clockMs = { now.also { now += 100 } })
+        assertEquals("7.11.5100", mount.version(Axis.AZM))
+        assertEquals(2, fake.sent.size)
     }
 }

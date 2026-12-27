@@ -139,20 +139,18 @@
     <string name="whats_new_button" translation_description="Map-screen menu item that opens the What's New and Credits screen">新機能</string>
     <string name="widgets_button" translation_description="Map-screen menu item that opens the list of home-screen widgets the app offers">ウィジェット</string>
     <string name="support_button" translation_description="Map-screen menu item that opens the screen listing ways to support Sky Map">サポート</string>
-    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Sky Mapをサポート</string>
-    <string name="support_intro" translation_description="Opening paragraph of the Support screen. Sky Map is a free, open-source app.">Sky Mapは無料のオープンソースであり、今後もその方針を維持します。気に入っていただけましたら、ぜひサポートする方法をご覧ください。</string>
-    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">GitHubでSky Mapにスターを付ける</string>
+    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">Marsadをサポート</string>
+    <string name="support_intro" translation_description="Opening paragraph of the Support screen. Sky Map is a free, open-source app.">Marsadは無料のオープンソースであり、今後もその方針を維持します。気に入っていただけましたら、ぜひサポートする方法をご覧ください。</string>
+    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">GitHubでMarsadにスターを付ける</string>
     <string name="support_star_desc" translation_description="Support screen row description: starring helps other people find the app">他の人がこのアプリを見つけやすくなります。</string>
     <string name="support_issues_title" translation_description="Support screen row: report a problem or suggest an idea on GitHub">問題を報告する、またはアイデアを提案する</string>
     <string name="support_issues_desc" translation_description="Support screen row description: opens the issue tracker on GitHub">GitHubでIssueを作成します。</string>
-    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Sky Mapを評価</string>
+    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">Marsadを評価</string>
     <string name="support_rate_desc" translation_description="Support screen row description: a store review helps other stargazers find the app">ストアでのレビューは、他の星空観察者がアプリを見つけるのに役立ちます。</string>
     <string name="support_share_title" translation_description="Support screen row: share the app with a friend">友だちにおすすめする</string>
-    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">夜空が好きな人にSky Mapをシェアしましょう。</string>
-    <string name="support_bmac_title" translation_description="Support screen row: make a small voluntary donation on the Buy Me a Coffee website">開発者にコーヒーを奢る</string>
-    <string name="support_bmac_desc" translation_description="Support screen row description: donations are optional">開発コストを応援する、任意の少額のチップです。</string>
+    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">夜空が好きな人にMarsadをシェアしましょう。</string>
     <string name="support_tip_title" translation_description="iOS Support screen row title: leave a one-time voluntary tip for the developer, paid through the App Store">チップを送る</string>
-    <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">開発費用を支援するための、任意の1回限りのチップです。Sky Mapはどちらの場合も無料でご利用いただけます。</string>
+    <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">開発費用を支援するための、任意の1回限りのチップです。Marsadはどちらの場合も無料でご利用いただけます。</string>
     <string name="tip_mercury" translation_description="Name of the smallest tip amount, a planet name used as a button label next to the price. Mercury, the smallest planet">水星</string>
     <string name="tip_mars" translation_description="Name of the middle tip amount, a planet name used as a button label next to the price. Mars">火星</string>
     <string name="tip_jupiter" translation_description="Name of the largest tip amount, a planet name used as a button label next to the price. Jupiter, the biggest planet">木星</string>
@@ -160,8 +158,8 @@
     <string name="support_tip_pending" translation_description="Shown when a tip purchase is waiting for approval, for example from a family organizer">チップの承認待ちです。ありがとうございます！</string>
     <string name="support_tip_failed" translation_description="Shown when a tip purchase did not go through">購入を完了できませんでした。後ほどもう一度お試しください。</string>
     <string name="support_privacy_title" translation_description="Support screen row title: opens the privacy policy web page">プライバシーポリシー</string>
-    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Sky Mapが収集するデータと、オプトアウトの方法について。</string>
-    <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">Sky Mapをご存知ですか？スマートフォン向けの無料オープンソースプラネタリウムアプリです: %1$s</string>
+    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">Marsadが収集するデータと、オプトアウトの方法について。</string>
+    <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">Marsadをご存知ですか？スマートフォン向けの無料オープンソースプラネタリウムアプリです: %1$s</string>
     <string name="support_thanks_html" translation_description="HTML section at the bottom of the Support screen thanking donors and open-source contributors. %1$s is a list of donor names and %2$s a list of contributor names. Please do not change the &lt; and &gt; markup or the placeholders."><![CDATA[<h2>謝辞</h2> <h3>サポーターの皆様</h3> <p>%1$s</p> <h3>オープンソースへの貢献者の皆様</h3> <p>%2$s</p> <p>最新の貢献者一覧は <a href="https://github.com/sky-map-team/stardroid/graphs/contributors">GitHub</a> をご覧ください。</p>]]></string>
     <string name="layer_param_disc_size">ディスクサイズ</string>
     <string name="layer_param_disc_size_true">実寸大</string>
@@ -280,7 +278,7 @@
     <string name="location_map_content_description" translation_description="Accessibility description of the static map image showing the current location of the user">現在地の地図</string>
     <string name="location_permission_dialog_title" translation_description="Title of the dialog that requests location permission from the user. The permission is optional - the app works fully without it - and the title must not imply otherwise">位置情報 (オプション)</string>
     <string name="location_permission_dialog_message" translation_description="Body text of the dialog requesting location permission, explaining why the app uses it, that it is optional, and what happens without it">
-    Sky Mapは、正確な夜空を表示するためにおおよその位置情報を使用します。この権限はオプションです。拒否して手動で位置情報を入力するか、後で決定することもできます。後で決定した場合、位置情報が設定されるまで地図は正確ではありません。
+    Marsadは、正確な夜空を表示するためにおおよその位置情報を使用します。この権限はオプションです。拒否して手動で位置情報を入力するか、後で決定することもできます。後で決定した場合、位置情報が設定されるまで地図は正確ではありません。
     </string>
     <string name="location_permission_grant">許可を与える</string>
     <string name="location_permission_enter_manually">手動で入力</string>
@@ -347,7 +345,7 @@
     <string name="warm_welcome_card_distance" translation_description="Distance to the Crab Nebula on the sample info card on the second Warm Welcome slide">6,500光年</string>
     <string name="warm_welcome_card_size" translation_description="Size of the Crab Nebula on the sample info card on the second Warm Welcome slide">直径11光年</string>
     <string name="warm_welcome_slide3_title">センサーとキャリブレーション</string>
-    <string name="warm_welcome_slide3_desc">Sky Mapはお使いのスマートフォンのセンサーを使って星と位置を合わせます。</string>
+    <string name="warm_welcome_slide3_desc">Marsadはお使いのスマートフォンのセンサーを使って星と位置を合わせます。</string>
     <string name="warm_welcome_slide3_no_sensors" translation_description="Fallback message on the third Warm Welcome slide when sensors are missing. Please do not change the &lt; and &gt; markup"><![CDATA[お使いのデバイスには、自動追跡に必要なセンサーが搭載されていないようです。ご心配なく。<b>手動モード</b>で宇宙全体を探索できます！]]></string>
     <string name="warm_welcome_slide3_compass_calib" translation_description="Compass calibration advice on the third Warm Welcome slide. Please do not change the &lt; and &gt; markup"><![CDATA[精度を保つために、時々スマートフォンを素早く<b>8の字</b>に振ってください。]]></string>
     <string name="warm_welcome_skip">スキップ</string>
@@ -420,23 +418,23 @@
     <string name="settings_view_direction_telescope" translation_description="View direction option that shows the sky as pointed at by the long edge of the phone">ポインターモード</string>
     <string name="diagnostics_button">診断</string>
     <string name="settings_section_notifications" translation_description="Settings section header for notification preferences">通知</string>
-    <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">Sky Map は、1日に多くても1回、珍しい天文現象についてのみ通知します。すべての通知は、ユーザーがオンにするまでオフになっています。</string>
+    <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">Marsad は、1日に多くても1回、珍しい天文現象についてのみ通知します。すべての通知は、ユーザーがオンにするまでオフになっています。</string>
     <string name="settings_shower_alerts" translation_description="Preference title: notify on the evening a meteor shower reaches its annual peak">流星群のピーク</string>
     <string name="settings_shower_alerts_summary" translation_description="Explanation of the meteor-shower notification preference">年に約12回、ピークの夜に通知</string>
     <string name="settings_eclipse_alerts" translation_description="Preference title: notify shortly before a lunar eclipse begins">月食</string>
     <string name="settings_eclipse_alerts_summary" translation_description="Explanation of the lunar-eclipse notification preference">月食が始まる直前の通知</string>
     <string name="settings_pass_alerts" translation_description="Preference title: notify shortly before a satellite passes overhead">人工衛星の通過</string>
     <string name="settings_pass_alerts_summary" translation_description="Explanation of the satellite-pass notification preference">その夜に最もよく見える通過の直前の通知</string>
-    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Sky Map からのお知らせ</string>
+    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">Marsad からのお知らせ</string>
     <string name="settings_announcements_summary" translation_description="Explanation of the announcements preference">強力なオーロラや明るい惑星などの珍しい天文現象の通知。通知、今夜の星空ウィジェット、またはアプリを開いたときに表示されます。</string>
     <string name="settings_tonight_digest" translation_description="Preference title: a single evening notification summarizing what\'s visible tonight">今夜の空の概要</string>
     <string name="settings_tonight_digest_summary" translation_description="Explanation of the tonight-digest notification preference">日没後に1回概要を通知、静かな夜はスキップ</string>
-    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Sky Mapの通知がブロックされています</string>
+    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">Marsadの通知がブロックされています</string>
     <string name="settings_notifications_blocked_action" translation_description="Hint under the blocked-notifications warning; tapping opens the system settings page">タップしてシステム設定で許可してください</string>
     <string name="diagnostics_title">診断</string>
     <string name="diagnostics_share" translation_description="Accessibility label for the diagnostics screen button that emails these details to the developers">開発者に送信</string>
-    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Sky Map 診断レポート</string>
-    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Sky Map 診断。この行より上に問題点を記述してください。 ---</string>
+    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">Marsad 診断レポート</string>
+    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- Marsad 診断。この行より上に問題点を記述してください。 ---</string>
     <string name="diagnostics_section_recent_log" translation_description="Section heading, in the emailed diagnostics report only (not shown on screen), for the app's own recent log lines">最近のログ</string>
     <string name="diagnostics_section_general">一般</string>
     <string name="diagnostics_device">デバイス</string>
@@ -512,7 +510,6 @@
     <!-- tm:omitted name="support_email" reason="identical_to_source" -->
     <string name="gallery_title" translation_description="Title of the screen showing a gallery of photographs of celestial objects. Not the user\'s own photos - these are catalog images from sources such as NASA and ESA.">天体ギャラリー</string>
     <string name="gallery_back" translation_description="Content description for the back arrow leaving the gallery screen">戻る</string>
-    <string name="app_name">Skyマップ</string>
     <!-- tm:omitted name="splash_version" reason="identical_to_source" -->
     <string name="splash_dismiss" translation_description="Accessibility label for the action that dismisses the launch splash when it is tapped">閉じる</string>
     <string name="snackbar_action_open" translation_description="Snackbar action button that opens the screen the snackbar refers to, e.g. the compass calibration screen">開く</string>
@@ -526,14 +523,14 @@
     <string name="calibration_accuracy_high">キャリブレーション: 良好</string>
     <string name="calibration_accuracy_no_contact">キャリブレーション: 接触なし</string>
     <string name="calibration_do_not_show_again">これを再び表示しない</string>
-    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[お使いのスマートフォンのコンパスセンサーは、キャリブレーションが不十分であると報告しています。8の字を描く動き（<a href="%s">デモンストレーションを見る</a>）は、スマートフォンのハードウェアにコンパスセンサーをリセットするよう促します。Sky Mapはこのプロセスを制御できません。<br/><br/><blockquote><b>キャリブレーション済み＝正確ではありません。</b>8の字ジェスチャーはセンサーのリセットに役立ちますが、近くの金属物、車のダッシュボード、またはスマートフォンのケースからの干渉を取り除くことはできません。キャリブレーション後もマップがずれている場合、Sky Mapではなく、これらの外部要因が最も可能性の高い原因です。</blockquote>金属から離れた開けた場所に移動して、もう一度お試しください。]]></string>
+    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[お使いのスマートフォンのコンパスセンサーは、キャリブレーションが不十分であると報告しています。8の字を描く動き（<a href="%s">デモンストレーションを見る</a>）は、スマートフォンのハードウェアにコンパスセンサーをリセットするよう促します。Marsadはこのプロセスを制御できません。<br/><br/><blockquote><b>キャリブレーション済み＝正確ではありません。</b>8の字ジェスチャーはセンサーのリセットに役立ちますが、近くの金属物、車のダッシュボード、またはスマートフォンのケースからの干渉を取り除くことはできません。キャリブレーション後もマップがずれている場合、Marsadではなく、これらの外部要因が最も可能性の高い原因です。</blockquote>金属から離れた開けた場所に移動して、もう一度お試しください。]]></string>
     <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[お使いのスマートフォンのコンパスのキャリブレーション状態は、上記のとおり報告されています。<br/><br/>
 必要に応じて、8の字を描くように動かして（<a href="%s">デモンストレーションを見る</a>）、スマートフォンのハードウェアにコンパスセンサーの再キャリブレーションを促してください。<br/><br/>
-<blockquote><b>重要:</b> キャリブレーションは、センサーが内部的にリセットされるのを助けます。これは、コンパスが必ずしも正確であることを意味するものではありません！局所的な磁気干渉（金属製の物体、車のダッシュボード、スマートフォンのケースなど）により、スマートフォンのコンパスがSky Mapに不正確な測定値を送信する可能性があります。</blockquote>
-<b>地図が正しく位置を表示しない場合、問題はお使いのスマートフォンにある可能性が高く、Sky Mapではありません！</b>]]></string>
+<blockquote><b>重要:</b> キャリブレーションは、センサーが内部的にリセットされるのを助けます。これは、コンパスが必ずしも正確であることを意味するものではありません！局所的な磁気干渉（金属製の物体、車のダッシュボード、スマートフォンのケースなど）により、スマートフォンのコンパスがMarsadに不正確な測定値を送信する可能性があります。</blockquote>
+<b>地図が正しく位置を表示しない場合、問題はお使いのスマートフォンにある可能性が高く、Marsadではありません！</b>]]></string>
     <string name="calibration_low_accuracy_toast">スマートフォンのコンパスの精度が低下しています</string>
     <string name="calibration_complete_toast" translation_description="Toast shown when the compass reaches high accuracy and the auto-opened calibration screen closes itself">センサーの精度が高いです</string>
-    <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">このデバイスにはコンパスまたはモーションセンサーがないため、Sky Mapはデバイスを向けた方向に追従できません。代わりに、手動でマップをドラッグしてください。</string>
+    <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">このデバイスにはコンパスまたはモーションセンサーがないため、Marsadはデバイスを向けた方向に追従できません。代わりに、手動でマップをドラッグしてください。</string>
     <!-- tm:omitted name="no_sensor_warning_dismiss" reason="identical_to_source" -->
     <string name="hud_alignment_reset_message" translation_description="Snackbar confirming the sensor-alignment correction was cleared; shown with an Undo action.">調整補正をリセットしました</string>
     <string name="ar_auto_mode_snackbar" translation_description="Snackbar shown when turning on through-camera mode switched the map from manual dragging back to automatic sensor pointing.">カメラビューで自動モードがオンになりました</string>
@@ -613,7 +610,7 @@
     <string name="tonight_trailing_pass_peak" translation_description="Small trailing note on a satellite pass row. %1$d is the peak altitude in degrees, %2$.1f is a brightness magnitude.">最高高度 %1$d°、等級 %2$.1f</string>
     <string name="tonight_sheet_title" translation_description="Title of the sheet listing what is worth seeing in tonight\'s sky">今夜</string>
     <string name="tonight_button" translation_description="Map-screen menu item that opens the Tonight sheet: what is worth seeing in tonight\'s sky">今夜</string>
-    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">Sky Map チームより</string>
+    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">Marsad チームより</string>
     <string name="tonight_widget_header" translation_description="Small header label on the tonight widget; %1$s is a short date like \'Wed 30 Jul\'">今夜 · %1$s</string>
     <string name="tonight_widget_sun_times" translation_description="Header line on the tonight widget; %1$s is the sunset time, %2$s the time the sky becomes fully dark">日没 %1$s · 暗くなる %2$s</string>
     <string name="tonight_widget_sunset_only" translation_description="Header fragment when only the sunset time is known; %1$s is the sunset time">日没 %1$s</string>

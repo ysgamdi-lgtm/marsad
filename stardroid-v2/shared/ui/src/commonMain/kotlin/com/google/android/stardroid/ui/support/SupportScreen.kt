@@ -66,7 +66,7 @@ import com.google.android.stardroid.ui.resources.support_star_title
 import com.google.android.stardroid.ui.resources.support_thanks_html
 import org.jetbrains.compose.resources.stringResource
 
-private const val GITHUB_URL = "https://github.com/sky-map-team/stardroid"
+private const val GITHUB_URL = "https://github.com/ysgamdi-lgtm/marsad"
 private const val ISSUES_URL = "$GITHUB_URL/issues"
 private const val BMAC_URL =
     "https://buymeacoffee.com/skymapdevs?utm_source=skymap&utm_medium=app&utm_campaign=support"

@@ -15,8 +15,8 @@
 
     <!-- Общий доступ (шаринг) снимков неба -->
     <string name="share_chooser_title">Поделиться этим небом</string>
-    <string name="share_invitation">Вселенная в кармане — получите Sky Map бесплатно</string>
-    <string name="share_text">Вселенная в кармане — получите Sky Map бесплатно: %1$s</string>
+    <string name="share_invitation">Вселенная в кармане — получите Marsad бесплатно</string>
+    <string name="share_text">Вселенная в кармане — получите Marsad бесплатно: %1$s</string>
     <string name="share_layout_overlay">Наложение</string>
     <string name="share_layout_side_by_side">Рядом</string>
     <string name="share_failed_message">Не удалось сделать снимок неба — попробуйте ещё раз</string>
@@ -38,7 +38,7 @@
     <string name="moon_widget_promo_subtitle">Фаза, освещённость и время восхода — обновляется ежедневно</string>
     <string name="moon_widget_promo_add">Добавить виджет</string>
     <string name="moon_widget_pin_unsupported_title">Добавьте виджет с домашнего экрана</string>
-    <string name="moon_widget_pin_unsupported_body">Ваш лаунчер не поддерживает добавление виджетов из приложения. Нажмите и удерживайте домашний экран, выберите «Виджеты» и найдите Sky Map.</string>
+    <string name="moon_widget_pin_unsupported_body">Ваш лаунчер не поддерживает добавление виджетов из приложения. Нажмите и удерживайте домашний экран, выберите «Виджеты» и найдите Marsad.</string>
     <string name="moon_widget_pin_unsupported_ok">Понятно</string>
     <string name="moon_widget_preview_illumination">освещено 83%</string>
 
@@ -55,7 +55,7 @@
     <string name="countdown_widget_preview_name">Максимум Персеид</string>
 
     <!-- Уведомления о небесных событиях -->
-    <string name="channel_announcements_name">Сообщения от Sky Map</string>
+    <string name="channel_announcements_name">Сообщения от Marsad</string>
     <string name="channel_announcements_description">Редкие уведомления о заметных небесных событиях</string>
     <string name="channel_showers_name">Максимумы метеорных потоков</string>
     <string name="channel_showers_description">Около дюжины в год, вечером в день максимума</string>

@@ -4,7 +4,7 @@
     <string name="telescope_back">Back</string>
 
     <string name="telescope_connection">Connection</string>
-    <string name="telescope_connect_hint">In your phone\'s WiFi settings, join the telescope\'s own network (named CELESTRON-…), then tap Connect. The telescope must be switched on.</string>
+    <string name="telescope_connect_hint">In your phone\'s WiFi settings, join the telescope\'s own network (named CELESTRON-…), then tap Connect. If the phone warns that the network has no internet, choose to stay connected, or it will drop you.</string>
     <string name="telescope_host">Address</string>
     <string name="telescope_port">Port</string>
     <string name="telescope_connect">Connect</string>
@@ -61,7 +61,7 @@
     <string name="telescope_msg_connection_lost">The connection to the telescope was lost.</string>
     <string name="telescope_msg_below_horizon">That object is below your horizon.</string>
     <string name="telescope_msg_near_zenith">That object is almost straight up; an alt-az mount can\'t follow it there.</string>
-    <string name="telescope_msg_not_aligned">Align the telescope on two stars first.</string>
+    <string name="telescope_msg_not_aligned">Choose something from Targets first, and centre it with the arrows.</string>
     <string name="telescope_msg_stars_too_close">Those stars are too close together. Choose one in a different part of the sky.</string>
     <string name="telescope_msg_slew_failed">The telescope didn\'t respond in time.</string>
     <string name="telescope_msg_star_added">Star added. Now add a second star in a different part of the sky.</string>
@@ -78,4 +78,28 @@
     <string name="telescope_dir_sw">south-west</string>
     <string name="telescope_dir_w">west</string>
     <string name="telescope_dir_nw">north-west</string>
+
+    <string name="telescope_reconnecting">WiFi dropped for a moment, reconnecting…</string>
+    <string name="telescope_wifi_settings">Open WiFi settings</string>
+    <string name="telescope_location_finding">Finding your location…</string>
+    <string name="telescope_panel_hide">Fold the telescope controls</string>
+    <string name="telescope_panel_show">Show the telescope controls</string>
+    <string name="telescope_targets">Targets</string>
+    <string name="telescope_targets_title">Up in the sky now</string>
+    <string name="telescope_go">Go to</string>
+    <string name="telescope_kind_solar_system">Moon and planets</string>
+    <string name="telescope_kind_stars">Bright stars</string>
+    <string name="telescope_kind_deep_sky">Nebulae, galaxies and clusters</string>
+    <string name="telescope_track">Track</string>
+    <string name="telescope_track_stop">Stop tracking</string>
+    <string name="telescope_speed_fine">Fine</string>
+    <string name="telescope_speed_medium">Medium</string>
+    <string name="telescope_speed_fast">Fast</string>
+    <string name="telescope_status_centre">Centre %1$s with the arrows, then press Track</string>
+    <string name="telescope_msg_reconnected">Telescope reconnected.</string>
+    <string name="telescope_msg_power_lost">The telescope was switched off and on, so it needs aligning again.</string>
+    <string name="telescope_msg_centre_then_track">The telescope doesn\'t know its bearings yet. Centre the target with the arrows this once, then press Track.</string>
+    <string name="telescope_msg_sun_refused">For safety the app won\'t point the telescope at the Sun: unfiltered, it blinds and ruins cameras.</string>
+    <string name="telescope_msg_tracking_on">Tracking continuously.</string>
+    <string name="telescope_msg_tracking_off">Tracking stopped.</string>
 </resources>

@@ -15,6 +15,7 @@ import android.content.Context
 import android.content.pm.PackageManager
 import android.location.Location
 import android.location.LocationManager
+import android.os.Build
 import android.os.Looper
 import android.os.SystemClock
 import android.util.Log
@@ -129,7 +130,7 @@ class PlatformLocationProvider(
         val manager = locationManager ?: return false
         return try {
             canProvideLocation(
-                networkEnabled = manager.isProviderEnabled(LocationManager.NETWORK_PROVIDER),
+                coarseProviderEnabled = COARSE_PROVIDERS.any(manager::isProviderEnabled),
                 gpsEnabled = manager.isProviderEnabled(LocationManager.GPS_PROVIDER),
                 fineLocationGranted =
                     ContextCompat.checkSelfPermission(
@@ -146,7 +147,18 @@ class PlatformLocationProvider(
 
     private companion object {
         const val TAG = "PlatformLocationProvider"
-        val PROVIDERS = listOf(LocationManager.GPS_PROVIDER, LocationManager.NETWORK_PROVIDER)
+
+        /**
+         * Usable with only the coarse permission. The fused provider also draws on GPS, so it
+         * works where the network one can't: on a telescope's WiFi, which has no internet.
+         */
+        val COARSE_PROVIDERS =
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+                listOf(LocationManager.FUSED_PROVIDER, LocationManager.NETWORK_PROVIDER)
+            } else {
+                listOf(LocationManager.NETWORK_PROVIDER)
+            }
+        val PROVIDERS = COARSE_PROVIDERS + LocationManager.GPS_PROVIDER
         const val NANOS_PER_MILLI = 1_000_000L
     }
 }
@@ -156,8 +168,8 @@ class PlatformLocationProvider(
  * [hasCachedFix] is only consulted when no live provider is usable.
  */
 internal fun canProvideLocation(
-    networkEnabled: Boolean,
+    coarseProviderEnabled: Boolean,
     gpsEnabled: Boolean,
     fineLocationGranted: Boolean,
     hasCachedFix: () -> Boolean,
-): Boolean = networkEnabled || (gpsEnabled && fineLocationGranted) || hasCachedFix()
+): Boolean = coarseProviderEnabled || (gpsEnabled && fineLocationGranted) || hasCachedFix()

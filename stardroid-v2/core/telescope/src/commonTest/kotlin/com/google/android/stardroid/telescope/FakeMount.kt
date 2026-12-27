@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 Penterakt LLC.
+ * Copyright (c) 2026 YSGAMDI@ (Marsad).
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -23,11 +23,21 @@ class FakeMount : AuxTransport {
     private val parser = AuxStreamParser()
     var silent = false
 
+    /** Swallow the replies to this many packets, as a WiFi hiccup does. */
+    var dropReplies = 0
+
+    /** What the battery controller answers, or null for a mount that has none. */
+    var batteryReply: ByteArray? = null
+
     override fun write(bytes: ByteArray) {
         for (packet in parser.feed(bytes)) {
             sent += packet
             queue(packet.encode())
             if (silent) continue
+            if (dropReplies > 0) {
+                dropReplies--
+                continue
+            }
             // Unrelated bus traffic between the hand control and the battery.
             queue(AuxPacket(AuxDevice.HAND_CONTROL, AuxDevice.BATTERY, 0x10).encode())
             reply(packet)?.let { queue(it.encode()) }
@@ -36,6 +46,9 @@ class FakeMount : AuxTransport {
 
     private fun reply(p: AuxPacket): AuxPacket? {
         val dev = p.destination
+        if (dev == AuxDevice.BATTERY) {
+            return batteryReply?.let { AuxPacket(dev, AuxDevice.APP, p.command, it) }
+        }
         if (dev != AuxDevice.AZM && dev != AuxDevice.ALT) return null
         val data =
             when (p.command) {

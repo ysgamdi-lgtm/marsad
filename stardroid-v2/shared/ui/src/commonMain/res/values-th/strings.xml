@@ -144,23 +144,21 @@
     <string name="whats_new_button" translation_description="Map-screen menu item that opens the What's New and Credits screen">มีอะไรใหม่</string>
     <string name="widgets_button" translation_description="Map-screen menu item that opens the list of home-screen widgets the app offers">วิดเจ็ต</string>
     <string name="support_button" translation_description="Map-screen menu item that opens the screen listing ways to support Sky Map">สนับสนุน</string>
-    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">สนับสนุน Sky Map</string>
+    <string name="support_screen_title" translation_description="Title of the screen listing ways to support Sky Map">สนับสนุน Marsad</string>
     <string name="support_intro" translation_description="Opening paragraph of the Support screen. Sky Map is a free, open-source app.">
-    Sky Map เป็นแอปพลิเคชันโอเพนซอร์สฟรีและจะคงอยู่เช่นนั้นต่อไป หากคุณชื่นชอบ นี่คือวิธีบางส่วนในการช่วยเหลือ
+    Marsad เป็นแอปพลิเคชันโอเพนซอร์สฟรีและจะคงอยู่เช่นนั้นต่อไป หากคุณชื่นชอบ นี่คือวิธีบางส่วนในการช่วยเหลือ
     </string>
-    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">ให้ดาว Sky Map บน GitHub</string>
+    <string name="support_star_title" translation_description="Support screen row: star the project's page on GitHub">ให้ดาว Marsad บน GitHub</string>
     <string name="support_star_desc" translation_description="Support screen row description: starring helps other people find the app">ช่วยให้คนอื่นๆ ค้นพบแอปนี้ได้ง่ายขึ้น</string>
     <string name="support_issues_title" translation_description="Support screen row: report a problem or suggest an idea on GitHub">รายงานปัญหาหรือเสนอแนะไอเดีย</string>
     <string name="support_issues_desc" translation_description="Support screen row description: opens the issue tracker on GitHub">เปิดประเด็นปัญหา (Issue) บน GitHub</string>
-    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">ให้คะแนน Sky Map</string>
+    <string name="support_rate_title" translation_description="Support screen row: leave a rating or review on the app store">ให้คะแนน Marsad</string>
     <string name="support_rate_desc" translation_description="Support screen row description: a store review helps other stargazers find the app">การรีวิวในร้านค้าช่วยให้นักดูดาวคนอื่นค้นพบเรา</string>
     <string name="support_share_title" translation_description="Support screen row: share the app with a friend">บอกต่อเพื่อน</string>
-    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">แชร์ Sky Map ให้กับคนที่ชื่นชอบท้องฟ้ายามค่ำคืน</string>
-    <string name="support_bmac_title" translation_description="Support screen row: make a small voluntary donation on the Buy Me a Coffee website">เลี้ยงกาแฟพวกเรา</string>
-    <string name="support_bmac_desc" translation_description="Support screen row description: donations are optional">สนับสนุนเล็กๆ น้อยๆ ตามความสมัครใจเพื่อเป็นค่าใช้จ่ายในการพัฒนา</string>
+    <string name="support_share_desc" translation_description="Support screen row description: share the app with someone who likes the night sky">แชร์ Marsad ให้กับคนที่ชื่นชอบท้องฟ้ายามค่ำคืน</string>
     <string name="support_tip_title" translation_description="iOS Support screen row title: leave a one-time voluntary tip for the developer, paid through the App Store">สนับสนุนนักพัฒนา</string>
     <string name="support_tip_desc" translation_description="iOS Support screen row description: tips are optional one-time purchases and the app stays free">
-    การสนับสนุนครั้งเดียวตามความสมัครใจเพื่อช่วยค่าใช้จ่ายในการพัฒนา Sky Map ยังคงใช้งานได้ฟรีเช่นเดิม
+    การสนับสนุนครั้งเดียวตามความสมัครใจเพื่อช่วยค่าใช้จ่ายในการพัฒนา Marsad ยังคงใช้งานได้ฟรีเช่นเดิม
     </string>
     <string name="tip_mercury" translation_description="Name of the smallest tip amount, a planet name used as a button label next to the price. Mercury, the smallest planet">ดาวพุธ</string>
     <string name="tip_mars" translation_description="Name of the middle tip amount, a planet name used as a button label next to the price. Mars">ดาวอังคาร</string>
@@ -169,9 +167,9 @@
     <string name="support_tip_pending" translation_description="Shown when a tip purchase is waiting for approval, for example from a family organizer">การสนับสนุนของคุณกำลังรอการอนุมัติ ขอบคุณ!</string>
     <string name="support_tip_failed" translation_description="Shown when a tip purchase did not go through">การซื้อไม่สำเร็จ โปรดลองอีกครั้งในภายหลัง</string>
     <string name="support_privacy_title" translation_description="Support screen row title: opens the privacy policy web page">นโยบายความเป็นส่วนตัว</string>
-    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">ข้อมูลที่ Sky Map รวบรวม และวิธีปฏิเสธการเก็บข้อมูล</string>
+    <string name="support_privacy_desc" translation_description="Support screen row description: the privacy policy explains what data Sky Map collects and how to opt out">ข้อมูลที่ Marsad รวบรวม และวิธีปฏิเสธการเก็บข้อมูล</string>
     <string name="support_share_message" translation_description="Message sent when the user shares the app with a friend. %1$s is the web link to the app's store page. Keep the %1$s placeholder.">
-    คุณเคยลองใช้ Sky Map หรือยัง? แอปท้องฟ้าจำลองฟรีแบบโอเพนซอร์สสำหรับโทรศัพท์ของคุณ: %1$s
+    คุณเคยลองใช้ Marsad หรือยัง? แอปท้องฟ้าจำลองฟรีแบบโอเพนซอร์สสำหรับโทรศัพท์ของคุณ: %1$s
     </string>
     <string name="support_thanks_html" translation_description="HTML section at the bottom of the Support screen thanking donors and open-source contributors. %1$s is a list of donor names and %2$s a list of contributor names. Please do not change the &lt; and &gt; markup or the placeholders."><![CDATA[<h2>ขอขอบคุณ</h2> <h3>ผู้สนับสนุน</h3> <p>%1$s</p> <h3>ผู้ร่วมพัฒนาโอเพนซอร์ส</h3> <p>%2$s</p> <p>ดูรายชื่อผู้ร่วมพัฒนารุ่นล่าสุดได้ที่ <a href="https://github.com/sky-map-team/stardroid/graphs/contributors">GitHub</a></p>]]></string>
     <string name="layer_param_disc_size">ขนาดดิสก์</string>
@@ -295,7 +293,7 @@
     <string name="location_map_content_description" translation_description="Accessibility description of the static map image showing the current location of the user">แผนที่ตำแหน่งปัจจุบันของคุณ</string>
     <string name="location_permission_dialog_title" translation_description="Title of the dialog that requests location permission from the user. The permission is optional - the app works fully without it - and the title must not imply otherwise">ตำแหน่ง (ไม่บังคับ)</string>
     <string name="location_permission_dialog_message" translation_description="Body text of the dialog requesting location permission, explaining why the app uses it, that it is optional, and what happens without it">
-    Sky Map ใช้ตำแหน่งโดยประมาณของคุณเพื่อแสดงท้องฟ้ายามค่ำคืนที่ถูกต้อง การอนุญาตนี้เป็นทางเลือก — คุณสามารถปฏิเสธและป้อนตำแหน่งของคุณด้วยตนเองแทนได้ หรือตัดสินใจภายหลัง หากคุณตัดสินใจภายหลัง แผนที่จะไม่ถูกต้องจนกว่าจะมีการตั้งค่าตำแหน่งของคุณ
+    Marsad ใช้ตำแหน่งโดยประมาณของคุณเพื่อแสดงท้องฟ้ายามค่ำคืนที่ถูกต้อง การอนุญาตนี้เป็นทางเลือก — คุณสามารถปฏิเสธและป้อนตำแหน่งของคุณด้วยตนเองแทนได้ หรือตัดสินใจภายหลัง หากคุณตัดสินใจภายหลัง แผนที่จะไม่ถูกต้องจนกว่าจะมีการตั้งค่าตำแหน่งของคุณ
     </string>
     <string name="location_permission_grant">อนุญาตสิทธิ์</string>
     <string name="location_permission_enter_manually">ป้อนด้วยตนเอง</string>
@@ -368,7 +366,7 @@
     <string name="warm_welcome_card_distance" translation_description="Distance to the Crab Nebula on the sample info card on the second Warm Welcome slide">6,500 ปีแสง</string>
     <string name="warm_welcome_card_size" translation_description="Size of the Crab Nebula on the sample info card on the second Warm Welcome slide">กว้าง 11 ปีแสง</string>
     <string name="warm_welcome_slide3_title">เซ็นเซอร์และการปรับเทียบ</string>
-    <string name="warm_welcome_slide3_desc">Sky Map ใช้เซ็นเซอร์ของโทรศัพท์คุณเพื่อจัดตำแหน่งให้ตรงกับดวงดาว</string>
+    <string name="warm_welcome_slide3_desc">Marsad ใช้เซ็นเซอร์ของโทรศัพท์คุณเพื่อจัดตำแหน่งให้ตรงกับดวงดาว</string>
     <string name="warm_welcome_slide3_no_sensors" translation_description="Fallback message on the third Warm Welcome slide when sensors are missing. Please do not change the &lt; and &gt; markup"><![CDATA[ดูเหมือนว่าอุปกรณ์ของคุณจะไม่มีเซนเซอร์ที่จำเป็นสำหรับการติดตามอัตโนมัติ แต่ไม่ต้องกังวล คุณยังคงสามารถสำรวจห้วงอวกาศทั้งหมดได้ใน <b>โหมดกำหนดเอง</b>!]]></string>
     <string name="warm_welcome_slide3_compass_calib" translation_description="Compass calibration advice on the third Warm Welcome slide. Please do not change the &lt; and &gt; markup"><![CDATA[เพื่อให้ข้อมูลมีความแม่นยำอยู่เสมอ ให้ลองเหวี่ยงโทรศัพท์ของคุณเป็นรูปเลข <b>8</b> สลับไปมาเป็นครั้งคราว]]></string>
     <string name="warm_welcome_skip">ข้าม</string>
@@ -383,7 +381,7 @@
     <string name="settings_section_sensors" translation_description="Preferences category heading for sensor settings">เซ็นเซอร์</string>
     <string name="settings_section_other">อื่นๆ</string>
     <string name="enable_analytics">ส่งสถิติการใช้งาน</string>
-    <string name="enable_analytics_desc">ปรับปรุง Sky Map โดยการส่งข้อมูลที่ไม่ระบุตัวตนไปยัง Google Analytics</string>
+    <string name="enable_analytics_desc">ปรับปรุง Marsad โดยการส่งข้อมูลที่ไม่ระบุตัวตนไปยัง Google Analytics</string>
     <string name="settings_diagnostics_summary" translation_description="Summary for the settings row that opens the diagnostics screen, which shows technical sensor, location and performance readouts useful when reporting a problem">รายละเอียดเซ็นเซอร์ ตำแหน่ง และประสิทธิภาพ</string>
     <string name="settings_section_advanced" translation_description="Preferences category heading for advanced or experimental settings that most people will not need to change">ขั้นสูง</string>
     <string name="settings_renderer" translation_description="Preference title for choosing which graphics engine draws the sky map">เอนจิ้นกราฟิก (เบต้า)</string>
@@ -448,7 +446,7 @@
     <string name="diagnostics_button">การวินิจฉัย</string>
     <string name="settings_section_notifications" translation_description="Settings section header for notification preferences">การแจ้งเตือน</string>
     <string name="settings_notifications_intro" translation_description="Introduction under the notifications settings header, stating how rarely the app notifies">
-    Sky Map จะแจ้งเตือนเฉพาะเหตุการณ์บนท้องฟ้าที่เกิดขึ้นได้ยาก สูงสุดวันละครั้งเท่านั้น ทุกอย่างจะถูกปิดไว้จนกว่าคุณจะเปิดใช้งาน
+    Marsad จะแจ้งเตือนเฉพาะเหตุการณ์บนท้องฟ้าที่เกิดขึ้นได้ยาก สูงสุดวันละครั้งเท่านั้น ทุกอย่างจะถูกปิดไว้จนกว่าคุณจะเปิดใช้งาน
     </string>
     <string name="settings_shower_alerts" translation_description="Preference title: notify on the evening a meteor shower reaches its annual peak">จุดสูงสุดของฝนดาวตก</string>
     <string name="settings_shower_alerts_summary" translation_description="Explanation of the meteor-shower notification preference">ประมาณโหลครั้งต่อปี ในเย็นวันที่ถึงจุดสูงสุด</string>
@@ -456,25 +454,25 @@
     <string name="settings_eclipse_alerts_summary" translation_description="Explanation of the lunar-eclipse notification preference">การแจ้งเตือนเดียวก่อนที่จันทรุปราคาจะเริ่มต้นขึ้น</string>
     <string name="settings_pass_alerts" translation_description="Preference title: notify shortly before a satellite passes overhead">ดาวเทียมโคจรผ่าน</string>
     <string name="settings_pass_alerts_summary" translation_description="Explanation of the satellite-pass notification preference">การแจ้งเตือนเดียวก่อนการโคจรผ่านที่มองเห็นได้ดีที่สุดของคืน</string>
-    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">ข้อความจาก Sky Map</string>
+    <string name="settings_announcements" translation_description="Preference title: occasional messages from the Sky Map team about rare sky events, shown as a notification, in the widget and when the app opens">ข้อความจาก Marsad</string>
     <string name="settings_announcements_summary" translation_description="Explanation of the announcements preference">
     การแจ้งเตือนที่นานๆ ครั้ง เช่น แสงออโรร่าที่สว่างมากหรือดาวเคราะห์สว่าง แสดงเป็นการแจ้งเตือน ในวิดเจ็ต Sky Tonight หรือเมื่อคุณเปิดแอป
     </string>
     <string name="settings_tonight_digest" translation_description="Preference title: a single evening notification summarizing what\'s visible tonight">สรุปท้องฟ้าคืนนี้</string>
     <string name="settings_tonight_digest_summary" translation_description="Explanation of the tonight-digest notification preference">สรุปหนึ่งครั้งหลังพระอาทิตย์ตกดิน ข้ามไปในคืนที่ไม่มีเหตุการณ์</string>
-    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">การแจ้งเตือนถูกบล็อกสำหรับ Sky Map</string>
+    <string name="settings_notifications_blocked" translation_description="Warning row shown when the user enabled notifications in the app but blocked them at the system level">การแจ้งเตือนถูกบล็อกสำหรับ Marsad</string>
     <string name="settings_notifications_blocked_action" translation_description="Hint under the blocked-notifications warning; tapping opens the system settings page">แตะเพื่ออนุญาตในการตั้งค่าระบบ</string>
     <string name="diagnostics_title">การวินิจฉัย</string>
     <string name="diagnostics_share" translation_description="Accessibility label for the diagnostics screen button that emails these details to the developers">ส่งให้ผู้พัฒนา</string>
-    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">รายงานการวินิจฉัย Sky Map</string>
-    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- การวินิจฉัย Sky Map โปรดอธิบายปัญหาเหนือเส้นนี้ ---</string>
+    <string name="diagnostics_share_subject" translation_description="Subject line of the email a user sends from the diagnostics screen">รายงานการวินิจฉัย Marsad</string>
+    <string name="diagnostics_report_header" translation_description="First line of the emailed diagnostics report, telling the user where to type their problem description. Keep it on one line.">--- การวินิจฉัย Marsad โปรดอธิบายปัญหาเหนือเส้นนี้ ---</string>
     <string name="diagnostics_section_recent_log" translation_description="Section heading, in the emailed diagnostics report only (not shown on screen), for the app's own recent log lines">บันทึกล่าสุด</string>
     <string name="diagnostics_section_general">ทั่วไป</string>
     <string name="diagnostics_device">อุปกรณ์</string>
     <!-- tm:omitted name="diagnostics_phone_format" reason="identical_to_source" -->
     <string name="diagnostics_android_version">เวอร์ชัน Android</string>
     <string name="diagnostics_ios_version" translation_description="Row label in the diagnostics screen for the iOS version on an iPhone. iOS is Apple\'s operating system name and stays as is">เวอร์ชัน iOS</string>
-    <string name="diagnostics_sky_map_version">เวอร์ชัน Sky Map</string>
+    <string name="diagnostics_sky_map_version">เวอร์ชัน Marsad</string>
     <!-- tm:omitted name="diagnostics_sky_map_version_format" reason="identical_to_source" -->
     <string name="diagnostics_section_graphics" translation_description="Section heading in the diagnostics screen for graphics/GPU information">กราฟิก</string>
     <string name="diagnostics_gl_renderer" translation_description="Row label in the diagnostics screen for the name of the graphics processor (GPU) drawing the sky">ตัวแสดงผล</string>
@@ -557,12 +555,12 @@
     <string name="calibration_accuracy_high">การสอบเทียบ: ดี</string>
     <string name="calibration_accuracy_no_contact">การสอบเทียบ: ไม่มีการติดต่อ</string>
     <string name="calibration_do_not_show_again">อย่าแสดงอีกครั้ง</string>
-    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[เซนเซอร์เข็มทิศในโทรศัพท์ของคุณรายงานว่ามีการสอบเทียบที่ไม่ดี การเคลื่อนไหวรูปเลข 8 (<a href="%s">ดูวิดีโอสาธิต</a>) จะช่วยกระตุ้นให้ฮาร์ดแวร์ของโทรศัพท์รีเซ็ตเซนเซอร์เข็มทิศ — Sky Map ไม่สามารถควบคุมกระบวนการนี้ได้<br/><br/><blockquote><b>สอบเทียบแล้วไม่ได้แปลว่าแม่นยำ</b> ท่าทางรูปเลข 8 ช่วยรีเซ็ตเซนเซอร์ แต่ไม่สามารถกำจัดสัญญาณรบกวนจากวัตถุโลหะที่อยู่ใกล้เคียง แดชบอร์ดรถยนต์ หรือเคสโทรศัพท์ได้ หากแผนียังคงไม่ตรงหลังจากสอบเทียบ สาเหตุที่เป็นไปได้มากที่สุดคือแหล่งสัญญาณภายนอกเหล่านั้น — ไม่ใช่ Sky Map</blockquote>ย้ายไปที่โล่งแจ้งที่ห่างจากโลหะแล้วลองใหม่อีกครั้ง。]]></string>
-    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[โทรศัพท์ของคุณกำลังรายงานสถานะการปรับเทียบเข็มทิศดังที่แสดงด้านบน<br/><br/>หากจำเป็น ให้ทำการเคลื่อนที่เป็นรูปเลข 8 (<a href="%s">ดูวิดีโอสาธิต</a>) เพื่อกระตุ้นฮาร์ดแวร์ของโทรศัพท์ให้ปรับเทียบเซ็นเซอร์เข็มทิศใหม่<br/><br/><blockquote><b>ข้อสำคัญ:</b> การปรับเทียบจะช่วยให้เซ็นเซอร์รีเซ็ตตัวเองภายใน แต่นั่นไม่ได้หมายความว่าเข็มทิศจะแม่นยำเสมอไป! สัญญาณรบกวนแม่เหล็กในพื้นที่ (วัตถุที่เป็นโลหะ, แดชบอร์ดรถยนต์, เคสโทรศัพท์) ยังคงทำให้เข็มทิศของโทรศัพท์ส่งค่าที่คลาดเคลื่อนไปยัง Sky Map ได้</blockquote><b>หากแผนที่แสดงตำแหน่งไม่ถูกต้อง ปัญหาคือน่าจะมาจากโทรศัพท์ของคุณ ไม่ใช่ Sky Map!</b>]]></string>
+    <string name="calibration_what_to_do" translation_description="Information for the user on how to calibrate the compass when the screen auto-opens. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[เซนเซอร์เข็มทิศในโทรศัพท์ของคุณรายงานว่ามีการสอบเทียบที่ไม่ดี การเคลื่อนไหวรูปเลข 8 (<a href="%s">ดูวิดีโอสาธิต</a>) จะช่วยกระตุ้นให้ฮาร์ดแวร์ของโทรศัพท์รีเซ็ตเซนเซอร์เข็มทิศ — Marsad ไม่สามารถควบคุมกระบวนการนี้ได้<br/><br/><blockquote><b>สอบเทียบแล้วไม่ได้แปลว่าแม่นยำ</b> ท่าทางรูปเลข 8 ช่วยรีเซ็ตเซนเซอร์ แต่ไม่สามารถกำจัดสัญญาณรบกวนจากวัตถุโลหะที่อยู่ใกล้เคียง แดชบอร์ดรถยนต์ หรือเคสโทรศัพท์ได้ หากแผนียังคงไม่ตรงหลังจากสอบเทียบ สาเหตุที่เป็นไปได้มากที่สุดคือแหล่งสัญญาณภายนอกเหล่านั้น — ไม่ใช่ Marsad</blockquote>ย้ายไปที่โล่งแจ้งที่ห่างจากโลหะแล้วลองใหม่อีกครั้ง。]]></string>
+    <string name="calibration_what_to_do_user" translation_description="Information for the user on how to calibrate the compass when they open the calibration screen. Placeholder is the video URL. Please do not change the &lt; and &gt; markup - the &lt;blockquote&gt; renders as a highlighted callout"><![CDATA[โทรศัพท์ของคุณกำลังรายงานสถานะการปรับเทียบเข็มทิศดังที่แสดงด้านบน<br/><br/>หากจำเป็น ให้ทำการเคลื่อนที่เป็นรูปเลข 8 (<a href="%s">ดูวิดีโอสาธิต</a>) เพื่อกระตุ้นฮาร์ดแวร์ของโทรศัพท์ให้ปรับเทียบเซ็นเซอร์เข็มทิศใหม่<br/><br/><blockquote><b>ข้อสำคัญ:</b> การปรับเทียบจะช่วยให้เซ็นเซอร์รีเซ็ตตัวเองภายใน แต่นั่นไม่ได้หมายความว่าเข็มทิศจะแม่นยำเสมอไป! สัญญาณรบกวนแม่เหล็กในพื้นที่ (วัตถุที่เป็นโลหะ, แดชบอร์ดรถยนต์, เคสโทรศัพท์) ยังคงทำให้เข็มทิศของโทรศัพท์ส่งค่าที่คลาดเคลื่อนไปยัง Marsad ได้</blockquote><b>หากแผนที่แสดงตำแหน่งไม่ถูกต้อง ปัญหาคือน่าจะมาจากโทรศัพท์ของคุณ ไม่ใช่ Marsad!</b>]]></string>
     <string name="calibration_low_accuracy_toast">เข็มทิศโทรศัพท์ของคุณกำลังรายงานความแม่นยำต่ำ</string>
     <string name="calibration_complete_toast" translation_description="Toast shown when the compass reaches high accuracy and the auto-opened calibration screen closes itself">เซ็นเซอร์มีความแม่นยำสูง</string>
     <string name="no_sensor_warning" translation_description="Warning shown when the device lacks the motion sensors needed to point the map at the sky automatically.">
-    อุปกรณ์นี้ไม่มีเข็มทิศหรือเซ็นเซอร์ตรวจจับการเคลื่อนไหว Sky Map จึงไม่สามารถติดตามทิศทางที่คุณชี้ได้ ให้ใช้วิธีลากแผนที่ด้วยมือแทน
+    อุปกรณ์นี้ไม่มีเข็มทิศหรือเซ็นเซอร์ตรวจจับการเคลื่อนไหว Marsad จึงไม่สามารถติดตามทิศทางที่คุณชี้ได้ ให้ใช้วิธีลากแผนที่ด้วยมือแทน
     </string>
     <string name="no_sensor_warning_dismiss">ตกลง</string>
     <string name="hud_alignment_reset_message" translation_description="Snackbar confirming the sensor-alignment correction was cleared; shown with an Undo action.">รีเซ็ตการปรับแนวแล้ว</string>
@@ -649,7 +647,7 @@
     <string name="tonight_trailing_pass_peak" translation_description="Small trailing note on a satellite pass row. %1$d is the peak altitude in degrees, %2$.1f is a brightness magnitude.">สูงสุด %1$d°, โชติมาตร %2$.1f</string>
     <string name="tonight_sheet_title" translation_description="Title of the sheet listing what is worth seeing in tonight\'s sky">คืนนี้</string>
     <string name="tonight_button" translation_description="Map-screen menu item that opens the Tonight sheet: what is worth seeing in tonight\'s sky">คืนนี้</string>
-    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">จากทีมงาน Sky Map</string>
+    <string name="tonight_announcements_heading" translation_description="Heading above messages from the Sky Map team in the Tonight sheet">จากทีมงาน Marsad</string>
     <string name="tonight_widget_header" translation_description="Small header label on the tonight widget; %1$s is a short date like \'Wed 30 Jul\'">คืนนี้ · %1$s</string>
     <string name="tonight_widget_sun_times" translation_description="Header line on the tonight widget; %1$s is the sunset time, %2$s the time the sky becomes fully dark">ดวงอาทิตย์ตก %1$s · มืดสนิท %2$s</string>
     <string name="tonight_widget_sunset_only" translation_description="Header fragment when only the sunset time is known; %1$s is the sunset time">ดวงอาทิตย์ตก %1$s</string>
